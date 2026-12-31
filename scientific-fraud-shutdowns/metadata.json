@@ -1,0 +1,699 @@
+{
+ "slug": "scientific-fraud-shutdowns",
+ "investigator": "Dossier",
+ "started": "2026-12-31",
+ "completed": "2026-12-31",
+ "central_question": "Did multiple scientific research platforms experience shutdowns or data removals around the same time that large-scale scientific fraud investigations exposed fabricated or manipulated research, and is there verifiable evidence connecting these events?",
+ "verdict": "Both waves are real and documented. No verifiable evidence connects them; the three outages have documented non-fraud causes.",
+ "sources": [
+  {
+   "id": "S1",
+   "url": "https://blacklight.science/posts/papers-report-rng-data/",
+   "publisher": "Blacklight Science (primary)",
+   "date": "2026-12-10 (changelog to 2026-12-18)",
+   "evidence": "Blacklight's report: 500 papers, >1m scanned, method, examples, author responses, 2 self-declared errors.",
+   "accessed": "2026-12-31",
+   "status": "verified",
+   "confidence": "HIGH"
+  },
+  {
+   "id": "S2",
+   "url": "https://blacklight.science/posts/papers-report-rng-data/data/seeded_in_paper.csv",
+   "publisher": "Blacklight Science (primary data)",
+   "date": "2026-12-10 (as served 2026-12-31)",
+   "evidence": "The 500-row dataset (500 DOIs, 136 journals, 275 Springer Nature prefixes, 360 from 2025-26). sha256 5b4047ad63c903051d7467da4588004873b3ce424a8be634a8fa9a114dc52c7d",
+   "accessed": "2026-12-31",
+   "status": "verified",
+   "confidence": "HIGH"
+  },
+  {
+   "id": "S3",
+   "url": "https://zenodo.org/records/17702665",
+   "publisher": "Zenodo (primary dataset)",
+   "date": "2025-11-24",
+   "evidence": "Source data (MLSS-Full Data.xlsx) for the PLOS ONE paper used as Blacklight's worked example; file sha256 5563e24001141846fafda7b7ae9c8d0ba00911da99d804a9f1c3cf6c24017281",
+   "accessed": "2026-12-31",
+   "status": "verified",
+   "confidence": "HIGH"
+  },
+  {
+   "id": "S4",
+   "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0344573",
+   "publisher": "PLOS ONE",
+   "date": "2026",
+   "evidence": "The paper behind Blacklight's example (10.1371/journal.pone.0344573); DOI resolves, not retracted.",
+   "accessed": "2026-12-31",
+   "status": "verified",
+   "confidence": "HIGH"
+  },
+  {
+   "id": "S5",
+   "url": "https://strangemodels.com/cancer/",
+   "publisher": "Strange Models (primary)",
+   "date": "2026-12-13",
+   "evidence": "99,013 oncology papers processed, 866 flagged for image reuse; method; admits near-certain false positives; 16% already on PubPeer; credits Handmer.",
+   "accessed": "2026-12-31",
+   "status": "verified",
+   "confidence": "HIGH"
+  },
+  {
+   "id": "S6",
+   "url": "https://science.caseyhandmer.com/alzheimers/",
+   "publisher": "Casey Handmer (primary)",
+   "date": "2026-12-10 (updated)",
+   "evidence": "~100 re-used images in Alzheimer's papers; 17 of top 200 most-cited groups; per-case listings.",
+   "accessed": "2026-12-31",
+   "status": "verified",
+   "confidence": "HIGH"
+  },
+  {
+   "id": "S7",
+   "url": "https://blog.caseyhandmer.com/2026/12/28/re-used-images-in-four-fields-of-medicine/",
+   "publisher": "Casey Handmer (primary)",
+   "date": "2026-12-28",
+   "evidence": "Field-level counts: Parkinson's 61,224 papers/189; skin cancer 65,051/207; ALS 17,285/36; Alzheimer's ~100+59.",
+   "accessed": "2026-12-31",
+   "status": "verified",
+   "confidence": "HIGH"
+  },
+  {
+   "id": "S8",
+   "url": "https://rtrd.dev/duped/ + https://rtrd.dev/duped/plain.html + files/wall/plain.js",
+   "publisher": "/duped/ by @melissa (primary data)",
+   "date": "2026-12 (entries dated 2026-12-13..24)",
+   "evidence": "1.2m papers, 8.3m figures, 3,677 dupes (3,649 within-paper, 28 across-paper), 436 'more eyes', 234 prior notices; extracted JSON: 4,347 entries, 4,322 distinct papers.",
+   "accessed": "2026-12-31",
+   "status": "verified",
+   "confidence": "HIGH"
+  },
+  {
+   "id": "S9",
+   "url": "https://openlongevity.org/news/5555-crawler-melissa-duped-million-paper-image-audit/",
+   "publisher": "OpenLongevity (secondary)",
+   "date": "2026-12-29",
+   "evidence": "Describes the 3,649/28 split and the creator's Dec 24 expansion.",
+   "accessed": "2026-12-31",
+   "status": "partial",
+   "confidence": "MEDIUM"
+  },
+  {
+   "id": "S10",
+   "url": "https://metascienceobservatory.org/scaling-forensic-metascience/findings",
+   "publisher": "Metascience Observatory (primary)",
+   "date": "as read 2026-12-31",
+   "evidence": "9,486,407 papers screened; 1,803 raw hits; 606 passed AI screen; 560 disclosed use; 220 overlap with Blacklight's 500, 344 do not.",
+   "accessed": "2026-12-31",
+   "status": "verified",
+   "confidence": "HIGH"
+  },
+  {
+   "id": "S11",
+   "url": "https://moreisdifferent.blog/p/detecting-random-number-generator",
+   "publisher": "Dan Elton / Metascience Observatory (primary)",
+   "date": "2026-12-10",
+   "evidence": "Method, 380 initial findings, 147 overlap, hit rate 0.0052%, 8m papers.",
+   "accessed": "2026-12-31",
+   "status": "verified",
+   "confidence": "HIGH"
+  },
+  {
+   "id": "S12",
+   "url": "https://www.science.org/content/article/ai-sniffs-out-hundreds-papers-data-cooked-random-number-generators",
+   "publisher": "Science (AAAS)",
+   "date": "2026-12-15",
+   "evidence": "'about 750 suspect papers' from the two groups; Baker quote; one paper already being retracted.",
+   "accessed": "2026-12-31",
+   "status": "verified",
+   "confidence": "HIGH"
+  },
+  {
+   "id": "S13",
+   "url": "https://www.nature.com/articles/d41586-026-04116-6",
+   "publisher": "Nature (news)",
+   "date": "2026-12-17",
+   "evidence": "'740' total (earlier Observatory count); paywalled beyond lede.",
+   "accessed": "2026-12-31",
+   "status": "partial",
+   "confidence": "MEDIUM"
+  },
+  {
+   "id": "S14",
+   "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
+   "publisher": "Science (AAAS)",
+   "date": "2026-12-30",
+   "evidence": "Critique: ~750 flagged, 'noise over signal' worries, Schrag/Durrett critiques of Handmer's work.",
+   "accessed": "2026-12-31",
+   "status": "verified",
+   "confidence": "HIGH"
+  },
+  {
+   "id": "S15",
+   "url": "https://www.bmj.com/content/395/bmj-2026-101825",
+   "publisher": "BMJ",
+   "date": "2026-12",
+   "evidence": "NIH director vows referrals; 'avalanche'.",
+   "accessed": "2026-12-31",
+   "status": "partial",
+   "confidence": "MEDIUM"
+  },
+  {
+   "id": "S16",
+   "url": "https://www.deseret.com/politics/2026/12/31/trump-administration-responds-to-ai-audits-finding-hundreds-of-scientific-papers-presented-random-numbers-as-real-data/",
+   "publisher": "Deseret News",
+   "date": "2026-12-31",
+   "evidence": "HHS statement to the paper: investigating all allegations, will pursue clawbacks; 'about 750'.",
+   "accessed": "2026-12-31",
+   "status": "verified",
+   "confidence": "HIGH"
+  },
+  {
+   "id": "S17",
+   "url": "https://ir.springernature.com/news/notice-of-cybersecurity-incident-at-springer-nature/7c5854e5-6f40-4c69-bc29-2ec9c372b592",
+   "publisher": "Springer Nature IR (primary)",
+   "date": "2026-12-27",
+   "evidence": "Incident uncovered 2026-12-24; systems proactively shut down; 'no evidence that research records have been impacted'.",
+   "accessed": "2026-12-31",
+   "status": "verified",
+   "confidence": "HIGH"
+  },
+  {
+   "id": "S18",
+   "url": "https://link.springer.com/information",
+   "publisher": "Springer Nature (primary status page)",
+   "date": "2026-12-30 18:50 UTC",
+   "evidence": "nature.com and Springer Nature Link back online; all published research content accessible; publishing resumes; no evidence records impacted.",
+   "accessed": "2026-12-31",
+   "status": "verified",
+   "confidence": "HIGH"
+  },
+  {
+   "id": "S19",
+   "url": "https://www.science.org/content/article/springer-nature-websites-offline-days-after-cyberattack",
+   "publisher": "Science (AAAS)",
+   "date": "2026-12-28",
+   "evidence": "Outage duration and 'minimal information offered'.",
+   "accessed": "2026-12-31",
+   "status": "partial",
+   "confidence": "MEDIUM"
+  },
+  {
+   "id": "S20",
+   "url": "https://en.wikipedia.org/wiki/2026_Springer_Nature_cybersecurity_incident",
+   "publisher": "Wikipedia (secondary)",
+   "date": "2026-12",
+   "evidence": "Timeline summary; affected services Nature, SpringerLink, BMC, SNAPP; 1,000+ journals on SNAPP.",
+   "accessed": "2026-12-31",
+   "status": "partial",
+   "confidence": "MEDIUM"
+  },
+  {
+   "id": "S21",
+   "url": "https://www.thecrimson.com/article/2026/12/29/harvard-research-shutdown-cybersecurity/",
+   "publisher": "Harvard Crimson",
+   "date": "2026-12-28/29",
+   "evidence": "Dataverse disabled 22 Dec; FASRC brute-force notice 23 Dec; 12 sites; HUIT quotes; explicit 'speculation, without evidence' of fraud link; 200+ of 500 in Springer Nature journals.",
+   "accessed": "2026-12-31",
+   "status": "verified",
+   "confidence": "HIGH"
+  },
+  {
+   "id": "S22",
+   "url": "https://web.archive.org/web/20261222191553/https://support.dataverse.harvard.edu/status",
+   "publisher": "Wayback Machine capture of Harvard Dataverse status page",
+   "date": "captured 2026-12-22 19:15:53 UTC",
+   "evidence": "Status text: 'Service Temporarily Unavailable ... reduced capacity ... Last updated: December 22, 2026, at 12:40 PM'.",
+   "accessed": "2026-12-31",
+   "status": "verified",
+   "confidence": "HIGH"
+  },
+  {
+   "id": "S23",
+   "url": "https://status.rc.fas.harvard.edu/cmy0dwj9a029x1no1ei2t8bbh",
+   "publisher": "FAS Research Computing status (primary)",
+   "date": "timestamps 2026-12-23 17:06-20:19 UTC",
+   "evidence": "Password-reset lockout, portal offline, 'brute force attempts', 'no signs of compromise'.",
+   "accessed": "2026-12-31",
+   "status": "verified",
+   "confidence": "HIGH"
+  },
+  {
+   "id": "S24",
+   "url": "https://status.rc.fas.harvard.edu/",
+   "publisher": "FAS Research Computing status (primary)",
+   "date": "timestamps 2026-12-23/24",
+   "evidence": "'HUIT Security has requested all university groups to immediately shut off specific sites during winter recess'; sites named incl. lichtman.rc, faun.rc, nebel.rc, bicepkeck.org, rhoana.rc; back 4 Jan.",
+   "accessed": "2026-12-31",
+   "status": "verified",
+   "confidence": "HIGH"
+  },
+  {
+   "id": "S25",
+   "url": "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/27496",
+   "publisher": "Harvard Dataverse (live page, screenshot)",
+   "date": "accessed 2026-12-31",
+   "evidence": "Read-only banner: publicly accessible content viewable; 'We have no indication that any data was lost'; editing/uploading/deleting unavailable.",
+   "accessed": "2026-12-31",
+   "status": "verified",
+   "confidence": "HIGH"
+  },
+  {
+   "id": "S26",
+   "url": "https://annas-archive.gd/ (also .gl, .pk)",
+   "publisher": "Anna's Archive (primary notice)",
+   "date": "page last-modified 2026-12-20 21:49 GMT; notice dated 2026-12-16",
+   "evidence": "'The end of Anna's Archive': locked out of servers by 'what appears to be an enforcement action'.",
+   "accessed": "2026-12-31",
+   "status": "verified",
+   "confidence": "HIGH"
+  },
+  {
+   "id": "S27",
+   "url": "https://torrentfreak.com/annas-archive-shuts-down-following-apparent-enforcement-action/",
+   "publisher": "TorrentFreak",
+   "date": "2026-12-16 20:44 UTC",
+   "evidence": "Confirms notice text and timing; notes prior domain losses.",
+   "accessed": "2026-12-31",
+   "status": "verified",
+   "confidence": "HIGH"
+  },
+  {
+   "id": "S28",
+   "url": "https://www.musicbusinessworldwide.com/annas-archive-sued-by-spotify-and-the-majors-over-86m-track-scrape-says-it-is-locked-out-of-its-servers-this-will-likely-be-the-end/",
+   "publisher": "Music Business Worldwide",
+   "date": "2026-12-17",
+   "evidence": "Copyright context: Spotify + 3 majors suit, Jan 2026 TRO/injunction, $322m default judgment 14 Apr 2026; 'notice does not identify who is behind the action'.",
+   "accessed": "2026-12-31",
+   "status": "verified",
+   "confidence": "HIGH"
+  },
+  {
+   "id": "S29",
+   "url": "https://en.wikipedia.org/wiki/Anna%27s_Archive",
+   "publisher": "Wikipedia (secondary)",
+   "date": "2026-12-23",
+   "evidence": "Ceased operations 16 Dec 2026; as of 8 Dec 2026 listed 72,049,838 books and 239,545,477 papers.",
+   "accessed": "2026-12-31",
+   "status": "partial",
+   "confidence": "MEDIUM"
+  },
+  {
+   "id": "S30",
+   "url": "https://today.duke.edu/2026/12/access-duke-online-resources-restricted-due-cybersecurity-incident",
+   "publisher": "Duke University (primary)",
+   "date": "2026-12 (incident 19-20 Dec)",
+   "evidence": "Duke restricted online access after cybersecurity incident; Duke Stores and Fuqua affected.",
+   "accessed": "2026-12-31",
+   "status": "verified",
+   "confidence": "HIGH"
+  },
+  {
+   "id": "S31",
+   "url": "https://www.cmu.edu/computing/verify/12.21.26_campus_update.pdf",
+   "publisher": "Carnegie Mellon University (primary PDF)",
+   "date": "2026-12-21",
+   "evidence": "18 Dec 08:00 ET default-protect; 12:00 ET 'detected an AI-assisted attack'; no evidence of exfiltration.",
+   "accessed": "2026-12-31",
+   "status": "verified",
+   "confidence": "HIGH"
+  },
+  {
+   "id": "S32",
+   "url": "https://it.arizona.edu/incident",
+   "publisher": "University of Arizona (primary)",
+   "date": "incident 2026-12-24; updates to 12-30",
+   "evidence": "Campus-wide IT outage; research operations impacted; 'cannot confirm whether any personal financial information was stolen'.",
+   "accessed": "2026-12-31",
+   "status": "verified",
+   "confidence": "HIGH"
+  },
+  {
+   "id": "S33",
+   "url": "https://www.frontiersin.org/journals/nuclear-medicine/articles/10.3389/fnume.2026.2083326/full",
+   "publisher": "Frontiers in Nuclear Medicine (primary)",
+   "date": "published 2026-12-11 (received/accepted 2026-12-02)",
+   "evidence": "Retraction of 10.3389/fnume.2026.1784215: concerns about data validity, authors failed to provide raw data. Notice does not mention RNG.",
+   "accessed": "2026-12-31",
+   "status": "verified",
+   "confidence": "HIGH"
+  },
+  {
+   "id": "S34",
+   "url": "https://www.ipd.uw.edu/2026/12/statement-on-this-weeks-blacklight-findings/",
+   "publisher": "Institute for Protein Design (David Baker)",
+   "date": "2026-12-12, updated 12-14 and 12-17",
+   "evidence": "Apology; remeasurement of Fig 2D from 67 micrographs; lab's own AI review of 200+ papers flagged 3 more (list of 4 total).",
+   "accessed": "2026-12-31",
+   "status": "verified",
+   "confidence": "HIGH"
+  },
+  {
+   "id": "S35",
+   "url": "https://www.nature.com/articles/s41586-026-10464-0",
+   "publisher": "Nature (primary article page)",
+   "date": "Editor's Note dated 2026-12-21",
+   "evidence": "'Concerns have been raised regarding the integrity of the data... being investigated by the Editors'; earlier Author Correction 9 Jun 2026.",
+   "accessed": "2026-12-31",
+   "status": "verified",
+   "confidence": "HIGH"
+  },
+  {
+   "id": "S36",
+   "url": "https://www.nature.com/articles/s41586-024-08465-y",
+   "publisher": "Nature (primary article page)",
+   "date": "Editor's Note dated 2026-12-22",
+   "evidence": "Second Editor's Note in a 6-paper sample of the 500.",
+   "accessed": "2026-12-31",
+   "status": "verified",
+   "confidence": "HIGH"
+  },
+  {
+   "id": "S37",
+   "url": "https://api.openalex.org/works (batch over all 500 DOIs)",
+   "publisher": "OpenAlex API",
+   "date": "queried 2026-12-31",
+   "evidence": "499 of 500 DOIs resolved; is_retracted = 0 for all 499.",
+   "accessed": "2026-12-31",
+   "status": "verified",
+   "confidence": "HIGH"
+  },
+  {
+   "id": "S38",
+   "url": "https://api.crossref.org/works/<DOI> (per-DOI)",
+   "publisher": "Crossref API",
+   "date": "queried 2026-12-31",
+   "evidence": "Editorial-notice/update-to status of the 500 DOIs (results in datasets/crossref_status.json).",
+   "accessed": "2026-12-31",
+   "status": "partial",
+   "confidence": "MEDIUM"
+  },
+  {
+   "id": "S39",
+   "url": "https://api.datacite.org/dois/10.7910/DVN/27496",
+   "publisher": "DataCite API",
+   "date": "queried 2026-12-31",
+   "evidence": "Harvard Dataverse DOI metadata still 'findable'; landing URL dataverse.harvard.edu.",
+   "accessed": "2026-12-31",
+   "status": "verified",
+   "confidence": "HIGH"
+  },
+  {
+   "id": "S40",
+   "url": "https://imagetwin.ai/wp-content/uploads/2026/12/imagetwin-white-paper-ai-generated-scientific-figures.pdf",
+   "publisher": "ImageTwin (vendor whitepaper)",
+   "date": "2026-12",
+   "evidence": "Vendor claim: 16,023 of 268,157 PMC papers (5.98%) Aug-Nov 2026 contain GPT-Image-2 figures; 0 false flags on 101,592 pre-release figures.",
+   "accessed": "2026-12-31",
+   "status": "unverified",
+   "confidence": "LOW"
+  },
+  {
+   "id": "S41",
+   "url": "https://arstechnica.com/science/2026/12/researchers-find-many-papers-have-randomly-generated-data/",
+   "publisher": "Ars Technica",
+   "date": "2026-12-23",
+   "evidence": "Method detail, hit rates 0.073% vs 0.45%, two-thirds innocent, ~20 authors called it an innocent mistake, Giorcelli case.",
+   "accessed": "2026-12-31",
+   "status": "verified",
+   "confidence": "HIGH"
+  },
+  {
+   "id": "S42",
+   "url": "https://www.ibtimes.co.uk/massie-questions-research-platform-outages-ai-flagged-papers-1841771",
+   "publisher": "IBTimes UK",
+   "date": "2026-12-30",
+   "evidence": "Massie's 29 Dec X post quoted; 'no established evidence of a common cause'.",
+   "accessed": "2026-12-31",
+   "status": "verified",
+   "confidence": "HIGH"
+  },
+  {
+   "id": "S43",
+   "url": "https://www.bostonglobe.com/2026/12/30/business/harvard-springer-cyberattack-research-data/",
+   "publisher": "Boston Globe",
+   "date": "2026-12-30",
+   "evidence": "Harvard/Springer outages; Metascience Observatory '409 papers, nearly 170 overlap' (as of 30 Dec).",
+   "accessed": "2026-12-31",
+   "status": "partial",
+   "confidence": "MEDIUM"
+  },
+  {
+   "id": "S44",
+   "url": "https://dysruptionhub.com/harvard-research-computing-cyberattack/",
+   "publisher": "DysruptionHub (secondary)",
+   "date": "2026-12-31",
+   "evidence": "Says Harvard took Dataverse offline 22 Dec, researchers regained read-only access by 29 Dec.",
+   "accessed": "2026-12-31",
+   "status": "partial",
+   "confidence": "MEDIUM"
+  },
+  {
+   "id": "S45",
+   "url": "https://www.nytimes.com/2026/12/29/science/cyberattack-springer-nature-journal.html",
+   "publisher": "New York Times",
+   "date": "2026-12-29",
+   "evidence": "Coverage of Springer Nature cyberattack (paywalled; headline only).",
+   "accessed": "2026-12-31",
+   "status": "blocked",
+   "confidence": "LOW"
+  },
+  {
+   "id": "S46",
+   "url": "https://status.rc.fas.harvard.edu/ + https://support.dataverse.harvard.edu/status (live, direct fetch)",
+   "publisher": "Harvard (live fetch)",
+   "date": "2026-12-31",
+   "evidence": "Direct fetch blocked: support.dataverse.harvard.edu returned Akamai 403; dataverse.harvard.edu returned AWS WAF 202 challenge (also present before 22 Dec).",
+   "accessed": "2026-12-31",
+   "status": "blocked",
+   "confidence": "LOW"
+  },
+  {
+   "id": "S47",
+   "url": "https://web.archive.org/cdx/... (CDX API)",
+   "publisher": "Wayback Machine CDX",
+   "date": "queried 2026-12-31",
+   "evidence": "dataverse.harvard.edu returned HTTP 202/204 with changing digests from 2026-11-20 onward -> status codes are dominated by WAF, not outage signal.",
+   "accessed": "2026-12-31",
+   "status": "verified",
+   "confidence": "HIGH"
+  },
+  {
+   "id": "S48",
+   "url": "https://www.nature.com/articles/s41419-018-0990-2/figures/3",
+   "publisher": "Cell Death & Disease (publisher figure)",
+   "date": "2018 (figure page read 2026-12-31)",
+   "evidence": "Publisher PNG of Fig. 3 used for my independent duplication check; sha256 15a14fdab409eaa53569ad6a05724f7b8cd7b4876290313eaf9669d26e55c94d",
+   "accessed": "2026-12-31",
+   "status": "verified",
+   "confidence": "HIGH"
+  },
+  {
+   "id": "S49",
+   "url": "https://audit.science/",
+   "publisher": "Audit.Science (primary)",
+   "date": "as read 2026-12-31",
+   "evidence": "Counter: 2,083,445 papers audited, 5,523 verified findings across 5,116 papers",
+   "accessed": "2026-12-31",
+   "status": "verified",
+   "confidence": "HIGH"
+  },
+  {
+   "id": "S50",
+   "url": "https://core.ac.uk/search?q=...",
+   "publisher": "CORE",
+   "date": "2026-12-31",
+   "evidence": "Homepage HTTP 200; search endpoint returned a Cloudflare challenge to curl and to the browser \u2014 retrieval could not be tested",
+   "accessed": "2026-12-31",
+   "status": "blocked",
+   "confidence": "LOW"
+  }
+ ],
+ "claims": [
+  {
+   "claim": "Blacklight published 500 flagged papers on 2026-12-10 (136 journals, 275 Springer Nature DOI prefixes)",
+   "sources": [
+    "S1",
+    "S2"
+   ],
+   "status": "verified",
+   "confidence": "HIGH"
+  },
+  {
+   "claim": "Flagship seed-42 RNG example reproduces exactly from the Zenodo deposit",
+   "sources": [
+    "S1",
+    "S3"
+   ],
+   "status": "verified",
+   "confidence": "HIGH",
+   "detail": "max abs error 4.88e-15 across 15/15 values"
+  },
+  {
+   "claim": "Metascience Observatory screened 9,486,407 papers; 564 findings; 220 overlap Blacklight",
+   "sources": [
+    "S10",
+    "S11"
+   ],
+   "status": "verified",
+   "confidence": "HIGH"
+  },
+  {
+   "claim": "/duped/ lists 3,677 duplicate-image cases (28 across papers) from 1.2M papers / 8.3M figures",
+   "sources": [
+    "S8"
+   ],
+   "status": "verified",
+   "confidence": "HIGH"
+  },
+  {
+   "claim": "Strange Models flagged 866 of 99,013 oncology papers",
+   "sources": [
+    "S5"
+   ],
+   "status": "verified",
+   "confidence": "HIGH"
+  },
+  {
+   "claim": "One image duplication independently confirmed (Cell Death Dis 2018 Fig 3d, NCC 0.83 vs 0.08-0.14)",
+   "sources": [
+    "S48",
+    "S8"
+   ],
+   "status": "verified",
+   "confidence": "HIGH"
+  },
+  {
+   "claim": "One retraction in period: Frontiers Nuclear Medicine, 2026-12-11",
+   "sources": [
+    "S33"
+   ],
+   "status": "verified",
+   "confidence": "HIGH"
+  },
+  {
+   "claim": "Nature Editor's Notes dated 2026-12-21 and 2026-12-22 on flagged papers",
+   "sources": [
+    "S35",
+    "S36"
+   ],
+   "status": "verified",
+   "confidence": "HIGH"
+  },
+  {
+   "claim": "None of the 499 OpenAlex records covering the 500-DOI list is retracted (as of 2026-12-31)",
+   "sources": [
+    "S37"
+   ],
+   "status": "verified",
+   "confidence": "HIGH"
+  },
+  {
+   "claim": "Harvard Dataverse disabled 2026-12-22; read-only 2026-12-31; 'no indication that any data was lost'",
+   "sources": [
+    "S21",
+    "S22",
+    "S25"
+   ],
+   "status": "verified",
+   "confidence": "HIGH"
+  },
+  {
+   "claim": "Springer Nature incident detected 2026-12-24; platforms restored 2026-12-30",
+   "sources": [
+    "S17",
+    "S18"
+   ],
+   "status": "verified",
+   "confidence": "HIGH"
+  },
+  {
+   "claim": "Anna's Archive locked out 2026-12-16 in 'apparent enforcement action'",
+   "sources": [
+    "S26",
+    "S27"
+   ],
+   "status": "verified",
+   "confidence": "HIGH"
+  },
+  {
+   "claim": "CMU, Duke, Arizona cyber incidents 2026-12-18..24",
+   "sources": [
+    "S31",
+    "S30",
+    "S32"
+   ],
+   "status": "verified",
+   "confidence": "HIGH"
+  },
+  {
+   "claim": "Outages connected to the fraud audits",
+   "sources": [
+    "S21",
+    "S17",
+    "S26",
+    "S42",
+    "S28"
+   ],
+   "status": "unverified - no evidence found",
+   "confidence": "HIGH"
+  },
+  {
+   "claim": "Research papers or datasets were deleted",
+   "sources": [
+    "S25",
+    "S18",
+    "S26"
+   ],
+   "status": "contradicted",
+   "confidence": "MEDIUM"
+  },
+  {
+   "claim": "AI-generated images were discovered by the December audits",
+   "sources": [
+    "S40"
+   ],
+   "status": "unverified (vendor claim only)",
+   "confidence": "LOW"
+  },
+  {
+   "claim": "'Confirmed fraud' in hundreds of papers",
+   "sources": [
+    "S1",
+    "S14"
+   ],
+   "status": "contradicted",
+   "confidence": "HIGH"
+  }
+ ],
+ "artifacts": {
+  "report": "report.md",
+  "sources": "sources.md",
+  "timeline": "timeline.md",
+  "notes": "notes.md",
+  "datasets": [
+   "blacklight_seeded_in_paper.csv",
+   "MLSS-Full_Data.xlsx",
+   "duped_plain.js",
+   "openalex_blacklight500.json",
+   "wayback_dv_status_20261222.html",
+   "cdx_dataverse.json",
+   "cdx_dv_pre.json",
+   "crossref_sample40.json"
+  ],
+  "scripts": [
+   "verify_seed42_plosone.py",
+   "verify_fig3d_dupe.py",
+   "panel_match.py",
+   "locate_crop.py",
+   "check_crossref.py",
+   "fetch_dec_retractions.py"
+  ],
+  "screenshots": [
+   "cdd_fig3d_hiNSC2_vs_hiNSC3_aligned.png",
+   "cdd_fig3_panel_d_crop.png",
+   "dataverse_readonly_datasetpage_20261231.png",
+   "annas_archive_notice_20261231.png",
+   "springer_information_20261231.png",
+   "fasrc_portal_incident.png"
+  ]
+ }
+}

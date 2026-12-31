@@ -1,0 +1,691 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" prefix="og: https://ogp.me/ns#">
+  <head>
+    <meta charset="utf-8" />
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&amp;l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-WHM29B9R');
+</script>
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+    new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+    j=d.createElement(s),dl=l!='dataLayer'?'&amp;l='+l:'';j.async=true;j.src=
+    'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+    })(window,document,'script','dataLayer','GTM-52MDQDLC');
+</script>
+<link rel="canonical" href="https://support.dataverse.harvard.edu/status" />
+<meta property="og:type" content="News" />
+<meta property="og:url" content="https://support.dataverse.harvard.edu/status" />
+<meta property="og:title" content="Status | Dataverse Support" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="Generator" content="Drupal 11 (https://www.drupal.org)" />
+<meta name="MobileOptimized" content="width" />
+<meta name="HandheldFriendly" content="true" />
+<meta name="viewport" content="width=device-width, initial-scale=1, interactive-widget=overlays-content" />
+<link rel="stylesheet" id="font-merriweather-css" href="//fonts.googleapis.com/css2?family=Merriweather:ital,wght@0,400;0,700;1,400;1,700&amp;display=swap" type="text/css" media="all" />
+<link rel="stylesheet" id="font-roboto-css" href="//fonts.googleapis.com/css2?family=Roboto:ital,wght@0,400;0,500;0,700;1,400;1,500;1,700&amp;display=swap" type="text/css" media="all" />
+<link rel="stylesheet" id="font-material-icons-css" href="//fonts.googleapis.com/icon?family=Material+Icons" type="text/css" media="all" />
+<link rel="stylesheet" id="font-material-icons-outlined-css" href="//fonts.googleapis.com/icon?family=Material+Icons+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" type="text/css" media="all" />
+<link rel="stylesheet" id="font-postgrotesk-css" href="/profiles/hwp_dstan/themes/hwp_hyard/hwp-goldin/fonts/postgrotesk.css" type="text/css" media="all" />
+<link rel="stylesheet" id="font-brandontext-css" href="/profiles/hwp_dstan/themes/hwp_hyard/hwp-goldin/fonts/brandontext.css" type="text/css" media="all" />
+<link rel="stylesheet" id="font-arial-css" href="/profiles/hwp_dstan/themes/hwp_hyard/hwp-goldin/fonts/arial.css" type="text/css" media="all" />
+<link rel="stylesheet" id="font-treehouse-css" href="/profiles/hwp_dstan/themes/hwp_hyard/hwp-goldin/fonts/treehouse.css" type="text/css" media="all" />
+<link rel="stylesheet" id="font-sanomat-css" href="/profiles/hwp_dstan/themes/hwp_hyard/hwp-goldin/fonts/sanomat.css" type="text/css" media="all" />
+<link rel="alternate" type="text/markdown" title="Status" href="https://support.dataverse.harvard.edu/status.md" />
+<link rel="icon" href="/profiles/hwp_dstan/themes/hwp_hyard/favicon.ico" type="image/png" />
+
+    <title lang="en">Status | Dataverse Support</title>
+    <link rel="stylesheet" media="all" href="/sites/g/files/omnuum821/files/css/css_9fYs4-1sssUS2GJcWw1H9FaeZQ3yPGrx1XaPcCh1eqU.css?delta=0&amp;language=en&amp;theme=hwp_hyard&amp;include=eJxdi0sOgCAMBS9E4EikQJXGQgmfKLcXdedy3rzBqzPlw4Q6CrDGD1U8i40TajA7iwNWCTpWArbkJTfjoOE64n-X8fQYVMJAYDbipbWH0kmyarN1TG98AymzLv8" />
+<link rel="stylesheet" media="all" href="//fonts.googleapis.com/icon?family=Material+Icons" />
+<link rel="stylesheet" media="all" href="//fonts.googleapis.com/icon?family=Material+Icons+Outlined" />
+<link rel="stylesheet" media="all" href="/sites/g/files/omnuum821/files/css/css_TyvHqfaUrnOz46_ACAFQ-_dbHAe1p_0dgtMKt0Q7fVo.css?delta=3&amp;language=en&amp;theme=hwp_hyard&amp;include=eJxdi0sOgCAMBS9E4EikQJXGQgmfKLcXdedy3rzBqzPlw4Q6CrDGD1U8i40TajA7iwNWCTpWArbkJTfjoOE64n-X8fQYVMJAYDbipbWH0kmyarN1TG98AymzLv8" />
+
+    
+  
+                                <script>!function(e){var n="https://s.go-mpulse.net/boomerang/";if("False"=="True")e.BOOMR_config=e.BOOMR_config||{},e.BOOMR_config.PageParams=e.BOOMR_config.PageParams||{},e.BOOMR_config.PageParams.pci=!0,n="https://s2.go-mpulse.net/boomerang/";if(window.BOOMR_API_key="GBUU5-S9S78-P7UW2-BSS9F-LR483",function(){function e(){if(!i){var e=document.createElement("script");e.id="boomr-scr-as",e.src=window.BOOMR.url,e.async=!0,o.parentNode.appendChild(e),i=!0}}function t(e){i=!0;var n,t,a,r,d=document,O=window;if(window.BOOMR.snippetMethod=e?"if":"i",t=function(e,n){var t=d.createElement("script");t.id=n||"boomr-if-as",t.src=window.BOOMR.url,BOOMR_lstart=(new Date).getTime(),e=e||d.body,e.appendChild(t)},!window.addEventListener&&window.attachEvent&&navigator.userAgent.match(/MSIE [67]\./))return window.BOOMR.snippetMethod="s",void t(o.parentNode,"boomr-async");a=document.createElement("IFRAME"),a.src="about:blank",a.title="",a.role="presentation",a.loading="eager",r=(a.frameElement||a).style,r.width=0,r.height=0,r.border=0,r.display="none",o.parentNode.appendChild(a);try{O=a.contentWindow,d=O.document.open()}catch(_){n=document.domain,a.src="javascript:var d=document.open();d.domain='"+n+"';void(0);",O=a.contentWindow,d=O.document.open()}if(n)d._boomrl=function(){this.domain=n,t()},d.write("<bo"+"dy onload='document._boomrl();'>");else if(O._boomrl=function(){t()},O.addEventListener)O.addEventListener("load",O._boomrl,!1);else if(O.attachEvent)O.attachEvent("onload",O._boomrl);d.close()}function a(e){window.BOOMR_onload=e&&e.timeStamp||(new Date).getTime()}if(!window.BOOMR||!window.BOOMR.version&&!window.BOOMR.snippetExecuted){window.BOOMR=window.BOOMR||{},window.BOOMR.snippetStart=(new Date).getTime(),window.BOOMR.snippetExecuted=!0,window.BOOMR.snippetVersion=12,window.BOOMR.url=n+"GBUU5-S9S78-P7UW2-BSS9F-LR483";var o=document.currentScript||document.getElementsByTagName("script")[0],i=!1,r=document.createElement("link");if(r.relList&&"function"==typeof r.relList.supports&&r.relList.supports("preload")&&"as"in r)window.BOOMR.snippetMethod="p",r.href=window.BOOMR.url,r.rel="preload",r.as="script",r.addEventListener("load",e),r.addEventListener("error",function(){t(!0)}),setTimeout(function(){if(!i)t(!0)},3e3),BOOMR_lstart=(new Date).getTime(),o.parentNode.appendChild(r);else t(!1);if(window.addEventListener)window.addEventListener("load",a,!1);else if(window.attachEvent)window.attachEvent("onload",a)}}(),"".length>0)if(e&&"performance"in e&&e.performance&&"function"==typeof e.performance.setResourceTimingBufferSize)e.performance.setResourceTimingBufferSize();!function(){if(BOOMR=e.BOOMR||{},BOOMR.plugins=BOOMR.plugins||{},!BOOMR.plugins.AK){var n=""=="true"?1:0,t="",a="zq7pseyx2xte22zkzruq-f-ad0175616-clientnsv4-s.akamaihd.net",o="false"=="true"?2:1,i={"ak.v":"41","ak.cp":"1597782","ak.ai":parseInt("841065",10),"ak.ol":"0","ak.cr":7,"ak.ipv":4,"ak.proto":"http/1.1","ak.rid":"2246825b","ak.r":44835,"ak.a2":n,"ak.m":"","ak.n":"ff","ak.cport":49954,"ak.gh":"23.213.229.77","ak.quicv":"","ak.tlsv":"tls1.3","ak.0rtt":"","ak.0rtt.ed":"","ak.csrc":"-","ak.acc":"bbr","ak.t":"1797966953","ak.ak":"hOBiQwZUYzCg5VSAfCLimQ==WP8x2dVgcffr9FZpAsiJ6TBBwGGERXvsHI4Ayinthm4cBOLa04eiExr0cYvhgExQHqtJqbMmb/KvOaatdn0wls7wYkC+5rn4pXBd+CaPKwUCzpD9KitN0RGSil3wU86/RtlJwfuDxflTNJcu44SOzXXkfI5Y+2aJTGlI0MbTA8guGgGQ3dmtkg5im50FZzRn/wrPqfcWxY4wLsY9KM24IYiITnZ17t7RYBrI67cxHxD0kktTmfPsg2GqhuEo8VpLbqkAYUGnZDyIIyW5zTjXj8uQC0qJxf1uGfqB/qogMvhYL6jf+5so7rhKJJ7L4CtZdmPkdBbAFSLx6NaGDkq/U/SuJUTju+hM1vX39lwhevoEWcIdZfo3n9Q/sNQKhE3GQ6yTTuIMFdFjM5vyTuf4N0kzbvvQhbME5JkY7Mmq1e8=","ak.pv":"510","ak.dpoabenc":"","ak.tf":o};if(""!==t)i["ak.ruds"]=t;var r={i:!1,av:function(n){var t="http.initiator";if(n&&(!n[t]||"spa_hard"===n[t]))i["ak.feo"]=void 0!==e.aFeoApplied?1:0,BOOMR.addVar(i)},rv:function(){var e=["ak.cport","ak.cr","ak.csrc","ak.gh","ak.ipv","ak.m","ak.n","ak.ol","ak.proto","ak.quicv","ak.tlsv","ak.0rtt","ak.0rtt.ed","ak.r","ak.acc","ak.t","ak.tf"];BOOMR.removeVar(e)}};BOOMR.plugins.AK={akVars:i,akDNSPreFetchDomain:a,init:function(){if(!r.i){var e=BOOMR.subscribe;e("before_beacon",r.av,null,null),e("onbeacon",r.rv,null,null),r.i=!0}return this},is_complete:function(){return!0}}}}()}(window);</script></head>
+  <body class="hwp-font-group-merriweather hwp-icons-filled hwp-style-friendly">
+        <a href="#main-content" class="hwp-skip-to-content visually-hidden">
+      <div class="hwp-relative hwp-button hwp-button--large hwp-bg-button-light-primary">
+        <span class="hwp-button__text">Skip to main content</span>
+        <span  class="material-icon material-icon--arrow-circle-down hwp-font-group-merriweather hwp-icons-filled hwp-style-friendly" aria-hidden="true">arrow_circle_down</span>
+      </div>
+    </a>
+    <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-WHM29B9R" height="0" width="0" style="display:none;visibility:hidden;"></iframe>
+</noscript><noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-52MDQDLC" height="0" width="0" style="display:none;visibility:hidden;"></iframe>
+</noscript>
+      <div class="dialog-off-canvas-main-canvas" data-off-canvas-main-canvas>
+    <div class="layout-container">
+
+  <header role="banner">
+      <div>
+    <div id="block-hwp-announcement-banners">
+  
+    
+      
+
+
+  <div class="announcement-banner-wrapper" data-uuid="841c6f22-a039-443e-98bf-70078942f022" style="display: none">
+    <div class="announcement-banner hwp-bg-light-base" tabindex="-1" data-component-name="announcement-banner">
+      <div class="announcement-banner__icon">
+      <span class="material-icon">announcement</span>
+    </div>
+    <div class="announcement-banner__text">
+    <p><span><strong>Harvard Dataverse is currently unavailable. We’re working to restore service as soon as possible. Thank you for your patience.</strong></span></p>
+  </div>
+  <button class="hwp-ml-auto hwp-pl-24 hwp-close">
+    <span  class="material-icon material-icon--close">close</span>
+  </button>
+</div>
+  </div>
+
+
+  </div>
+<div id="block-hwp-globalheader">
+  
+    
+      
+
+<div  class="header-global header-global--stacked hwp-bg-dark-core">
+  <div class="hwp-container hwp-container-px">
+          <a class="header-global__logo"
+         href="https://www.harvard.edu/">
+        <img alt="Harvard University" src="/profiles/hwp_dstan/themes/hwp_hyard/hwp-goldin/images/svg/header-logo-horizontal.svg" />
+
+      </a>
+          </div>
+</div>
+
+  </div>
+<div id="block-hwp-siteheader">
+  
+    
+      
+
+
+
+
+<div  class="header-site header-site--stacked header-site--light-alternative">
+  <div class="hwp-bg-light-alternative">
+    <div class="header-site__main hwp-container">
+      <div class="header-site__brand">
+          <a href="/">
+                  <div class="header-site__subtitle">Harvard</div>
+            <div class="header-site__title">Dataverse Support</div>
+            </a>
+
+      </div>
+
+      <button class="header-site__menu-trigger js-header-site__menu-trigger" aria-expanded="false">
+        <span class="material-icon material-icon--menu" aria-hidden="true">menu</span>
+        <span class="material-icon material-icon--close" aria-hidden="true">close</span>
+        <span class="header-site__menu-trigger-label">Menu</span>
+      </button>
+      <div class="header-site__utils hwp-shrink-0">
+        <search role="search" class="header-site__search">
+                    <form class="hwp-search-form-header" data-drupal-selector="hwp-search-form-header" action="/status" method="post" id="hwp-search-form-header" accept-charset="UTF-8">
+  <div class="hwp-form-type-search hwp-form-item js-form-item form-item form-type-search js-form-type-search form-item-search js-form-item-search form-no-label">
+      <label for="edit-search" class="visually-hidden">Search</label>
+        <input data-drupal-selector="edit-search" type="search" id="edit-search" name="search" value="" size="60" maxlength="128" class="form-search" />
+
+        </div>
+
+  
+
+
+<button  data-twig-suggestion="header_site_search_submit" data-drupal-selector="edit-submit" type="submit" id="edit-submit" name="op" value="Search" class="hwp-button hwp-button--small button js-form-submit form-submit" >
+      <span class="hwp-button__text">Search</span>
+        <span class="material-icon" aria-hidden="true">search</span>
+  </button>
+<input autocomplete="off" data-drupal-selector="form-imosknmvz560owoxt0jarq-p4zbaijl06vtegqhfcns" type="hidden" name="form_build_id" value="form-iMOsKNMvz560OWOXt0JArq-P4ZBAiJL06VtEGqHFCns" />
+<input data-drupal-selector="edit-hwp-search-form-header" type="hidden" name="form_id" value="hwp_search_form_header" />
+
+</form>
+
+              </search>
+                  <div class="header-site__utility-menu hwp-mt-16">
+                <nav aria-label="utility">
+  
+
+
+    
+                                        
+    <ul  class="hwp-menu hwp-menu--utility">
+                
+
+<li  class="hwp-menu__item">
+        <a href="/support" title="" lang="en" class="hwp-menu__link" data-drupal-link-system-path="node/1441458">Contact Us</a>
+    </li>
+          </ul>
+  
+</nav>
+
+            </div>
+              </div>
+    </div>
+  </div>
+  <div class="hwp-bg-light-alternative lg:hwp-bg-light-base">
+    <div class="header-site__navigation">
+      <div class="header-site__brand">
+          <a href="/">
+                  <div class="header-site__subtitle">Harvard</div>
+            <div class="header-site__title">Dataverse Support</div>
+            </a>
+
+      </div>
+          
+
+<nav  class="hwp-main-menu" aria-label="Main">
+  <div class="hwp-main-menu__container">
+                      <ul class="hwp-main-menu__list" >
+                      
+        
+                          
+        
+        
+        <li class="hwp-main-menu__item hwp-main-menu__item--has-submenu">
+                                                        <div data-level=0 class="hwp-expanded-item--wrapper">
+                <a href="/getting-started" title="" lang="en" class="hwp-main-menu__link" data-drupal-link-system-path="node/1472391">Getting Started</a>
+                <button class="js-hwp-main-menu__submenu-trigger hwp-main-menu__submenu-trigger-icon" aria-expanded="false">
+                  <span class="hwp-visually-hidden">Getting Started</span>
+                  <span class="material-icon !hwp-block" aria-hidden="true">expand_more</span>
+                </button>
+              </div>
+                                <ul class="hwp-main-menu__list-submenu" tabindex="-1">
+                      
+        
+        
+        
+        
+        <li class="hwp-main-menu__item">
+                      <a href="/harvard-affiliates" class="hwp-main-menu__link" id="menu_link_content:6f2d8416-bc83-4237-a193-1a5c99a82df8" data-drupal-link-system-path="node/1745391">Harvard Affiliates</a>
+                                      </li>
+                      
+        
+        
+        
+        
+        <li class="hwp-main-menu__item">
+                      <a href="/researchers" class="hwp-main-menu__link" id="menu_link_content:256eb81c-4f12-4568-a0d2-4e4a625c250b" data-drupal-link-system-path="node/1472392">Researchers</a>
+                                      </li>
+                      
+        
+        
+        
+        
+        <li class="hwp-main-menu__item">
+                      <a href="/journals" class="hwp-main-menu__link" id="menu_link_content:1b04034c-e020-4b24-ae43-34aa4e13276b" data-drupal-link-system-path="node/1472393">Journals</a>
+                                      </li>
+                      
+        
+        
+        
+        
+        <li class="hwp-main-menu__item">
+                      <a href="/groups" title="" class="hwp-main-menu__link" id="menu_link_content:cc79c522-c207-4c45-89cb-3691c8df9943" data-drupal-link-system-path="node/1472394">Organizations</a>
+                                      </li>
+                      
+        
+        
+        
+        
+        <li class="hwp-main-menu__item">
+                      <a href="/harvard-repository-selection-flowchart" class="hwp-main-menu__link" id="menu_link_content:77520830-982c-4af4-83ab-3f3ab3a03a26" data-drupal-link-system-path="node/1745321">Harvard Repository Selection Flowchart</a>
+                                      </li>
+                      
+        
+        
+        
+        
+        <li class="hwp-main-menu__item">
+                      <a href="/faq" class="hwp-main-menu__link" id="menu_link_content:d5839bed-bbee-4c9f-8c90-972b2e380585" data-drupal-link-system-path="node/1745396">FAQ</a>
+                                      </li>
+          </ul>
+        
+                  </li>
+                      
+        
+                          
+        
+        
+        <li class="hwp-main-menu__item hwp-main-menu__item--has-submenu">
+                                                        <div data-level=0 class="hwp-expanded-item--wrapper">
+                <a href="/nih-grei" data-show-in-main-navigation="1" data-show-in-section-navigation="1" lang="en" class="hwp-main-menu__link" data-drupal-link-system-path="node/1708876">NIH-GREI</a>
+                <button class="js-hwp-main-menu__submenu-trigger hwp-main-menu__submenu-trigger-icon" aria-expanded="false">
+                  <span class="hwp-visually-hidden">NIH-GREI</span>
+                  <span class="material-icon !hwp-block" aria-hidden="true">expand_more</span>
+                </button>
+              </div>
+                                <ul class="hwp-main-menu__list-submenu" tabindex="-1">
+                      
+        
+        
+        
+        
+        <li class="hwp-main-menu__item">
+                      <a href="/nih-grei" data-show-in-main-navigation="1" data-show-in-section-navigation="1" class="hwp-main-menu__link" id="menu_link_content:47e4519f-8c87-4e6a-b446-af6e1a90d4c3" data-drupal-link-system-path="node/1708876">NIH-GREI Initiative</a>
+                                      </li>
+                      
+        
+        
+        
+        
+        <li class="hwp-main-menu__item">
+                      <a href="/harvard-dataverse-nih-dmp-guidance" data-show-in-main-navigation="1" data-show-in-section-navigation="1" class="hwp-main-menu__link" id="menu_link_content:ca5876ff-ca78-401d-9244-cc7b2bdbada6" data-drupal-link-system-path="node/1726246">Harvard Dataverse NIH-DMP Guidance</a>
+                                      </li>
+                      
+        
+        
+        
+        
+        <li class="hwp-main-menu__item">
+                      <a href="/generalist-repository-comparison-chart" data-show-in-main-navigation="1" data-show-in-section-navigation="1" class="hwp-main-menu__link" id="menu_link_content:6a80cafa-fed2-4e67-987f-0e2b118833bd" data-drupal-link-system-path="node/1708906">Generalist Repository Comparison Chart</a>
+                                      </li>
+                      
+        
+        
+        
+        
+        <li class="hwp-main-menu__item">
+                      <a href="https://support.dataverse.harvard.edu/generalist-repository-selection-flowchart" class="hwp-main-menu__link" id="menu_link_content:3f5ad2e8-3326-49bb-9291-040ca5e1a294">Generalist Repository Selection Flowchart</a>
+                                      </li>
+                      
+        
+        
+        
+        
+        <li class="hwp-main-menu__item">
+                      <a href="/use-cases-harvard-dataverse-repository" class="hwp-main-menu__link" id="menu_link_content:e0bc0992-92b1-4fff-8596-efd51e632aaf" data-drupal-link-system-path="node/1745371">Use Cases: Harvard Dataverse Repository</a>
+                                      </li>
+                      
+        
+        
+        
+        
+        <li class="hwp-main-menu__item">
+                      <a href="/generalist-repository-selection-flowchart" class="hwp-main-menu__link" id="menu_link_content:ffc8314e-8597-4f47-9811-0ba9c0153094" data-drupal-link-system-path="node/1745326">Generalist Repository Selection Flowchart</a>
+                                      </li>
+                      
+        
+        
+        
+        
+        <li class="hwp-main-menu__item">
+                      <a href="/real-world-user-stories" class="hwp-main-menu__link" id="menu_link_content:0d84632c-5740-418a-ab9e-1e385440c71a" data-drupal-link-system-path="node/1745386">Real World User Stories</a>
+                                      </li>
+          </ul>
+        
+                  </li>
+                      
+        
+                          
+        
+        
+        <li class="hwp-main-menu__item hwp-main-menu__item--has-submenu">
+                                                        <div data-level=0 class="hwp-expanded-item--wrapper">
+                <span title="The Harvard Dataverse Repository offers paid data curation and large data support services. " lang="en" class="hwp-main-menu__link">Services</span>
+                <button class="js-hwp-main-menu__submenu-trigger hwp-main-menu__submenu-trigger-icon" aria-expanded="false">
+                  <span class="hwp-visually-hidden">Services</span>
+                  <span class="material-icon !hwp-block" aria-hidden="true">expand_more</span>
+                </button>
+              </div>
+                                <ul class="hwp-main-menu__list-submenu" tabindex="-1">
+                      
+        
+        
+        
+        
+        <li class="hwp-main-menu__item">
+                      <a href="https://support.dataverse.harvard.edu/large-data-support" title="Instructions for accessing large data stored on Harvard Dataverse Repository NESE, using Globus." class="hwp-main-menu__link" id="menu_link_content:df545317-e1bf-4f87-8250-eb69cc648cca">Large Data Support</a>
+                                      </li>
+                      
+        
+        
+        
+        
+        <li class="hwp-main-menu__item">
+                      <a href="/curation-services" title="" class="hwp-main-menu__link" id="menu_link_content:ee830673-5998-4f19-9616-a5feb0ac1cce" data-drupal-link-system-path="node/1287581">Curation Services</a>
+                                      </li>
+          </ul>
+        
+                  </li>
+                      
+        
+        
+                          
+        
+        <li class="hwp-main-menu__item hwp-hidden">
+                      <a href="https://support.dataverse.harvard.edu/status" lang="en" class="hwp-main-menu__link hwp-button" id="menu_link_content:a1602f15-2913-444e-9a94-fe894a533ff6">⚠ Status Alert: Service Temporarily Unavailable</a>
+                                      </li>
+                      
+        
+                          
+        
+        
+        <li class="hwp-main-menu__item hwp-main-menu__item--has-submenu">
+                                                        <div data-level=0 class="hwp-expanded-item--wrapper">
+                <a href="https://support.dataverse.harvard.edu/calendar/upcoming" class="hwp-main-menu__link" lang="en">Trainings and News</a>
+                <button class="js-hwp-main-menu__submenu-trigger hwp-main-menu__submenu-trigger-icon" aria-expanded="false">
+                  <span class="hwp-visually-hidden">Trainings and News</span>
+                  <span class="material-icon !hwp-block" aria-hidden="true">expand_more</span>
+                </button>
+              </div>
+                                <ul class="hwp-main-menu__list-submenu" tabindex="-1">
+                      
+        
+        
+        
+        
+        <li class="hwp-main-menu__item">
+                      <a href="/calendar/upcoming" data-show-in-main-navigation="1" data-show-in-section-navigation="1" class="hwp-main-menu__link" id="menu_link_content:b29e6bf2-0dae-4e8d-a08c-148312eee443" data-drupal-link-system-path="node/1745296">Trainings and Events</a>
+                                      </li>
+                      
+        
+        
+        
+        
+        <li class="hwp-main-menu__item">
+                      <a href="/news" data-show-in-main-navigation="1" data-show-in-section-navigation="1" class="hwp-main-menu__link" id="menu_link_content:ba2bd82e-803d-44af-ba25-b1bce461ebe4" data-drupal-link-system-path="node/1745311">News</a>
+                                      </li>
+          </ul>
+        
+                  </li>
+                      
+        
+                          
+        
+        
+        <li class="hwp-main-menu__item hwp-main-menu__item--has-submenu">
+                                                        <div data-level=0 class="hwp-expanded-item--wrapper">
+                <a href="/policies" title="" lang="en" class="hwp-main-menu__link" data-drupal-link-system-path="node/1287576">Policies &amp; Governance</a>
+                <button class="js-hwp-main-menu__submenu-trigger hwp-main-menu__submenu-trigger-icon" aria-expanded="false">
+                  <span class="hwp-visually-hidden">Policies &amp; Governance</span>
+                  <span class="material-icon !hwp-block" aria-hidden="true">expand_more</span>
+                </button>
+              </div>
+                                <ul class="hwp-main-menu__list-submenu" tabindex="-1">
+                      
+        
+        
+        
+        
+        <li class="hwp-main-menu__item">
+                      <a href="/message-founder" class="hwp-main-menu__link" id="menu_link_content:132514fd-56fd-49b4-8078-ea574a2bc444" data-drupal-link-system-path="node/1745381">Message from the Founder</a>
+                                      </li>
+                      
+        
+        
+        
+        
+        <li class="hwp-main-menu__item">
+                      <a href="/harvard-dataverse-general-terms-use" class="hwp-main-menu__link" id="menu_link_content:44bcf229-87a3-4020-b5ad-a794ec99a95e" data-drupal-link-system-path="node/1446834">Terms of Use</a>
+                                      </li>
+                      
+        
+        
+        
+        
+        <li class="hwp-main-menu__item">
+                      <a href="/harvard-dataverse-privacy-policy" class="hwp-main-menu__link" id="menu_link_content:a0249442-bdde-4205-b053-a8a7c6c80366" data-drupal-link-system-path="node/1446835">Privacy Policy</a>
+                                      </li>
+                      
+        
+        
+        
+        
+        <li class="hwp-main-menu__item">
+                      <a href="/harvard-dataverse-preservation-policy" class="hwp-main-menu__link" id="menu_link_content:d85d27c1-85d3-47d8-816d-0ab8d0c47276" data-drupal-link-system-path="node/1446836">Preservation Policy</a>
+                                      </li>
+                      
+        
+        
+        
+        
+        <li class="hwp-main-menu__item">
+                      <a href="/harvard-dataverse-api-terms-use" class="hwp-main-menu__link" id="menu_link_content:8624b93a-ee42-42a9-b219-dc715aeb25e5" data-drupal-link-system-path="node/1446838">API Terms of Use</a>
+                                      </li>
+                      
+        
+        
+        
+        
+        <li class="hwp-main-menu__item">
+                      <a href="/sample-data-usage-agreement" class="hwp-main-menu__link" id="menu_link_content:d77e45b2-7b2b-433c-bb8e-c22d1c8bbc5f" data-drupal-link-system-path="node/1446839">Sample DUA</a>
+                                      </li>
+                      
+        
+        
+        
+        
+        <li class="hwp-main-menu__item">
+                      <a href="/doj-data-security-program" class="hwp-main-menu__link" id="menu_link_content:247e63b1-a9da-4650-be46-f6c9c0bb6ead" data-drupal-link-system-path="node/1745406">DOJ Data Security Program</a>
+                                      </li>
+          </ul>
+        
+                  </li>
+                      
+        
+        
+        
+        
+        <li class="hwp-main-menu__item">
+                      <a href="/about" data-show-in-main-navigation="1" data-show-in-section-navigation="1" lang="en" class="hwp-main-menu__link" id="menu_link_content:3a9023d3-2af4-4d99-a2dc-1a28c1e49f59" data-drupal-link-system-path="node/1708451">About</a>
+                                      </li>
+                      
+        
+        
+        
+        
+        <li class="hwp-main-menu__item">
+                      <a href="https://dataverse.harvard.edu" title="Go to Harvard Dataverse" lang="en" class="hwp-main-menu__link" id="menu_link_content:b4d1741f-d104-44bb-b4e1-66ab32d0b3f6">Go to Harvard Dataverse &gt;</a>
+                                      </li>
+          </ul>
+                                                                                <a href="https://support.dataverse.harvard.edu/status" lang="en" class="hwp-main-menu__link-featured hwp-button hwp-button-- hwp-button--has-bg">⚠ Status Alert: Service Temporarily Unavailable</a>
+                                                                              
+    </div>
+</nav>
+
+      </div>
+  </div>
+</div>
+
+  </div>
+<div id="block-hwp-breadcrumbs">
+  
+    
+      
+  <nav  class="hwp-breadcrumbs hwp-bg-light-core" aria-labelledby="system-breadcrumb">
+    <div class="hwp-container hwp-container-px">
+      <p id="system-breadcrumb" hidden>Breadcrumbs</p>
+      <ol>
+                  <li>
+                          <a href="/">Home</a>
+                                      <span  class="material-icon material-icon--chevron-right" aria-hidden="true">chevron_right</span>
+                      </li>
+                  <li>
+                          <span>Status</span>
+                                  </li>
+              </ol>
+    </div>
+  </nav>
+
+  </div>
+<style>:root {
+    --hwp-font-light-text: #FFFFFF;
+    --hwp-font-light-link: #F3F4F4;
+    --hwp-font-dark-text: #1E1E1E;
+    --hwp-font-dark-link: #0A2240;
+    --hwp-bg-light-base: #F3F4F4;
+    --hwp-bg-light-alternative: #DCE2E2;
+    --hwp-bg-light-core: #FFFFFF;
+    --hwp-bg-dark-base: #0A2240;
+    --hwp-bg-dark-alternative: #656F75;
+    --hwp-bg-dark-core: #1E1E1E;
+    --hwp-button-light-primary: #FFFFFF;
+    --hwp-button-light-secondary: #DCE2E2;
+    --hwp-button-dark-primary: #0A2240;
+    --hwp-button-dark-secondary: #656F75;
+    --hwp-button-strong-primary: #A51C30;
+    --hwp-button-strong-secondary: #A51C30;
+    --hwp-accent-light-regular: #FFFFFF;
+    --hwp-accent-light-vibrant: #F3F4F4;
+    --hwp-accent-dark-regular: #A51C30;
+    --hwp-accent-dark-vibrant: #0A2240;
+  }</style>
+
+  </div>
+
+  </header>
+
+  
+  
+
+  
+
+  
+
+  
+
+  <main lang="en" id="main-content" role="main" aria-label="Status" aria-labelledby="page-title" tabindex="-1">
+    <div class="layout-content">
+        <div>
+    <div data-drupal-messages-fallback class="hidden"></div>
+
+<article lang="en" class="node node--type-hwp-page node--view-mode-full">
+  <div  class="hwp-page-title hwp-bg-dark-base">
+  <div class="hwp-container hwp-container-px hwp-py-32">
+    
+    <h1 class="text-large" id="page-title">
+      <span>Status</span>
+     </h1>
+    
+     </div>
+</div>
+
+        <div
+      class="hwp-container hwp-w-full hwp-py-32 lg:hwp-py-48 ">
+            <div class="hwp-flex hwp-flex-col hwp-flex-1 hwp-overflow-hidden ">
+                  <div class="hwp-mb-16 hwp-container-px">
+            
+            <div class="hwp-text-block field field--name-field-hwp-body field--type-text-long field--label-hidden"><div class="tex2jax_process"><div class="align-center hwp-media hwp-media--small">
+  
+  
+            <div class="field field--name-field-media-image field--type-image field--label-hidden">    <picture>
+                  <source srcset="/sites/g/files/omnuum821/files/styles/hwp_1_1__360x360_scale/public/2026-12/alert.png?itok=7vj5K60y 1x, /sites/g/files/omnuum821/files/styles/hwp_1_1__720x720_scale/public/2026-12/alert.png?itok=cvoPtb5k 2x" media="all and (min-width: 0)" type="image/png" width="360" height="360">
+                  <img loading="eager" width="360" height="360" src="/sites/g/files/omnuum821/files/styles/hwp_1_1__360x360_scale/public/2026-12/alert.png?itok=7vj5K60y" alt>
+
+  </picture>
+
+</div>
+      
+</div>
+<h2 class="text-align-center"><strong>Service Temporarily Unavailable</strong></h2><p>&nbsp;</p><p>Harvard Dataverse is currently unavailable. We are working to restore service as soon as possible. Once restored, the system will operate in a reduced capacity for the duration of the winter break. Please check back for updates.<br>(<em>Last updated: December 22, 2026, at 12:40 PM</em>)</p></div></div>
+      
+          </div>
+        
+                      </div>
+    </div>
+  
+  </article>
+
+  </div>
+
+    </div>
+            <div>
+    <div id="block-hwp-global-widget-hwp-page">
+  
+    
+      
+  </div>
+
+  </div>
+
+    
+      </main>
+
+      <footer role="contentinfo">
+        <div>
+    <div id="block-hwp-footer-content">
+  
+    
+      
+
+  
+<div  class="footer-site footer-site--columns hwp-bg-light-alternative hwp-text-16 hwp-leading-150">
+      <div class="hwp-container hwp-container-px hwp-pt-24 hwp-pb-32 lg:hwp-pt-40">
+      <div class="hwp-mb-24 lg:hwp-mb-32 hwp-footer__logo-container ">
+                                            <div class="hwp-flex hwp-flex-col ">
+                <span class="hwp-text-20 lg:hwp-text-24">Dataverse Support</span>
+                              </div>
+                                    </div>
+      <div class="lg:hwp-gap-40 hwp-footer__left-aligned lg:hwp-flex">
+        <div class="lg:hwp-w-1/3 xl:hwp-w-1/4">
+          <div class="hwp-flex hwp-flex-col hwp-gap-24 ">
+                          <div></div>
+                                    <div class="hwp-gap-24 hwp-grid ">
+                                                                    </div>
+          </div>
+        </div>
+        <div class="hwp-mt-32 lg:hwp-w-2/3 xl:hwp-w-3/4 lg:hwp-mt-0 lg:hwp-flex lg:hwp-flex-col">
+              
+                                <div class="lg:hwp-text-right lg:hwp-mt-auto">
+            <a href="/login" class="hwp-py-8 hwp-mt-16 hwp-inline-flex">Admin login</a>
+          </div>
+        </div>
+      </div>
+    </div>
+        
+
+<div  class="hwp-global-footer hwp-bg-dark-core hwp-py-12 md:hwp-pb-20">
+  <div
+    class="hwp-container hwp-container-px hwp-text-16 hwp-text-white xl:hwp-flex
+     xl:hwp-gap-x-24 hwp-flex-wrap xl:hwp-items-center xl:hwp-justify-between">
+    <div class="hwp-global-footer__logo">
+      <a href="https://www.harvard.edu" class="hwp-inline-flex hwp-py-12">
+        
+<img
+   class="image"
+      src="/profiles/hwp_dstan/themes/hwp_hyard/hwp-goldin/images/svg/footer-logo.svg"
+  alt="Harvard University"
+        />
+      </a>
+    </div>
+    <div class="hwp-global-footer__copyright hwp-py-20 md:hwp-py-0">
+      Copyright © 2026 The President and Fellows of Harvard College
+    </div>
+    <div class="hwp-global-footer__menu hwp-flex hwp-flex-col md:hwp-flex-row md:hwp-gap-x-32 xl:hwp-ml-auto">
+                        <a href="https://accessibility.harvard.edu/" class="hwp-py-12">Accessibility</a>
+                  <a href="https://accessibility.huit.harvard.edu/digital-accessibility-policy" class="hwp-py-12">Digital Accessibility</a>
+                  <a href="https://www.harvard.edu/copyright-issue/" class="hwp-py-12">Report Copyright Infringement</a>
+                  <a href="https://privsec.harvard.edu/harvard-university-umbrella-privacy-statement" class="hwp-py-12">Privacy Statement</a>
+                  </div>
+  </div>
+</div>
+  </div>
+
+  </div>
+
+  </div>
+
+    </footer>
+  
+</div>
+  </div>
+
+    <script>window.dataLayer = window.dataLayer || []; window.dataLayer.push({"drupalLanguage":"en","drupalCountry":null,"siteName":"Dataverse Support","entityCreated":"1797958581","entityType":"node","content_type":"hwp_page","entityId":"1745451","content_title":"Status","primaryCategory":"status","userUid":0,"harvard_affiliation_name":"central administration","harvard_affiliation_short_name":"CADM","site_type":"department_initiative_center_program","site_section":"external public facing","platform_name":"harvardsites_drupal","site_page_count_level":"50-100"});</script>
+
+    <script type="application/json" data-drupal-selector="drupal-settings-json">{"path":{"baseUrl":"\/","pathPrefix":"","currentPath":"node\/1745451","currentPathIsAdmin":false,"isFront":false,"currentLanguage":"en"},"pluralDelimiter":"\u0003","suppressDeprecationErrors":true,"dataLayer":{"defaultLang":"en","languages":{"en":{"id":"en","name":"English","direction":"ltr","weight":0}}},"mathjax":{"config_type":1,"config":{"tex2jax":{"inlineMath":[["{$","$}"],["\\(","\\)"]],"processEscapes":"true"},"showProcessingMessages":"false","messageStyle":"none"}},"data":{"extlink":{"extTarget":false,"extTargetAppendNewWindowDisplay":true,"extTargetAppendNewWindowLabel":"","extTargetNoOverride":true,"extNofollow":true,"extTitleNoOverride":false,"extNoreferrer":true,"extFollowNoOverride":true,"extClass":"0","extLabel":"(link is external)","extImgClass":false,"extSubdomains":false,"extExclude":"","extInclude":"","extCssExclude":"","extCssInclude":"","extCssExplicit":"","extAlert":false,"extAlertText":"This link will take you to an external web site. We are not responsible for their content.","extHideIcons":false,"mailtoClass":"0","telClass":"0","mailtoLabel":"(link sends email)","telLabel":"","extUseFontAwesome":false,"extIconPlacement":"append","extPreventOrphan":false,"extFaLinkClasses":"open-in-new","extFaMailtoClasses":"fa fa-envelope-o","extAdditionalLinkClasses":"","extAdditionalMailtoClasses":"","extAdditionalTelClasses":"","extFaTelClasses":"fa fa-phone","allowedDomains":[],"extExcludeNoreferrer":""}},"ajaxTrustedUrl":{"form_action_p_pvdeGsVG5zNF_XLGPTvYSKCf43t8qZYSwcfZl2uzM":true},"nodeBundle":"hwp_page","nodeTitle":"Status","baseFullUrl":"https:\/\/support.dataverse.harvard.edu\/status","user":{"uid":0,"permissionsHash":"49525e6afb963286b999c919b81585aa1fd5cae519a6ad79c72c2cad68334bc9"}}</script>
+<script src="/core/assets/vendor/jquery/jquery.min.js?v=4.0.0"></script>
+<script src="/sites/g/files/omnuum821/files/js/js_0Pj63T7wcnmVUFqGn0v3ay5RN1f3-bDmDEX6EkU8BkQ.js?scope=footer&amp;delta=1&amp;language=en&amp;theme=hwp_hyard&amp;include=eJxljOEKwyAMhF-o4iNJrAe6aSIx7dq3nxQG3fYnR777uERGlU6oj8i0F9Gx5FcPaRhxWEXh1wrSYCI1zpzc8Kukz0rADra_CRxWCz8vnE_S5IlZNl7Rpu7i_KC3tlFhN6vtxkYxuAxKX-ZFS-sqO-5Y1ChWuOsujSw_6PADtvU37aRfwQ"></script>
+<script src="/profiles/hwp_dstan/themes/hwp_hyard/hwp-goldin/dist/js/02-molecules/announcement-banner/announcement-banner.js?tptmp6" type="module"></script>
+<script src="/profiles/hwp_dstan/themes/hwp_hyard/hwp-goldin/dist/js/02-molecules/navigation/main-menu/main-menu.js?tptmp6" type="module"></script>
+<script src="/profiles/hwp_dstan/themes/hwp_hyard/hwp-goldin/dist/js/03-organisms/header-site/header-site.js?tptmp6" type="module"></script>
+<script src="//siteimproveanalytics.com/js/siteanalyze_2992.js"></script>
+<script src="/sites/g/files/omnuum821/files/js/js_JZALbP0fDeWVguvBwfi7N3-lTZYui-ShnM5jGCzBQRA.js?scope=footer&amp;delta=6&amp;language=en&amp;theme=hwp_hyard&amp;include=eJxljOEKwyAMhF-o4iNJrAe6aSIx7dq3nxQG3fYnR777uERGlU6oj8i0F9Gx5FcPaRhxWEXh1wrSYCI1zpzc8Kukz0rADra_CRxWCz8vnE_S5IlZNl7Rpu7i_KC3tlFhN6vtxkYxuAxKX-ZFS-sqO-5Y1ChWuOsujSw_6PADtvU37aRfwQ"></script>
+<script src="/profiles/hwp_dstan/themes/hwp_hyard/hwp-goldin/dist/js/03-organisms/sortable-table/sortable-table.js?tptmp6" type="module"></script>
+<script src="/sites/g/files/omnuum821/files/js/js_2pJGfzQIH-8Y2X0BfYkXsoTiJBGdbf1U4C-rHcQhIvY.js?scope=footer&amp;delta=8&amp;language=en&amp;theme=hwp_hyard&amp;include=eJxljOEKwyAMhF-o4iNJrAe6aSIx7dq3nxQG3fYnR777uERGlU6oj8i0F9Gx5FcPaRhxWEXh1wrSYCI1zpzc8Kukz0rADra_CRxWCz8vnE_S5IlZNl7Rpu7i_KC3tlFhN6vtxkYxuAxKX-ZFS-sqO-5Y1ChWuOsujSw_6PADtvU37aRfwQ"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.9/MathJax.js?config=TeX-AMS-MML_HTMLorMML,Safe"></script>
+<script src="/sites/g/files/omnuum821/files/js/js_BfR4ra0h4kD_fzTnAiRCgqZ0srR2qBsCwd8hNiCZwhw.js?scope=footer&amp;delta=10&amp;language=en&amp;theme=hwp_hyard&amp;include=eJxljOEKwyAMhF-o4iNJrAe6aSIx7dq3nxQG3fYnR777uERGlU6oj8i0F9Gx5FcPaRhxWEXh1wrSYCI1zpzc8Kukz0rADra_CRxWCz8vnE_S5IlZNl7Rpu7i_KC3tlFhN6vtxkYxuAxKX-ZFS-sqO-5Y1ChWuOsujSw_6PADtvU37aRfwQ"></script>
+
+  </body>
+</html>

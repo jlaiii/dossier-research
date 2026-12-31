@@ -1,0 +1,3994 @@
+[
+ {
+  "doi": "https://doi.org/10.1002/advs.202521819",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2026-01-28",
+  "cited_by_count": 26,
+  "id": "https://openalex.org/W7125968982"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s42003-026-09685-w",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2026-02-20",
+  "cited_by_count": 14,
+  "id": "https://openalex.org/W7130655536"
+ },
+ {
+  "doi": "https://doi.org/10.1002/advs.74735",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2026-03-09",
+  "cited_by_count": 6,
+  "id": "https://openalex.org/W7134261596"
+ },
+ {
+  "doi": "https://doi.org/10.1186/s12917-026-05459-y",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2026-05-09",
+  "cited_by_count": 6,
+  "id": "https://openalex.org/W7160623326"
+ },
+ {
+  "doi": "https://doi.org/10.3390/biomedicines14050998",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2026-04-27",
+  "cited_by_count": 5,
+  "id": "https://openalex.org/W7160120528"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s42003-023-04846-7",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2023-04-28",
+  "cited_by_count": 57,
+  "id": "https://openalex.org/W4367311948"
+ },
+ {
+  "doi": "https://doi.org/10.1186/s13040-024-00368-y",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2024-06-11",
+  "cited_by_count": 42,
+  "id": "https://openalex.org/W4399515704"
+ },
+ {
+  "doi": "https://doi.org/10.1002/advs.202512196",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2025-12-12",
+  "cited_by_count": 19,
+  "id": "https://openalex.org/W4417289771"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s42003-025-09482-x",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2026-01-03",
+  "cited_by_count": 4,
+  "id": "https://openalex.org/W7118068591"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s43856-026-01395-y",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2026-03-02",
+  "cited_by_count": 4,
+  "id": "https://openalex.org/W7133220368"
+ },
+ {
+  "doi": "https://doi.org/10.1186/s12909-026-08600-5",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2026-03-02",
+  "cited_by_count": 3,
+  "id": "https://openalex.org/W7133212196"
+ },
+ {
+  "doi": "https://doi.org/10.1099/acmi.0.001097.v3",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2026-05-01",
+  "cited_by_count": 3,
+  "id": "https://openalex.org/W7160893227"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s42003-026-10360-3",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2026-06-03",
+  "cited_by_count": 3,
+  "id": "https://openalex.org/W7163394630"
+ },
+ {
+  "doi": "https://doi.org/10.1016/j.cub.2019.08.015",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2019-08-29",
+  "cited_by_count": 71,
+  "id": "https://openalex.org/W2971266839"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s42003-024-07398-6",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2024-12-19",
+  "cited_by_count": 30,
+  "id": "https://openalex.org/W4405566765"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s44172-025-00563-7",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2025-12-08",
+  "cited_by_count": 16,
+  "id": "https://openalex.org/W4417113279"
+ },
+ {
+  "doi": "https://doi.org/10.3390/cimb48050515",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2026-05-15",
+  "cited_by_count": 2,
+  "id": "https://openalex.org/W7161637673"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s42003-026-10158-3",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2026-05-21",
+  "cited_by_count": 2,
+  "id": "https://openalex.org/W7162027075"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s42003-025-07804-7",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2025-03-13",
+  "cited_by_count": 12,
+  "id": "https://openalex.org/W4408389310"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s42003-025-07598-8",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2025-02-04",
+  "cited_by_count": 11,
+  "id": "https://openalex.org/W4407129358"
+ },
+ {
+  "doi": "https://doi.org/10.1016/j.devcel.2025.05.002",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2025-05-27",
+  "cited_by_count": 11,
+  "id": "https://openalex.org/W4410776377"
+ },
+ {
+  "doi": "https://doi.org/10.1186/s12888-026-07961-x",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2026-03-10",
+  "cited_by_count": 1,
+  "id": "https://openalex.org/W7134831888"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s41419-026-08725-x",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2026-04-11",
+  "cited_by_count": 1,
+  "id": "https://openalex.org/W7153581380"
+ },
+ {
+  "doi": "https://doi.org/10.1186/s12891-026-09855-1",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2026-04-20",
+  "cited_by_count": 1,
+  "id": "https://openalex.org/W7154996602"
+ },
+ {
+  "doi": "https://doi.org/10.1186/s12933-026-03278-x",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2026-08-07",
+  "cited_by_count": 1,
+  "id": "https://openalex.org/W7196955942"
+ },
+ {
+  "doi": "https://doi.org/10.1111/cns.70563",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2025-08-26",
+  "cited_by_count": 6,
+  "id": "https://openalex.org/W4413701743"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s42003-023-05364-2",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2023-10-17",
+  "cited_by_count": 17,
+  "id": "https://openalex.org/W4387702452"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s42003-024-06952-6",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2024-10-29",
+  "cited_by_count": 11,
+  "id": "https://openalex.org/W4403873341"
+ },
+ {
+  "doi": "https://doi.org/10.1186/s12915-021-01119-9",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2021-09-14",
+  "cited_by_count": 20,
+  "id": "https://openalex.org/W3199168754"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s42003-021-01740-y",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2021-02-17",
+  "cited_by_count": 19,
+  "id": "https://openalex.org/W3130918360"
+ },
+ {
+  "doi": "https://doi.org/10.1186/s12905-025-04159-3",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2025-11-22",
+  "cited_by_count": 4,
+  "id": "https://openalex.org/W4416529011"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s42003-025-09220-3",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2025-12-24",
+  "cited_by_count": 4,
+  "id": "https://openalex.org/W7117116107"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s42003-023-04784-4",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2023-04-22",
+  "cited_by_count": 11,
+  "id": "https://openalex.org/W4366769294"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s43856-023-00296-8",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2023-05-20",
+  "cited_by_count": 11,
+  "id": "https://openalex.org/W4377137291"
+ },
+ {
+  "doi": "https://doi.org/10.3390/diagnostics15020186",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2025-01-14",
+  "cited_by_count": 3,
+  "id": "https://openalex.org/W4406381851"
+ },
+ {
+  "doi": "https://doi.org/10.1016/j.dib.2019.104968",
+  "is_retracted": false,
+  "type": "data-paper",
+  "publication_date": "2019-12-09",
+  "cited_by_count": 7,
+  "id": "https://openalex.org/W2992098516"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s42003-025-08408-x",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2025-07-10",
+  "cited_by_count": 1,
+  "id": "https://openalex.org/W4412152267"
+ },
+ {
+  "doi": "https://doi.org/10.1016/j.cirep.2025.200259",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2025-10-30",
+  "cited_by_count": 1,
+  "id": "https://openalex.org/W4415714321"
+ },
+ {
+  "doi": "https://doi.org/10.1016/j.celrep.2026.117891",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2026-09-01",
+  "cited_by_count": 0,
+  "id": "https://openalex.org/W4410830211"
+ },
+ {
+  "doi": "https://doi.org/10.1016/j.cirep.2025.200257",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2025-10-22",
+  "cited_by_count": 0,
+  "id": "https://openalex.org/W4415422682"
+ },
+ {
+  "doi": "https://doi.org/10.1186/s12893-025-03407-5",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2025-12-09",
+  "cited_by_count": 0,
+  "id": "https://openalex.org/W4417142812"
+ },
+ {
+  "doi": "https://doi.org/10.3390/ani16040621",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2026-02-15",
+  "cited_by_count": 0,
+  "id": "https://openalex.org/W7129025663"
+ },
+ {
+  "doi": "https://doi.org/10.1186/s12872-026-05616-z",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2026-02-26",
+  "cited_by_count": 0,
+  "id": "https://openalex.org/W7131630098"
+ },
+ {
+  "doi": "https://doi.org/10.1186/s13578-026-01562-7",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2026-04-03",
+  "cited_by_count": 0,
+  "id": "https://openalex.org/W7149008468"
+ },
+ {
+  "doi": "https://doi.org/10.1186/s12880-026-02397-x",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2026-05-05",
+  "cited_by_count": 0,
+  "id": "https://openalex.org/W7160279339"
+ },
+ {
+  "doi": "https://doi.org/10.1186/s12964-026-02983-0",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2026-06-03",
+  "cited_by_count": 0,
+  "id": "https://openalex.org/W7163418596"
+ },
+ {
+  "doi": "https://doi.org/10.1186/s12870-026-09553-z",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2026-07-23",
+  "cited_by_count": 0,
+  "id": "https://openalex.org/W7170187011"
+ },
+ {
+  "doi": "https://doi.org/10.3390/bs16091644",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2026-09-14",
+  "cited_by_count": 0,
+  "id": "https://openalex.org/W7213134452"
+ },
+ {
+  "doi": "https://doi.org/10.34133/cbsystems.0714",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2026-01-01",
+  "cited_by_count": 0,
+  "id": "https://openalex.org/W7213470085"
+ },
+ {
+  "doi": "https://doi.org/10.1002/cre2.70495",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2026-10-25",
+  "cited_by_count": 0,
+  "id": "https://openalex.org/W7223558893"
+ },
+ {
+  "doi": "https://doi.org/10.3389/fnagi.2025.1615399",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2025-06-23",
+  "cited_by_count": 26,
+  "id": "https://openalex.org/W4411572685"
+ },
+ {
+  "doi": "https://doi.org/10.3389/fmed.2026.1754916",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2026-02-18",
+  "cited_by_count": 9,
+  "id": "https://openalex.org/W7130331394"
+ },
+ {
+  "doi": "https://doi.org/10.3389/fmed.2025.1747975",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2026-01-21",
+  "cited_by_count": 5,
+  "id": "https://openalex.org/W7125226568"
+ },
+ {
+  "doi": "https://doi.org/10.3389/fnagi.2023.1269952",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2023-11-16",
+  "cited_by_count": 50,
+  "id": "https://openalex.org/W4388769008"
+ },
+ {
+  "doi": "https://doi.org/10.3389/fneur.2025.1524324",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2025-02-04",
+  "cited_by_count": 18,
+  "id": "https://openalex.org/W4407134619"
+ },
+ {
+  "doi": "https://doi.org/10.3389/fpsyt.2025.1610894",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2025-06-03",
+  "cited_by_count": 18,
+  "id": "https://openalex.org/W4411006062"
+ },
+ {
+  "doi": "https://doi.org/10.3389/fmed.2026.1760680",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2026-03-27",
+  "cited_by_count": 4,
+  "id": "https://openalex.org/W7141396402"
+ },
+ {
+  "doi": "https://doi.org/10.3389/fmed.2026.1772639",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2026-03-23",
+  "cited_by_count": 3,
+  "id": "https://openalex.org/W7140087346"
+ },
+ {
+  "doi": "https://doi.org/10.3389/fbioe.2026.1797065",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2026-05-28",
+  "cited_by_count": 3,
+  "id": "https://openalex.org/W7162689058"
+ },
+ {
+  "doi": "https://doi.org/10.3389/fmed.2026.1743180",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2026-04-01",
+  "cited_by_count": 2,
+  "id": "https://openalex.org/W7147656778"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s44321-026-00465-x",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2026-06-19",
+  "cited_by_count": 2,
+  "id": "https://openalex.org/W7165394279"
+ },
+ {
+  "doi": "https://doi.org/10.3389/fphys.2026.1886499",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2026-07-08",
+  "cited_by_count": 2,
+  "id": "https://openalex.org/W7167738035"
+ },
+ {
+  "doi": "https://doi.org/10.3389/fpsyt.2024.1507856",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2024-12-16",
+  "cited_by_count": 25,
+  "id": "https://openalex.org/W4405456365"
+ },
+ {
+  "doi": "https://doi.org/10.3389/fneur.2024.1387060",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2024-06-06",
+  "cited_by_count": 21,
+  "id": "https://openalex.org/W4399524358"
+ },
+ {
+  "doi": "https://doi.org/10.23736/s1973-9087.25.09034-3",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2025-10-01",
+  "cited_by_count": 8,
+  "id": "https://openalex.org/W4415664050"
+ },
+ {
+  "doi": "https://doi.org/10.3389/fbioe.2026.1752244",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2026-02-12",
+  "cited_by_count": 1,
+  "id": "https://openalex.org/W7128737238"
+ },
+ {
+  "doi": "https://doi.org/10.3389/fdgth.2026.1774844",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2026-03-02",
+  "cited_by_count": 1,
+  "id": "https://openalex.org/W7133200429"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s12276-026-01764-6",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2026-07-02",
+  "cited_by_count": 1,
+  "id": "https://openalex.org/W7166867081"
+ },
+ {
+  "doi": "https://doi.org/10.3390/diagnostics16152420",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2026-07-31",
+  "cited_by_count": 1,
+  "id": "https://openalex.org/W7172019366"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s44319-026-00931-0",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2026-09-25",
+  "cited_by_count": 1,
+  "id": "https://openalex.org/W7214398884"
+ },
+ {
+  "doi": "https://doi.org/10.3389/fmicb.2025.1601292",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2025-06-18",
+  "cited_by_count": 6,
+  "id": "https://openalex.org/W4411395131"
+ },
+ {
+  "doi": "https://doi.org/10.3389/fbioe.2025.1622679",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2025-09-10",
+  "cited_by_count": 6,
+  "id": "https://openalex.org/W4414100273"
+ },
+ {
+  "doi": "https://doi.org/10.3389/fmed.2025.1483273",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2025-03-12",
+  "cited_by_count": 5,
+  "id": "https://openalex.org/W4408378336"
+ },
+ {
+  "doi": "https://doi.org/10.3389/finsc.2025.1593907",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2025-06-13",
+  "cited_by_count": 4,
+  "id": "https://openalex.org/W4411291700"
+ },
+ {
+  "doi": "https://doi.org/10.1002/ece3.10748",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2023-11-28",
+  "cited_by_count": 13,
+  "id": "https://openalex.org/W4389090487"
+ },
+ {
+  "doi": "https://doi.org/10.1186/s40001-024-01817-4",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2024-04-24",
+  "cited_by_count": 9,
+  "id": "https://openalex.org/W4395071195"
+ },
+ {
+  "doi": "https://doi.org/10.3389/fneur.2025.1599135",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2025-10-30",
+  "cited_by_count": 3,
+  "id": "https://openalex.org/W4415685446"
+ },
+ {
+  "doi": "https://doi.org/10.3389/fneur.2025.1601778",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2025-05-21",
+  "cited_by_count": 2,
+  "id": "https://openalex.org/W4410572267"
+ },
+ {
+  "doi": "https://doi.org/10.3389/fgene.2025.1576125",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2025-06-27",
+  "cited_by_count": 2,
+  "id": "https://openalex.org/W4411706413"
+ },
+ {
+  "doi": "https://doi.org/10.3389/fnagi.2025.1656854",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2025-10-20",
+  "cited_by_count": 2,
+  "id": "https://openalex.org/W4415363827"
+ },
+ {
+  "doi": "https://doi.org/10.3389/fphar.2025.1714879",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2025-12-02",
+  "cited_by_count": 2,
+  "id": "https://openalex.org/W4416896297"
+ },
+ {
+  "doi": "https://doi.org/10.3389/fmicb.2020.596681",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2020-12-22",
+  "cited_by_count": 11,
+  "id": "https://openalex.org/W3114078141"
+ },
+ {
+  "doi": "https://doi.org/10.3389/fcvm.2022.921753",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2022-07-22",
+  "cited_by_count": 7,
+  "id": "https://openalex.org/W4286470861"
+ },
+ {
+  "doi": "https://doi.org/10.3389/fnmol.2022.922665",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2022-07-28",
+  "cited_by_count": 7,
+  "id": "https://openalex.org/W4288084657"
+ },
+ {
+  "doi": "https://doi.org/10.3389/fneur.2025.1602006",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2025-05-22",
+  "cited_by_count": 1,
+  "id": "https://openalex.org/W4410870768"
+ },
+ {
+  "doi": "https://doi.org/10.3389/fchem.2025.1622511",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2025-06-09",
+  "cited_by_count": 1,
+  "id": "https://openalex.org/W4411131354"
+ },
+ {
+  "doi": "https://doi.org/10.3389/fgene.2025.1648077",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2025-11-07",
+  "cited_by_count": 1,
+  "id": "https://openalex.org/W4415974914"
+ },
+ {
+  "doi": "https://doi.org/10.3389/fphar.2023.1304996",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2024-01-03",
+  "cited_by_count": 3,
+  "id": "https://openalex.org/W4390540896"
+ },
+ {
+  "doi": "https://doi.org/10.3389/fonc.2024.1431318",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2024-06-13",
+  "cited_by_count": 2,
+  "id": "https://openalex.org/W4399652828"
+ },
+ {
+  "doi": "https://doi.org/10.3389/fmed.2026.1750664",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2026-02-12",
+  "cited_by_count": 0,
+  "id": "https://openalex.org/W7128704873"
+ },
+ {
+  "doi": "https://doi.org/10.3389/fmed.2026.1779898",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2026-03-16",
+  "cited_by_count": 0,
+  "id": "https://openalex.org/W7137181054"
+ },
+ {
+  "doi": "https://doi.org/10.3389/fmed.2026.1834294",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2026-05-29",
+  "cited_by_count": 0,
+  "id": "https://openalex.org/W7162778965"
+ },
+ {
+  "doi": "https://doi.org/10.3389/fmed.2026.1869096",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2026-06-29",
+  "cited_by_count": 0,
+  "id": "https://openalex.org/W7166557632"
+ },
+ {
+  "doi": "https://doi.org/10.3389/finsc.2026.1913734",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2026-08-19",
+  "cited_by_count": 0,
+  "id": "https://openalex.org/W7203734634"
+ },
+ {
+  "doi": "https://doi.org/10.3389/fcell.2026.1888879",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2026-08-21",
+  "cited_by_count": 0,
+  "id": "https://openalex.org/W7203898646"
+ },
+ {
+  "doi": "https://doi.org/10.3389/fncel.2026.1922426",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2026-09-28",
+  "cited_by_count": 0,
+  "id": "https://openalex.org/W7214528726"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s12276-026-01864-3",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2026-10-07",
+  "cited_by_count": 0,
+  "id": "https://openalex.org/W7220839823"
+ },
+ {
+  "doi": "https://doi.org/10.3389/fpls.2026.2001245",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2026-10-15",
+  "cited_by_count": 0,
+  "id": "https://openalex.org/W7221976788"
+ },
+ {
+  "doi": "https://doi.org/10.1002/ece3.74546",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2026-11-02",
+  "cited_by_count": 0,
+  "id": "https://openalex.org/W7225086122"
+ },
+ {
+  "doi": "https://doi.org/10.3389/fendo.2026.1997068",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2026-11-02",
+  "cited_by_count": 0,
+  "id": "https://openalex.org/W7225116084"
+ },
+ {
+  "doi": "https://doi.org/10.1057/s41599-025-04878-w",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2025-04-19",
+  "cited_by_count": 117,
+  "id": "https://openalex.org/W4409599930"
+ },
+ {
+  "doi": "https://doi.org/10.1172/jci197346",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2026-03-16",
+  "cited_by_count": 28,
+  "id": "https://openalex.org/W7136080593"
+ },
+ {
+  "doi": "https://doi.org/10.3389/fpsyg.2026.1906199",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2026-08-28",
+  "cited_by_count": 28,
+  "id": "https://openalex.org/W7204495850"
+ },
+ {
+  "doi": "https://doi.org/10.3389/fpsyg.2025.1699756",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2026-01-14",
+  "cited_by_count": 15,
+  "id": "https://openalex.org/W7123667862"
+ },
+ {
+  "doi": "https://doi.org/10.3389/fpsyg.2026.1787259",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2026-03-02",
+  "cited_by_count": 14,
+  "id": "https://openalex.org/W7133240279"
+ },
+ {
+  "doi": "https://doi.org/10.1186/s13073-024-01352-1",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2024-06-07",
+  "cited_by_count": 49,
+  "id": "https://openalex.org/W4399439263"
+ },
+ {
+  "doi": "https://doi.org/10.3389/fpubh.2025.1507882",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2025-03-12",
+  "cited_by_count": 38,
+  "id": "https://openalex.org/W4408378999"
+ },
+ {
+  "doi": "https://doi.org/10.3389/fpubh.2026.1720620",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2026-02-04",
+  "cited_by_count": 8,
+  "id": "https://openalex.org/W7127700067"
+ },
+ {
+  "doi": "https://doi.org/10.3389/fpubh.2025.1497079",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2025-01-17",
+  "cited_by_count": 20,
+  "id": "https://openalex.org/W4406548589"
+ },
+ {
+  "doi": "https://doi.org/10.3389/fpubh.2025.1735170",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2026-01-06",
+  "cited_by_count": 4,
+  "id": "https://openalex.org/W7118790190"
+ },
+ {
+  "doi": "https://doi.org/10.1172/jci200857",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2026-03-24",
+  "cited_by_count": 4,
+  "id": "https://openalex.org/W7140178915"
+ },
+ {
+  "doi": "https://doi.org/10.3389/fpubh.2026.1785053",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2026-03-31",
+  "cited_by_count": 3,
+  "id": "https://openalex.org/W7144009861"
+ },
+ {
+  "doi": "https://doi.org/10.3389/fpsyg.2026.1896371",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2026-07-29",
+  "cited_by_count": 3,
+  "id": "https://openalex.org/W7171626396"
+ },
+ {
+  "doi": "https://doi.org/10.1172/jci168146",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2023-12-01",
+  "cited_by_count": 43,
+  "id": "https://openalex.org/W4387308006"
+ },
+ {
+  "doi": "https://doi.org/10.3389/fpubh.2024.1415882",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2024-09-09",
+  "cited_by_count": 28,
+  "id": "https://openalex.org/W4402381477"
+ },
+ {
+  "doi": "https://doi.org/10.1172/jci.insight.198349",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2026-04-07",
+  "cited_by_count": 2,
+  "id": "https://openalex.org/W7151354349"
+ },
+ {
+  "doi": "https://doi.org/10.1093/hr/uhaf087",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2025-04-21",
+  "cited_by_count": 12,
+  "id": "https://openalex.org/W4410620871"
+ },
+ {
+  "doi": "https://doi.org/10.1016/j.jare.2025.09.012",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2025-09-09",
+  "cited_by_count": 11,
+  "id": "https://openalex.org/W4414159926"
+ },
+ {
+  "doi": "https://doi.org/10.1172/jci186143",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2025-10-01",
+  "cited_by_count": 10,
+  "id": "https://openalex.org/W4414645415"
+ },
+ {
+  "doi": "https://doi.org/10.1172/jci183761",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2025-08-05",
+  "cited_by_count": 9,
+  "id": "https://openalex.org/W4412989569"
+ },
+ {
+  "doi": "https://doi.org/10.1172/jci.insight.191979",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2026-05-22",
+  "cited_by_count": 1,
+  "id": "https://openalex.org/W7161960269"
+ },
+ {
+  "doi": "https://doi.org/10.1111/imm.70123",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2026-02-10",
+  "cited_by_count": 1,
+  "id": "https://openalex.org/W7128499908"
+ },
+ {
+  "doi": "https://doi.org/10.1172/jci.insight.182135",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2026-03-19",
+  "cited_by_count": 1,
+  "id": "https://openalex.org/W7138889355"
+ },
+ {
+  "doi": "https://doi.org/10.1177/23821205261422881",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2026-04-15",
+  "cited_by_count": 1,
+  "id": "https://openalex.org/W7154459607"
+ },
+ {
+  "doi": "https://doi.org/10.3389/fpubh.2026.1791759",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2026-05-04",
+  "cited_by_count": 1,
+  "id": "https://openalex.org/W7160203369"
+ },
+ {
+  "doi": "https://doi.org/10.3389/fpsyg.2026.1893721",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2026-10-02",
+  "cited_by_count": 1,
+  "id": "https://openalex.org/W7215098844"
+ },
+ {
+  "doi": "https://doi.org/10.3389/fpsyg.2026.1908710",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2026-10-27",
+  "cited_by_count": 1,
+  "id": "https://openalex.org/W7223975577"
+ },
+ {
+  "doi": "https://doi.org/10.1016/j.heliyon.2024.e27374",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2024-03-01",
+  "cited_by_count": 15,
+  "id": "https://openalex.org/W4392455334"
+ },
+ {
+  "doi": "https://doi.org/10.1016/j.heliyon.2024.e39270",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2024-10-01",
+  "cited_by_count": 14,
+  "id": "https://openalex.org/W4403521685"
+ },
+ {
+  "doi": "https://doi.org/10.1242/jeb.246659",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2023-12-08",
+  "cited_by_count": 16,
+  "id": "https://openalex.org/W4388531831"
+ },
+ {
+  "doi": "https://doi.org/10.3390/fi15090287",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2023-08-24",
+  "cited_by_count": 13,
+  "id": "https://openalex.org/W4386138082"
+ },
+ {
+  "doi": "https://doi.org/10.1007/s10278-025-01491-w",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2025-04-09",
+  "cited_by_count": 3,
+  "id": "https://openalex.org/W4409285308"
+ },
+ {
+  "doi": "https://doi.org/10.3389/fpsyg.2025.1680581",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2025-09-25",
+  "cited_by_count": 2,
+  "id": "https://openalex.org/W4414520035"
+ },
+ {
+  "doi": "https://doi.org/10.1172/jci192090",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2025-09-30",
+  "cited_by_count": 2,
+  "id": "https://openalex.org/W4414681466"
+ },
+ {
+  "doi": "https://doi.org/10.1172/jci.insight.191419",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2025-11-10",
+  "cited_by_count": 1,
+  "id": "https://openalex.org/W4416737833"
+ },
+ {
+  "doi": "https://doi.org/10.1016/j.heliyon.2024.e35867",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2024-08-01",
+  "cited_by_count": 3,
+  "id": "https://openalex.org/W4401419062"
+ },
+ {
+  "doi": "https://doi.org/10.1007/s12070-023-04407-8",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2023-12-13",
+  "cited_by_count": 0,
+  "id": "https://openalex.org/W4389684059"
+ },
+ {
+  "doi": "https://doi.org/10.1172/jci.insight.201695",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2026-11-09",
+  "cited_by_count": 0,
+  "id": "https://openalex.org/W4415376893"
+ },
+ {
+  "doi": "https://doi.org/10.3389/fpubh.2026.1689311",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2026-03-09",
+  "cited_by_count": 0,
+  "id": "https://openalex.org/W7134286909"
+ },
+ {
+  "doi": "https://doi.org/10.3389/fpubh.2026.1772195",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2026-03-19",
+  "cited_by_count": 0,
+  "id": "https://openalex.org/W7138976315"
+ },
+ {
+  "doi": "https://doi.org/10.2147/ijgm.s572889",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2026-03-01",
+  "cited_by_count": 0,
+  "id": "https://openalex.org/W7140307870"
+ },
+ {
+  "doi": "https://doi.org/10.3389/fpsyg.2026.1852256",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2026-05-29",
+  "cited_by_count": 0,
+  "id": "https://openalex.org/W7162815605"
+ },
+ {
+  "doi": "https://doi.org/10.3389/fpsyg.2026.1829809",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2026-06-02",
+  "cited_by_count": 0,
+  "id": "https://openalex.org/W7163201157"
+ },
+ {
+  "doi": "https://doi.org/10.2196/80403",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2026-06-04",
+  "cited_by_count": 0,
+  "id": "https://openalex.org/W7163541566"
+ },
+ {
+  "doi": "https://doi.org/10.3389/fpsyg.2026.1833341",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2026-07-08",
+  "cited_by_count": 0,
+  "id": "https://openalex.org/W7167729601"
+ },
+ {
+  "doi": "https://doi.org/10.3390/genes17070809",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2026-07-16",
+  "cited_by_count": 0,
+  "id": "https://openalex.org/W7168695309"
+ },
+ {
+  "doi": "https://doi.org/10.3390/jcm15207971",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2026-10-15",
+  "cited_by_count": 0,
+  "id": "https://openalex.org/W7222105692"
+ },
+ {
+  "doi": "https://doi.org/10.3390/jcm15218699",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2026-11-07",
+  "cited_by_count": 0,
+  "id": "https://openalex.org/W7225641342"
+ },
+ {
+  "doi": "https://doi.org/10.1111/gbb.70079",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2026-11-09",
+  "cited_by_count": 0,
+  "id": "https://openalex.org/W7225723987"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s41586-024-08378-w",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2025-01-08",
+  "cited_by_count": 517,
+  "id": "https://openalex.org/W4406168947"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s41586-024-08465-y",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2025-02-12",
+  "cited_by_count": 335,
+  "id": "https://openalex.org/W4407392305"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s41586-024-07687-4",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2024-08-07",
+  "cited_by_count": 277,
+  "id": "https://openalex.org/W4401389039"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s41586-025-09258-7",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2025-07-09",
+  "cited_by_count": 100,
+  "id": "https://openalex.org/W4412151365"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s41586-025-09257-8",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2025-07-16",
+  "cited_by_count": 76,
+  "id": "https://openalex.org/W4412478931"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s41586-026-10392-z",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2026-04-15",
+  "cited_by_count": 30,
+  "id": "https://openalex.org/W7154510174"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s41586-026-10576-7",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2026-05-27",
+  "cited_by_count": 28,
+  "id": "https://openalex.org/W7162550045"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s41586-026-10156-9",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2026-01-26",
+  "cited_by_count": 15,
+  "id": "https://openalex.org/W7125733123"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s43587-026-01121-2",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2026-05-18",
+  "cited_by_count": 10,
+  "id": "https://openalex.org/W7161568978"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s41586-021-04051-8",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2021-12-08",
+  "cited_by_count": 171,
+  "id": "https://openalex.org/W4200457643"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s41586-021-03748-0",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2021-09-01",
+  "cited_by_count": 157,
+  "id": "https://openalex.org/W3198585701"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s41586-021-03593-1",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2021-05-26",
+  "cited_by_count": 140,
+  "id": "https://openalex.org/W3164945187"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s43587-023-00519-6",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2023-11-13",
+  "cited_by_count": 97,
+  "id": "https://openalex.org/W4388626094"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s41586-023-06694-1",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2023-11-29",
+  "cited_by_count": 84,
+  "id": "https://openalex.org/W4389132378"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s41586-022-05239-2",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2022-11-02",
+  "cited_by_count": 81,
+  "id": "https://openalex.org/W4307930460"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s41929-024-01199-0",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2024-07-19",
+  "cited_by_count": 67,
+  "id": "https://openalex.org/W4400831154"
+ },
+ {
+  "doi": "https://doi.org/10.1186/s13018-025-06207-y",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2025-08-21",
+  "cited_by_count": 28,
+  "id": "https://openalex.org/W4413401730"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s41586-025-09037-4",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2025-06-04",
+  "cited_by_count": 27,
+  "id": "https://openalex.org/W4411023364"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s41586-024-08414-9",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2025-01-15",
+  "cited_by_count": 24,
+  "id": "https://openalex.org/W4406385638"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s41586-026-10464-0",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2026-05-20",
+  "cited_by_count": 7,
+  "id": "https://openalex.org/W7161763393"
+ },
+ {
+  "doi": "https://doi.org/10.3390/metabo16090652",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2026-09-05",
+  "cited_by_count": 7,
+  "id": "https://openalex.org/W7211905649"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s41378-025-01105-z",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2026-03-09",
+  "cited_by_count": 5,
+  "id": "https://openalex.org/W7134241408"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s41586-019-1486-7",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2019-08-21",
+  "cited_by_count": 110,
+  "id": "https://openalex.org/W2969664237"
+ },
+ {
+  "doi": "https://doi.org/10.15252/msb.20145108",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2014-07-01",
+  "cited_by_count": 96,
+  "id": "https://openalex.org/W2109636601"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s41586-025-09376-2",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2025-08-20",
+  "cited_by_count": 17,
+  "id": "https://openalex.org/W4413345643"
+ },
+ {
+  "doi": "https://doi.org/10.26508/lsa.202503602",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2026-03-05",
+  "cited_by_count": 3,
+  "id": "https://openalex.org/W7133813257"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s41586-021-03200-3",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2021-02-10",
+  "cited_by_count": 62,
+  "id": "https://openalex.org/W3126840298"
+ },
+ {
+  "doi": "https://doi.org/10.1186/s13018-025-05485-w",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2025-01-19",
+  "cited_by_count": 14,
+  "id": "https://openalex.org/W4406586566"
+ },
+ {
+  "doi": "https://doi.org/10.1007/s11030-026-11625-z",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2026-06-15",
+  "cited_by_count": 2,
+  "id": "https://openalex.org/W7164833246"
+ },
+ {
+  "doi": "https://doi.org/10.1186/s13018-025-06054-x",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2025-07-12",
+  "cited_by_count": 11,
+  "id": "https://openalex.org/W4412360521"
+ },
+ {
+  "doi": "https://doi.org/10.1021/acs.jproteome.4c00522",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2024-08-12",
+  "cited_by_count": 22,
+  "id": "https://openalex.org/W4401499749"
+ },
+ {
+  "doi": "https://doi.org/10.1097/md.0000000000046932",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2026-01-16",
+  "cited_by_count": 1,
+  "id": "https://openalex.org/W7124834391"
+ },
+ {
+  "doi": "https://doi.org/10.1002/mco2.70902",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2026-08-14",
+  "cited_by_count": 1,
+  "id": "https://openalex.org/W7203449235"
+ },
+ {
+  "doi": "https://doi.org/10.1186/s13018-025-05572-y",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2025-02-15",
+  "cited_by_count": 8,
+  "id": "https://openalex.org/W4407592226"
+ },
+ {
+  "doi": "https://doi.org/10.1016/j.jtauto.2026.100357",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2026-02-20",
+  "cited_by_count": 1,
+  "id": "https://openalex.org/W7130719740"
+ },
+ {
+  "doi": "https://doi.org/10.3390/ma19102172",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2026-05-21",
+  "cited_by_count": 1,
+  "id": "https://openalex.org/W7161972320"
+ },
+ {
+  "doi": "https://doi.org/10.1016/j.mito.2017.09.004",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2017-10-04",
+  "cited_by_count": 33,
+  "id": "https://openalex.org/W2762368071"
+ },
+ {
+  "doi": "https://doi.org/10.1186/s13018-025-05683-6",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2025-03-14",
+  "cited_by_count": 5,
+  "id": "https://openalex.org/W4408463290"
+ },
+ {
+  "doi": "https://doi.org/10.1186/s13018-025-06150-y",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2025-08-07",
+  "cited_by_count": 5,
+  "id": "https://openalex.org/W4413036635"
+ },
+ {
+  "doi": "https://doi.org/10.3390/life15060942",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2025-06-12",
+  "cited_by_count": 3,
+  "id": "https://openalex.org/W4411241511"
+ },
+ {
+  "doi": "https://doi.org/10.3390/jpm15080378",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2025-08-14",
+  "cited_by_count": 3,
+  "id": "https://openalex.org/W4413969416"
+ },
+ {
+  "doi": "https://doi.org/10.26508/lsa.202403020",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2025-10-13",
+  "cited_by_count": 2,
+  "id": "https://openalex.org/W4415106482"
+ },
+ {
+  "doi": "https://doi.org/10.3390/life14091056",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2024-08-23",
+  "cited_by_count": 4,
+  "id": "https://openalex.org/W4401806129"
+ },
+ {
+  "doi": "https://doi.org/10.1186/s13018-025-06086-3",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2025-07-19",
+  "cited_by_count": 1,
+  "id": "https://openalex.org/W4412521363"
+ },
+ {
+  "doi": "https://doi.org/10.1161/jaha.125.048737",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2026-05-30",
+  "cited_by_count": 0,
+  "id": "https://openalex.org/W7162874498"
+ },
+ {
+  "doi": "https://doi.org/10.3390/life16071208",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2026-07-21",
+  "cited_by_count": 0,
+  "id": "https://openalex.org/W7169843651"
+ },
+ {
+  "doi": "https://doi.org/10.1186/s10020-026-01607-0",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2026-08-19",
+  "cited_by_count": 0,
+  "id": "https://openalex.org/W7203759475"
+ },
+ {
+  "doi": "https://doi.org/10.1097/md.0000000000051283",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2026-10-30",
+  "cited_by_count": 0,
+  "id": "https://openalex.org/W7225248947"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s43018-026-01270-8",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2026-11-13",
+  "cited_by_count": 0,
+  "id": "https://openalex.org/W7226011997"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s41586-026-11151-w",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2026-11-25",
+  "cited_by_count": 0,
+  "id": "https://openalex.org/W7239788027"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s41467-022-33157-4",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2022-09-23",
+  "cited_by_count": 356,
+  "id": "https://openalex.org/W4296833728"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s41467-022-34277-7",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2022-10-30",
+  "cited_by_count": 238,
+  "id": "https://openalex.org/W4307952312"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s41467-022-31772-9",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2022-07-11",
+  "cited_by_count": 236,
+  "id": "https://openalex.org/W4285094966"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s41467-023-42488-9",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2023-10-23",
+  "cited_by_count": 212,
+  "id": "https://openalex.org/W4387871244"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s41467-022-35074-y",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2022-12-01",
+  "cited_by_count": 179,
+  "id": "https://openalex.org/W4310701659"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s41467-024-50368-z",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2024-07-17",
+  "cited_by_count": 134,
+  "id": "https://openalex.org/W4400735200"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s41467-024-50903-y",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2024-08-10",
+  "cited_by_count": 99,
+  "id": "https://openalex.org/W4401478001"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s41467-021-21744-w",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2021-03-05",
+  "cited_by_count": 164,
+  "id": "https://openalex.org/W3133909759"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s41467-021-21734-y",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2021-03-05",
+  "cited_by_count": 124,
+  "id": "https://openalex.org/W3135640205"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s41467-021-22485-6",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2021-04-19",
+  "cited_by_count": 123,
+  "id": "https://openalex.org/W3153738948"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s41467-021-26617-w",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2021-11-11",
+  "cited_by_count": 105,
+  "id": "https://openalex.org/W3159347790"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s41467-021-23116-w",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2021-05-24",
+  "cited_by_count": 105,
+  "id": "https://openalex.org/W3164340785"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s41467-022-32984-9",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2022-09-05",
+  "cited_by_count": 102,
+  "id": "https://openalex.org/W4294636887"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s41467-022-33356-z",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2022-10-01",
+  "cited_by_count": 94,
+  "id": "https://openalex.org/W4298394948"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s41467-024-49125-z",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2024-06-01",
+  "cited_by_count": 77,
+  "id": "https://openalex.org/W4399262130"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s41467-023-39181-2",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2023-06-08",
+  "cited_by_count": 73,
+  "id": "https://openalex.org/W4379966503"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s41467-023-43283-2",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2023-11-17",
+  "cited_by_count": 70,
+  "id": "https://openalex.org/W4388770653"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s41467-024-49679-y",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2024-06-25",
+  "cited_by_count": 60,
+  "id": "https://openalex.org/W4400000533"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s41467-024-53692-6",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2024-10-28",
+  "cited_by_count": 56,
+  "id": "https://openalex.org/W4403841506"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s41467-024-49645-8",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2024-06-29",
+  "cited_by_count": 51,
+  "id": "https://openalex.org/W4400199299"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s41557-026-02111-y",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2026-03-19",
+  "cited_by_count": 9,
+  "id": "https://openalex.org/W7138968005"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s41467-020-17612-8",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2020-07-30",
+  "cited_by_count": 106,
+  "id": "https://openalex.org/W3046018570"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s41467-021-23224-7",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2021-05-31",
+  "cited_by_count": 88,
+  "id": "https://openalex.org/W3164066979"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s41467-022-28057-6",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2022-02-08",
+  "cited_by_count": 71,
+  "id": "https://openalex.org/W4210917511"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s41467-023-36382-7",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2023-02-09",
+  "cited_by_count": 57,
+  "id": "https://openalex.org/W4319751405"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s41557-023-01285-z",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2023-07-27",
+  "cited_by_count": 57,
+  "id": "https://openalex.org/W4385302598"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s41467-023-44003-6",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2023-12-12",
+  "cited_by_count": 50,
+  "id": "https://openalex.org/W4389614691"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s41467-024-51096-0",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2024-08-16",
+  "cited_by_count": 45,
+  "id": "https://openalex.org/W4401632796"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s41467-024-52705-8",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2024-09-30",
+  "cited_by_count": 44,
+  "id": "https://openalex.org/W4402966071"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s41467-024-50876-y",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2024-07-31",
+  "cited_by_count": 42,
+  "id": "https://openalex.org/W4401165259"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s41467-017-01587-0",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2017-11-21",
+  "cited_by_count": 82,
+  "id": "https://openalex.org/W2769348018"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s41467-023-43066-9",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2023-11-09",
+  "cited_by_count": 38,
+  "id": "https://openalex.org/W4388532443"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s41467-024-52565-2",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2024-09-27",
+  "cited_by_count": 32,
+  "id": "https://openalex.org/W4402922902"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s41467-024-53559-w",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2024-11-01",
+  "cited_by_count": 31,
+  "id": "https://openalex.org/W4403970098"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s41467-022-30564-5",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2022-05-19",
+  "cited_by_count": 45,
+  "id": "https://openalex.org/W4280526829"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s41467-022-32686-2",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2022-08-25",
+  "cited_by_count": 39,
+  "id": "https://openalex.org/W4293049031"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s41467-022-33727-6",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2022-10-12",
+  "cited_by_count": 39,
+  "id": "https://openalex.org/W4304692478"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s41467-021-22021-6",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2021-03-19",
+  "cited_by_count": 45,
+  "id": "https://openalex.org/W3137347791"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s41467-021-25181-7",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2021-08-12",
+  "cited_by_count": 45,
+  "id": "https://openalex.org/W3188404599"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s41467-021-21680-9",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2021-03-02",
+  "cited_by_count": 43,
+  "id": "https://openalex.org/W3135038700"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s41467-022-30270-2",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2022-05-12",
+  "cited_by_count": 38,
+  "id": "https://openalex.org/W4280582334"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s41467-022-34300-x",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2022-11-01",
+  "cited_by_count": 38,
+  "id": "https://openalex.org/W4308029391"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s41467-024-52961-8",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2024-10-02",
+  "cited_by_count": 21,
+  "id": "https://openalex.org/W4403012704"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s41557-023-01363-2",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2023-11-09",
+  "cited_by_count": 24,
+  "id": "https://openalex.org/W4388524101"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s41467-024-50046-0",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2024-07-13",
+  "cited_by_count": 19,
+  "id": "https://openalex.org/W4400607088"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s41467-024-53924-9",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2024-11-04",
+  "cited_by_count": 18,
+  "id": "https://openalex.org/W4404016330"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s41589-026-02379-8",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2026-11-13",
+  "cited_by_count": 1,
+  "id": "https://openalex.org/W7226023790"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s41467-019-11932-0",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2019-09-06",
+  "cited_by_count": 36,
+  "id": "https://openalex.org/W2972132648"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s41467-022-33986-3",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2022-10-31",
+  "cited_by_count": 24,
+  "id": "https://openalex.org/W4307893954"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s41467-022-32555-y",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2022-08-24",
+  "cited_by_count": 5,
+  "id": "https://openalex.org/W4293103202"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s41467-025-61766-2",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2025-07-18",
+  "cited_by_count": 143,
+  "id": "https://openalex.org/W4412520487"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s41467-025-56566-7",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2025-01-28",
+  "cited_by_count": 112,
+  "id": "https://openalex.org/W4406892546"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s41467-024-51810-y",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2024-08-27",
+  "cited_by_count": 99,
+  "id": "https://openalex.org/W4401905255"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s41467-025-62132-y",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2025-07-23",
+  "cited_by_count": 82,
+  "id": "https://openalex.org/W4412619051"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s41467-025-63179-7",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2025-08-22",
+  "cited_by_count": 75,
+  "id": "https://openalex.org/W4413427659"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s41467-025-60861-8",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2025-07-01",
+  "cited_by_count": 69,
+  "id": "https://openalex.org/W4411888624"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s41467-025-61536-0",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2025-07-09",
+  "cited_by_count": 66,
+  "id": "https://openalex.org/W4412150470"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s41467-025-58178-7",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2025-03-25",
+  "cited_by_count": 50,
+  "id": "https://openalex.org/W4408819331"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s41467-025-64962-2",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2025-10-30",
+  "cited_by_count": 49,
+  "id": "https://openalex.org/W4415692905"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s41467-025-56653-9",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2025-02-04",
+  "cited_by_count": 46,
+  "id": "https://openalex.org/W4407094741"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s41467-024-53569-8",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2024-10-23",
+  "cited_by_count": 74,
+  "id": "https://openalex.org/W4403626252"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s41467-024-53488-8",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2024-10-29",
+  "cited_by_count": 73,
+  "id": "https://openalex.org/W4403892288"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s41467-024-45312-0",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2024-02-07",
+  "cited_by_count": 71,
+  "id": "https://openalex.org/W4391610228"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s41467-024-55199-6",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2024-12-30",
+  "cited_by_count": 51,
+  "id": "https://openalex.org/W4405894762"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s41467-025-65128-w",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2025-11-19",
+  "cited_by_count": 43,
+  "id": "https://openalex.org/W4416388609"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s41467-025-60937-5",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2025-07-01",
+  "cited_by_count": 42,
+  "id": "https://openalex.org/W4411887174"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s41467-025-59703-4",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2025-05-09",
+  "cited_by_count": 33,
+  "id": "https://openalex.org/W4410236114"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s41467-024-55402-8",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2025-01-02",
+  "cited_by_count": 25,
+  "id": "https://openalex.org/W4406001015"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s41467-024-55782-x",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2025-01-09",
+  "cited_by_count": 23,
+  "id": "https://openalex.org/W4406213866"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s41467-024-48683-6",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2024-05-27",
+  "cited_by_count": 36,
+  "id": "https://openalex.org/W4399047467"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s41467-025-60223-4",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2025-05-28",
+  "cited_by_count": 20,
+  "id": "https://openalex.org/W4410767055"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s41467-025-57290-y",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2025-02-28",
+  "cited_by_count": 19,
+  "id": "https://openalex.org/W4408050084"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s41467-025-63957-3",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2025-09-17",
+  "cited_by_count": 19,
+  "id": "https://openalex.org/W4414280001"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s41467-025-56404-w",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2025-01-24",
+  "cited_by_count": 18,
+  "id": "https://openalex.org/W4406801241"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s41467-025-61455-0",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2025-07-10",
+  "cited_by_count": 18,
+  "id": "https://openalex.org/W4412163647"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s41467-025-56253-7",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2025-01-29",
+  "cited_by_count": 17,
+  "id": "https://openalex.org/W4406931974"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s41467-025-57202-0",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2025-02-27",
+  "cited_by_count": 14,
+  "id": "https://openalex.org/W4408013771"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s41467-025-60289-0",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2025-07-01",
+  "cited_by_count": 13,
+  "id": "https://openalex.org/W4411846131"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s41467-025-64469-w",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2025-10-24",
+  "cited_by_count": 13,
+  "id": "https://openalex.org/W4415517760"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s41467-025-67895-y",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2025-12-27",
+  "cited_by_count": 13,
+  "id": "https://openalex.org/W7117361678"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s41467-025-62425-2",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2025-07-31",
+  "cited_by_count": 12,
+  "id": "https://openalex.org/W4412803672"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s41467-025-63988-w",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2025-09-25",
+  "cited_by_count": 12,
+  "id": "https://openalex.org/W4414524149"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s41467-025-57453-x",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2025-03-08",
+  "cited_by_count": 11,
+  "id": "https://openalex.org/W4408246949"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s41467-025-66980-6",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2025-12-06",
+  "cited_by_count": 11,
+  "id": "https://openalex.org/W4417078166"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s41467-025-67686-5",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2025-12-15",
+  "cited_by_count": 11,
+  "id": "https://openalex.org/W4417310961"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s41467-025-58591-y",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2025-04-10",
+  "cited_by_count": 10,
+  "id": "https://openalex.org/W4409327046"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s41467-025-61596-2",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2025-07-10",
+  "cited_by_count": 10,
+  "id": "https://openalex.org/W4412156067"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s41467-025-65706-y",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2025-11-20",
+  "cited_by_count": 10,
+  "id": "https://openalex.org/W4416402341"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s41467-025-64380-4",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2025-10-21",
+  "cited_by_count": 9,
+  "id": "https://openalex.org/W4415376962"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s41467-025-67886-z",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2025-12-21",
+  "cited_by_count": 9,
+  "id": "https://openalex.org/W7116629516"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s41467-025-65025-2",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2025-11-19",
+  "cited_by_count": 8,
+  "id": "https://openalex.org/W4416359008"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s41467-025-65328-4",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2025-11-19",
+  "cited_by_count": 8,
+  "id": "https://openalex.org/W4416359030"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s41467-025-66893-4",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2025-12-03",
+  "cited_by_count": 8,
+  "id": "https://openalex.org/W4416959160"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s41467-025-62558-4",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2025-08-04",
+  "cited_by_count": 7,
+  "id": "https://openalex.org/W4412940427"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s41467-024-53475-z",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2024-10-30",
+  "cited_by_count": 15,
+  "id": "https://openalex.org/W4403924373"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s41467-024-45443-4",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2024-02-03",
+  "cited_by_count": 13,
+  "id": "https://openalex.org/W4391514626"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s41467-024-55232-8",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2025-01-02",
+  "cited_by_count": 5,
+  "id": "https://openalex.org/W4406002444"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s41467-025-59735-w",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2025-05-17",
+  "cited_by_count": 5,
+  "id": "https://openalex.org/W4410456706"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s41467-025-67104-w",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2025-12-09",
+  "cited_by_count": 5,
+  "id": "https://openalex.org/W4417144316"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s41467-025-64385-z",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2025-10-23",
+  "cited_by_count": 4,
+  "id": "https://openalex.org/W4415464379"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s41467-025-56886-8",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2025-03-05",
+  "cited_by_count": 100,
+  "id": "https://openalex.org/W4408245759"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s41467-026-72508-3",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2026-06-09",
+  "cited_by_count": 42,
+  "id": "https://openalex.org/W7164007343"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s41467-026-68715-7",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2026-01-23",
+  "cited_by_count": 28,
+  "id": "https://openalex.org/W7125472771"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s41467-025-68237-8",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2026-01-08",
+  "cited_by_count": 23,
+  "id": "https://openalex.org/W7119508461"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s41467-026-69199-1",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2026-02-03",
+  "cited_by_count": 18,
+  "id": "https://openalex.org/W7127317861"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s41467-026-70333-2",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2026-03-06",
+  "cited_by_count": 16,
+  "id": "https://openalex.org/W7133743092"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s41467-026-71183-8",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2026-03-31",
+  "cited_by_count": 15,
+  "id": "https://openalex.org/W7143807988"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s41467-025-56062-y",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2025-01-18",
+  "cited_by_count": 33,
+  "id": "https://openalex.org/W4406555232"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s41467-026-69548-0",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2026-02-19",
+  "cited_by_count": 8,
+  "id": "https://openalex.org/W7130516729"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s41467-026-69353-9",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2026-02-11",
+  "cited_by_count": 7,
+  "id": "https://openalex.org/W7128486318"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s41467-026-70272-y",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2026-03-09",
+  "cited_by_count": 7,
+  "id": "https://openalex.org/W7134273267"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s41467-026-69255-w",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2026-02-05",
+  "cited_by_count": 6,
+  "id": "https://openalex.org/W7127982638"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s41467-026-69496-9",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2026-02-12",
+  "cited_by_count": 6,
+  "id": "https://openalex.org/W7128683355"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s41467-026-69786-2",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2026-02-21",
+  "cited_by_count": 5,
+  "id": "https://openalex.org/W7130852980"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s41467-026-72119-y",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2026-04-17",
+  "cited_by_count": 5,
+  "id": "https://openalex.org/W7154732040"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s41467-026-73142-9",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2026-05-18",
+  "cited_by_count": 5,
+  "id": "https://openalex.org/W7161573372"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s41467-025-66774-w",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2025-11-26",
+  "cited_by_count": 22,
+  "id": "https://openalex.org/W4416758783"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s41467-025-62548-6",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2025-08-20",
+  "cited_by_count": 19,
+  "id": "https://openalex.org/W4413352643"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s41467-025-65358-y",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2025-11-14",
+  "cited_by_count": 19,
+  "id": "https://openalex.org/W4416225866"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s41467-025-60835-w",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2025-07-01",
+  "cited_by_count": 18,
+  "id": "https://openalex.org/W4411887151"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s41467-025-57085-1",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2025-02-20",
+  "cited_by_count": 17,
+  "id": "https://openalex.org/W4407778105"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s41467-025-57475-5",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2025-03-07",
+  "cited_by_count": 17,
+  "id": "https://openalex.org/W4408167377"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s41467-026-75451-5",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2026-07-20",
+  "cited_by_count": 4,
+  "id": "https://openalex.org/W4414566580"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s41467-026-74196-5",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2026-06-11",
+  "cited_by_count": 4,
+  "id": "https://openalex.org/W7164347143"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s41467-026-74474-2",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2026-06-15",
+  "cited_by_count": 4,
+  "id": "https://openalex.org/W7164853014"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s41467-026-74774-7",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2026-06-24",
+  "cited_by_count": 4,
+  "id": "https://openalex.org/W7165812113"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s41467-026-75340-x",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2026-07-10",
+  "cited_by_count": 4,
+  "id": "https://openalex.org/W7167922847"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s41467-026-75631-3",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2026-07-21",
+  "cited_by_count": 4,
+  "id": "https://openalex.org/W7169841763"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s41467-026-70329-y",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2026-03-07",
+  "cited_by_count": 3,
+  "id": "https://openalex.org/W7134132930"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s41467-026-73659-z",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2026-05-26",
+  "cited_by_count": 3,
+  "id": "https://openalex.org/W7162426221"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s41467-026-74769-4",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2026-06-23",
+  "cited_by_count": 3,
+  "id": "https://openalex.org/W7165630533"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s41467-026-75055-z",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2026-07-06",
+  "cited_by_count": 3,
+  "id": "https://openalex.org/W7167460694"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s41467-025-62433-2",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2025-08-12",
+  "cited_by_count": 16,
+  "id": "https://openalex.org/W4413112417"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s41467-025-66929-9",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2025-12-05",
+  "cited_by_count": 15,
+  "id": "https://openalex.org/W4417036465"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s41467-026-72203-3",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2026-04-23",
+  "cited_by_count": 2,
+  "id": "https://openalex.org/W7155403769"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s41467-026-72601-7",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2026-05-04",
+  "cited_by_count": 2,
+  "id": "https://openalex.org/W7160232109"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s41467-026-75091-9",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2026-07-06",
+  "cited_by_count": 2,
+  "id": "https://openalex.org/W7167481102"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s41467-026-75852-6",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2026-07-21",
+  "cited_by_count": 2,
+  "id": "https://openalex.org/W7169841300"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s41467-026-77253-1",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2026-09-04",
+  "cited_by_count": 2,
+  "id": "https://openalex.org/W7208725455"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s41467-026-77624-8",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2026-09-11",
+  "cited_by_count": 1,
+  "id": "https://openalex.org/W7137889101"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s41467-026-70582-1",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2026-03-26",
+  "cited_by_count": 1,
+  "id": "https://openalex.org/W7140611403"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s41467-026-77250-4",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2026-08-31",
+  "cited_by_count": 1,
+  "id": "https://openalex.org/W7164900502"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s41467-026-75643-z",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2026-07-16",
+  "cited_by_count": 1,
+  "id": "https://openalex.org/W7169188211"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s41467-026-76116-z",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2026-07-27",
+  "cited_by_count": 1,
+  "id": "https://openalex.org/W7171391355"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s41467-025-67731-3",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2025-12-25",
+  "cited_by_count": 3,
+  "id": "https://openalex.org/W7117258127"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s41467-026-75707-0",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2026-07-22",
+  "cited_by_count": 0,
+  "id": "https://openalex.org/W7170073499"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s41467-026-75365-2",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2026-08-07",
+  "cited_by_count": 0,
+  "id": "https://openalex.org/W7201852012"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s41467-026-78721-4",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2026-10-16",
+  "cited_by_count": 0,
+  "id": "https://openalex.org/W7222728527"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s41467-026-78861-7",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2026-10-27",
+  "cited_by_count": 0,
+  "id": "https://openalex.org/W7223980488"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s41467-026-79605-3",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2026-11-27",
+  "cited_by_count": 0,
+  "id": "https://openalex.org/W7240226382"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s41467-026-75032-6",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2026-07-08",
+  "cited_by_count": 27,
+  "id": "https://openalex.org/W7167709798"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s41467-026-71263-9",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2026-03-28",
+  "cited_by_count": 18,
+  "id": "https://openalex.org/W7142099639"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s41467-026-76780-1",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2026-09-03",
+  "cited_by_count": 14,
+  "id": "https://openalex.org/W7207787218"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s43588-025-00939-x",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2026-01-13",
+  "cited_by_count": 12,
+  "id": "https://openalex.org/W7123348072"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s41477-026-02238-3",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2026-03-19",
+  "cited_by_count": 10,
+  "id": "https://openalex.org/W7138920165"
+ },
+ {
+  "doi": "https://doi.org/10.1038/nn.3759",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2014-07-06",
+  "cited_by_count": 136,
+  "id": "https://openalex.org/W2047349530"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s41563-021-01161-6",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2021-12-24",
+  "cited_by_count": 108,
+  "id": "https://openalex.org/W4200051420"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s41592-023-01838-7",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2023-04-01",
+  "cited_by_count": 75,
+  "id": "https://openalex.org/W4362459426"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s41467-026-72516-3",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2026-04-28",
+  "cited_by_count": 9,
+  "id": "https://openalex.org/W7156914508"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s41467-026-71372-5",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2026-05-27",
+  "cited_by_count": 9,
+  "id": "https://openalex.org/W7162553943"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s41467-026-69655-y",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2026-02-17",
+  "cited_by_count": 6,
+  "id": "https://openalex.org/W7129219017"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s41467-026-74985-y",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2026-07-10",
+  "cited_by_count": 6,
+  "id": "https://openalex.org/W7167918645"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s41467-026-75940-7",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2026-07-20",
+  "cited_by_count": 5,
+  "id": "https://openalex.org/W7169781774"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s41467-026-75926-5",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2026-07-24",
+  "cited_by_count": 5,
+  "id": "https://openalex.org/W7170724530"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s41477-022-01218-7",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2022-08-18",
+  "cited_by_count": 69,
+  "id": "https://openalex.org/W4292327169"
+ },
+ {
+  "doi": "https://doi.org/10.1371/journal.pdig.0001259",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2026-02-26",
+  "cited_by_count": 4,
+  "id": "https://openalex.org/W7131623087"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s41467-026-70282-w",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2026-03-06",
+  "cited_by_count": 4,
+  "id": "https://openalex.org/W7134061751"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s41467-026-69523-9",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2026-02-14",
+  "cited_by_count": 3,
+  "id": "https://openalex.org/W7128914869"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s41592-026-03196-6",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2026-08-31",
+  "cited_by_count": 3,
+  "id": "https://openalex.org/W7204831543"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s41467-026-78129-0",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2026-09-30",
+  "cited_by_count": 3,
+  "id": "https://openalex.org/W7214885701"
+ },
+ {
+  "doi": "https://doi.org/10.1007/s10072-025-08348-8",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2025-07-12",
+  "cited_by_count": 13,
+  "id": "https://openalex.org/W4412354033"
+ },
+ {
+  "doi": "https://doi.org/10.3390/nu18010018",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2025-12-19",
+  "cited_by_count": 13,
+  "id": "https://openalex.org/W7116788510"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s41467-026-74463-5",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2026-06-20",
+  "cited_by_count": 2,
+  "id": "https://openalex.org/W7165384128"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s41467-026-77523-y",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2026-09-04",
+  "cited_by_count": 2,
+  "id": "https://openalex.org/W7207651194"
+ },
+ {
+  "doi": "https://doi.org/10.1371/journal.pdig.0001735",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2026-09-22",
+  "cited_by_count": 2,
+  "id": "https://openalex.org/W7214050578"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s41592-026-03255-y",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2026-10-13",
+  "cited_by_count": 2,
+  "id": "https://openalex.org/W7221690201"
+ },
+ {
+  "doi": "https://doi.org/10.1371/journal.pone.0298625",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2024-02-16",
+  "cited_by_count": 25,
+  "id": "https://openalex.org/W4391878432"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s44221-026-00695-w",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2026-09-01",
+  "cited_by_count": 1,
+  "id": "https://openalex.org/W7204921874"
+ },
+ {
+  "doi": "https://doi.org/10.1371/journal.pbio.3003649",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2026-08-28",
+  "cited_by_count": 1,
+  "id": "https://openalex.org/W7126415389"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s41467-026-77052-8",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2026-08-21",
+  "cited_by_count": 1,
+  "id": "https://openalex.org/W7203946200"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s41467-026-77385-4",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2026-09-10",
+  "cited_by_count": 1,
+  "id": "https://openalex.org/W7212193368"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s41467-026-78717-0",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2026-10-21",
+  "cited_by_count": 1,
+  "id": "https://openalex.org/W7223153779"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s41592-023-02115-3",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2023-12-27",
+  "cited_by_count": 22,
+  "id": "https://openalex.org/W4390273551"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s41594-023-00929-5",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2023-03-06",
+  "cited_by_count": 20,
+  "id": "https://openalex.org/W4323320167"
+ },
+ {
+  "doi": "https://doi.org/10.1371/journal.pone.0294421",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2023-11-28",
+  "cited_by_count": 18,
+  "id": "https://openalex.org/W4389077228"
+ },
+ {
+  "doi": "https://doi.org/10.1371/journal.pone.0314627",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2024-12-05",
+  "cited_by_count": 13,
+  "id": "https://openalex.org/W4405057786"
+ },
+ {
+  "doi": "https://doi.org/10.1371/journal.pone.0161601",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2016-08-29",
+  "cited_by_count": 21,
+  "id": "https://openalex.org/W2514063612"
+ },
+ {
+  "doi": "https://doi.org/10.1371/journal.pone.0314108",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2024-12-05",
+  "cited_by_count": 8,
+  "id": "https://openalex.org/W4405092350"
+ },
+ {
+  "doi": "https://doi.org/10.1371/journal.pgen.1011964",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2025-12-10",
+  "cited_by_count": 3,
+  "id": "https://openalex.org/W4417201527"
+ },
+ {
+  "doi": "https://doi.org/10.1371/journal.pbio.3001432",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2021-11-23",
+  "cited_by_count": 14,
+  "id": "https://openalex.org/W3216922093"
+ },
+ {
+  "doi": "https://doi.org/10.1371/journal.pcbi.1012022",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2024-04-12",
+  "cited_by_count": 7,
+  "id": "https://openalex.org/W4394769402"
+ },
+ {
+  "doi": "https://doi.org/10.1371/journal.pone.0302931",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2024-05-09",
+  "cited_by_count": 6,
+  "id": "https://openalex.org/W4396759830"
+ },
+ {
+  "doi": "https://doi.org/10.1371/journal.pone.0235494",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2020-07-23",
+  "cited_by_count": 11,
+  "id": "https://openalex.org/W3045056444"
+ },
+ {
+  "doi": "https://doi.org/10.1371/journal.pone.0309015",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2024-08-29",
+  "cited_by_count": 2,
+  "id": "https://openalex.org/W4401990116"
+ },
+ {
+  "doi": "https://doi.org/10.1371/journal.pone.0274575",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2022-09-30",
+  "cited_by_count": 2,
+  "id": "https://openalex.org/W4298088308"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s41467-026-76960-z",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2026-08-24",
+  "cited_by_count": 0,
+  "id": "https://openalex.org/W7204099363"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s41467-026-77200-0",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2026-08-24",
+  "cited_by_count": 0,
+  "id": "https://openalex.org/W7204130698"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s41467-026-76388-5",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2026-10-12",
+  "cited_by_count": 0,
+  "id": "https://openalex.org/W7221575590"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s41467-026-78646-y",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2026-10-24",
+  "cited_by_count": 0,
+  "id": "https://openalex.org/W7223456131"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s41467-026-79205-1",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2026-11-03",
+  "cited_by_count": 0,
+  "id": "https://openalex.org/W7225096706"
+ },
+ {
+  "doi": "https://doi.org/10.1371/journal.pone.0317518",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2025-01-31",
+  "cited_by_count": 89,
+  "id": "https://openalex.org/W4407021833"
+ },
+ {
+  "doi": "https://doi.org/10.1371/journal.pone.0316291",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2025-01-15",
+  "cited_by_count": 35,
+  "id": "https://openalex.org/W4406418910"
+ },
+ {
+  "doi": "https://doi.org/10.1371/journal.pone.0343432",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2026-02-23",
+  "cited_by_count": 7,
+  "id": "https://openalex.org/W7131083765"
+ },
+ {
+  "doi": "https://doi.org/10.1371/journal.pone.0344573",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2026-03-06",
+  "cited_by_count": 4,
+  "id": "https://openalex.org/W7134139830"
+ },
+ {
+  "doi": "https://doi.org/10.1371/journal.pone.0347195",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2026-04-10",
+  "cited_by_count": 4,
+  "id": "https://openalex.org/W7153222784"
+ },
+ {
+  "doi": "https://doi.org/10.1371/journal.pone.0339187",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2026-03-26",
+  "cited_by_count": 3,
+  "id": "https://openalex.org/W7140478430"
+ },
+ {
+  "doi": "https://doi.org/10.1371/journal.pone.0348668",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2026-05-06",
+  "cited_by_count": 3,
+  "id": "https://openalex.org/W7160443103"
+ },
+ {
+  "doi": "https://doi.org/10.1371/journal.pone.0347499",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2026-05-04",
+  "cited_by_count": 2,
+  "id": "https://openalex.org/W7160281458"
+ },
+ {
+  "doi": "https://doi.org/10.1371/journal.pone.0339854",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2026-01-30",
+  "cited_by_count": 1,
+  "id": "https://openalex.org/W7126278498"
+ },
+ {
+  "doi": "https://doi.org/10.1371/journal.pone.0340964",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2026-03-27",
+  "cited_by_count": 1,
+  "id": "https://openalex.org/W7141754350"
+ },
+ {
+  "doi": "https://doi.org/10.1371/journal.pone.0346333",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2026-04-10",
+  "cited_by_count": 1,
+  "id": "https://openalex.org/W7153237282"
+ },
+ {
+  "doi": "https://doi.org/10.1371/journal.pone.0348011",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2026-05-22",
+  "cited_by_count": 1,
+  "id": "https://openalex.org/W7162125607"
+ },
+ {
+  "doi": "https://doi.org/10.1371/journal.pone.0349697",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2026-05-27",
+  "cited_by_count": 1,
+  "id": "https://openalex.org/W7162535985"
+ },
+ {
+  "doi": "https://doi.org/10.1371/journal.pone.0349395",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2026-05-28",
+  "cited_by_count": 1,
+  "id": "https://openalex.org/W7162661258"
+ },
+ {
+  "doi": "https://doi.org/10.1371/journal.pone.0354593",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2026-08-13",
+  "cited_by_count": 1,
+  "id": "https://openalex.org/W7202367086"
+ },
+ {
+  "doi": "https://doi.org/10.1371/journal.pone.0326455",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2025-06-20",
+  "cited_by_count": 7,
+  "id": "https://openalex.org/W4411487148"
+ },
+ {
+  "doi": "https://doi.org/10.7717/peerj.3414",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2017-07-13",
+  "cited_by_count": 35,
+  "id": "https://openalex.org/W2736114239"
+ },
+ {
+  "doi": "https://doi.org/10.7717/peerj.17499",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2024-06-03",
+  "cited_by_count": 14,
+  "id": "https://openalex.org/W4399294120"
+ },
+ {
+  "doi": "https://doi.org/10.1371/journal.pone.0324929",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2025-06-06",
+  "cited_by_count": 6,
+  "id": "https://openalex.org/W4411086011"
+ },
+ {
+  "doi": "https://doi.org/10.1371/journal.pone.0329123",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2025-08-14",
+  "cited_by_count": 6,
+  "id": "https://openalex.org/W4413138466"
+ },
+ {
+  "doi": "https://doi.org/10.7717/peerj.16069",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2023-09-15",
+  "cited_by_count": 18,
+  "id": "https://openalex.org/W4386783739"
+ },
+ {
+  "doi": "https://doi.org/10.1371/journal.pone.0334962",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2025-11-26",
+  "cited_by_count": 5,
+  "id": "https://openalex.org/W4416707717"
+ },
+ {
+  "doi": "https://doi.org/10.1186/s13071-019-3300-7",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2019-01-23",
+  "cited_by_count": 20,
+  "id": "https://openalex.org/W2946890573"
+ },
+ {
+  "doi": "https://doi.org/10.1371/journal.pone.0322945",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2025-06-06",
+  "cited_by_count": 4,
+  "id": "https://openalex.org/W4411086275"
+ },
+ {
+  "doi": "https://doi.org/10.7717/peerj.15969",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2023-10-06",
+  "cited_by_count": 12,
+  "id": "https://openalex.org/W4387406834"
+ },
+ {
+  "doi": "https://doi.org/10.7717/peerj.17630",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2024-06-25",
+  "cited_by_count": 8,
+  "id": "https://openalex.org/W4400011694"
+ },
+ {
+  "doi": "https://doi.org/10.1371/journal.pone.0333581",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2025-09-30",
+  "cited_by_count": 3,
+  "id": "https://openalex.org/W4414645725"
+ },
+ {
+  "doi": "https://doi.org/10.1371/journal.pone.0333745",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2025-10-06",
+  "cited_by_count": 3,
+  "id": "https://openalex.org/W4414872160"
+ },
+ {
+  "doi": "https://doi.org/10.7717/peerj.20372",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2025-12-19",
+  "cited_by_count": 3,
+  "id": "https://openalex.org/W7116076665"
+ },
+ {
+  "doi": "https://doi.org/10.1371/journal.pone.0339778",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2025-12-31",
+  "cited_by_count": 3,
+  "id": "https://openalex.org/W7117712261"
+ },
+ {
+  "doi": "https://doi.org/10.1371/journal.pone.0320536",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2025-03-26",
+  "cited_by_count": 2,
+  "id": "https://openalex.org/W4408881512"
+ },
+ {
+  "doi": "https://doi.org/10.7717/peerj.10079",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2020-10-06",
+  "cited_by_count": 12,
+  "id": "https://openalex.org/W3092634169"
+ },
+ {
+  "doi": "https://doi.org/10.7717/peerj.16012",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2023-09-15",
+  "cited_by_count": 7,
+  "id": "https://openalex.org/W4386783632"
+ },
+ {
+  "doi": "https://doi.org/10.1371/journal.pone.0323457",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2025-06-12",
+  "cited_by_count": 1,
+  "id": "https://openalex.org/W4411235384"
+ },
+ {
+  "doi": "https://doi.org/10.1371/journal.pone.0329450",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2025-08-18",
+  "cited_by_count": 1,
+  "id": "https://openalex.org/W4413272449"
+ },
+ {
+  "doi": "https://doi.org/10.7717/peerj.16535",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2023-12-04",
+  "cited_by_count": 4,
+  "id": "https://openalex.org/W4389301090"
+ },
+ {
+  "doi": "https://doi.org/10.7717/peerj.17650",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2024-06-28",
+  "cited_by_count": 3,
+  "id": "https://openalex.org/W4400132420"
+ },
+ {
+  "doi": "https://doi.org/10.7717/peerj.16377",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2023-11-13",
+  "cited_by_count": 3,
+  "id": "https://openalex.org/W4388638336"
+ },
+ {
+  "doi": "https://doi.org/10.1371/journal.pone.0329624",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2025-08-04",
+  "cited_by_count": 0,
+  "id": "https://openalex.org/W4412940433"
+ },
+ {
+  "doi": "https://doi.org/10.1371/journal.pone.0337523",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2025-11-20",
+  "cited_by_count": 0,
+  "id": "https://openalex.org/W4416430216"
+ },
+ {
+  "doi": "https://doi.org/10.1371/journal.pone.0343335",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2026-02-20",
+  "cited_by_count": 0,
+  "id": "https://openalex.org/W7130713203"
+ },
+ {
+  "doi": "https://doi.org/10.1371/journal.pone.0348511",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2026-05-05",
+  "cited_by_count": 0,
+  "id": "https://openalex.org/W7160280883"
+ },
+ {
+  "doi": "https://doi.org/10.1371/journal.pone.0331271",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2026-06-17",
+  "cited_by_count": 0,
+  "id": "https://openalex.org/W7165046561"
+ },
+ {
+  "doi": "https://doi.org/10.1371/journal.pone.0344051",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2026-06-18",
+  "cited_by_count": 0,
+  "id": "https://openalex.org/W7165206175"
+ },
+ {
+  "doi": "https://doi.org/10.1371/journal.pone.0352335",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2026-06-29",
+  "cited_by_count": 0,
+  "id": "https://openalex.org/W7166548002"
+ },
+ {
+  "doi": "https://doi.org/10.1371/journal.pone.0352095",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2026-07-23",
+  "cited_by_count": 0,
+  "id": "https://openalex.org/W7170165440"
+ },
+ {
+  "doi": "https://doi.org/10.1371/journal.pone.0354592",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2026-08-03",
+  "cited_by_count": 0,
+  "id": "https://openalex.org/W7172281580"
+ },
+ {
+  "doi": "https://doi.org/10.1371/journal.pone.0357765",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2026-09-15",
+  "cited_by_count": 0,
+  "id": "https://openalex.org/W7213346262"
+ },
+ {
+  "doi": "https://doi.org/10.1371/journal.pone.0359161",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2026-09-24",
+  "cited_by_count": 0,
+  "id": "https://openalex.org/W7214191134"
+ },
+ {
+  "doi": "https://doi.org/10.1371/journal.pone.0361497",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2026-10-30",
+  "cited_by_count": 0,
+  "id": "https://openalex.org/W7224802325"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s41598-024-55483-x",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2024-02-28",
+  "cited_by_count": 249,
+  "id": "https://openalex.org/W4392240693"
+ },
+ {
+  "doi": "https://doi.org/10.7717/peerj-cs.2661",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2025-01-27",
+  "cited_by_count": 66,
+  "id": "https://openalex.org/W4406848021"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s41598-025-88140-y",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2025-02-24",
+  "cited_by_count": 60,
+  "id": "https://openalex.org/W4407878807"
+ },
+ {
+  "doi": "https://doi.org/10.7554/elife.43920",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2019-03-08",
+  "cited_by_count": 116,
+  "id": "https://openalex.org/W2922282781"
+ },
+ {
+  "doi": "https://doi.org/10.1080/21505594.2026.2629106",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2026-02-11",
+  "cited_by_count": 6,
+  "id": "https://openalex.org/W7128601473"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s41598-026-48049-6",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2026-04-20",
+  "cited_by_count": 5,
+  "id": "https://openalex.org/W7154982668"
+ },
+ {
+  "doi": "https://doi.org/10.7554/elife.54157",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2020-03-06",
+  "cited_by_count": 82,
+  "id": "https://openalex.org/W3010483778"
+ },
+ {
+  "doi": "https://doi.org/10.7554/elife.66151",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2021-03-30",
+  "cited_by_count": 79,
+  "id": "https://openalex.org/W3151332313"
+ },
+ {
+  "doi": "https://doi.org/10.7554/elife.90632.3",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2024-03-27",
+  "cited_by_count": 43,
+  "id": "https://openalex.org/W4387333875"
+ },
+ {
+  "doi": "https://doi.org/10.3390/s25061931",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2025-03-20",
+  "cited_by_count": 21,
+  "id": "https://openalex.org/W4408673265"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s41597-025-06537-w",
+  "is_retracted": false,
+  "type": "data-paper",
+  "publication_date": "2026-01-06",
+  "cited_by_count": 4,
+  "id": "https://openalex.org/W7118279189"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s44318-026-00817-w",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2026-05-29",
+  "cited_by_count": 3,
+  "id": "https://openalex.org/W4413579343"
+ },
+ {
+  "doi": "https://doi.org/10.7717/peerj.21022",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2026-03-27",
+  "cited_by_count": 3,
+  "id": "https://openalex.org/W7141422021"
+ },
+ {
+  "doi": "https://doi.org/10.1126/sciadv.adx5951",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2025-10-29",
+  "cited_by_count": 14,
+  "id": "https://openalex.org/W4415673279"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s41598-025-33285-z",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2026-01-13",
+  "cited_by_count": 2,
+  "id": "https://openalex.org/W7123341417"
+ },
+ {
+  "doi": "https://doi.org/10.1016/j.psj.2026.107030",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2026-04-30",
+  "cited_by_count": 2,
+  "id": "https://openalex.org/W7160131724"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s41598-026-66387-3",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2026-08-17",
+  "cited_by_count": 2,
+  "id": "https://openalex.org/W7203598784"
+ },
+ {
+  "doi": "https://doi.org/10.7717/peerj.19983",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2025-09-12",
+  "cited_by_count": 12,
+  "id": "https://openalex.org/W4414307620"
+ },
+ {
+  "doi": "https://doi.org/10.7554/elife.69795",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2021-09-22",
+  "cited_by_count": 46,
+  "id": "https://openalex.org/W3201142344"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s41598-025-11038-2",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2025-07-18",
+  "cited_by_count": 8,
+  "id": "https://openalex.org/W4412521397"
+ },
+ {
+  "doi": "https://doi.org/10.3390/s26041248",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2026-02-14",
+  "cited_by_count": 1,
+  "id": "https://openalex.org/W7128914327"
+ },
+ {
+  "doi": "https://doi.org/10.7717/peerj.20803",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2026-02-18",
+  "cited_by_count": 1,
+  "id": "https://openalex.org/W7130340785"
+ },
+ {
+  "doi": "https://doi.org/10.7717/peerj.20915",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2026-03-20",
+  "cited_by_count": 1,
+  "id": "https://openalex.org/W7139066079"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s41598-026-46120-w",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2026-03-30",
+  "cited_by_count": 1,
+  "id": "https://openalex.org/W7143464784"
+ },
+ {
+  "doi": "https://doi.org/10.7717/peerj.21122",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2026-04-06",
+  "cited_by_count": 1,
+  "id": "https://openalex.org/W7150802200"
+ },
+ {
+  "doi": "https://doi.org/10.7717/peerj.21202",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2026-07-01",
+  "cited_by_count": 1,
+  "id": "https://openalex.org/W7166800644"
+ },
+ {
+  "doi": "https://doi.org/10.7717/peerj.21513",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2026-07-02",
+  "cited_by_count": 1,
+  "id": "https://openalex.org/W7167088168"
+ },
+ {
+  "doi": "https://doi.org/10.7554/elife.80271",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2022-08-30",
+  "cited_by_count": 26,
+  "id": "https://openalex.org/W4293576355"
+ },
+ {
+  "doi": "https://doi.org/10.7717/peerj-cs.3096",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2025-08-11",
+  "cited_by_count": 7,
+  "id": "https://openalex.org/W4413225478"
+ },
+ {
+  "doi": "https://doi.org/10.7717/peerj-cs.2176",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2024-07-16",
+  "cited_by_count": 12,
+  "id": "https://openalex.org/W4400693986"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s41698-025-00972-z",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2025-06-23",
+  "cited_by_count": 5,
+  "id": "https://openalex.org/W4411532092"
+ },
+ {
+  "doi": "https://doi.org/10.7554/elife.89225.4",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2025-08-11",
+  "cited_by_count": 5,
+  "id": "https://openalex.org/W4413221391"
+ },
+ {
+  "doi": "https://doi.org/10.1098/rsos.231397",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2024-01-31",
+  "cited_by_count": 11,
+  "id": "https://openalex.org/W4391889665"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s44318-025-00560-8",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2025-09-09",
+  "cited_by_count": 4,
+  "id": "https://openalex.org/W4414084487"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s41598-024-56193-0",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2024-03-07",
+  "cited_by_count": 8,
+  "id": "https://openalex.org/W4392559193"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s41598-025-24272-5",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2025-11-18",
+  "cited_by_count": 1,
+  "id": "https://openalex.org/W4416334460"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s41598-025-31129-4",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2025-12-04",
+  "cited_by_count": 1,
+  "id": "https://openalex.org/W4416972596"
+ },
+ {
+  "doi": "https://doi.org/10.1016/j.virs.2025.12.005",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2025-12-01",
+  "cited_by_count": 1,
+  "id": "https://openalex.org/W4417105628"
+ },
+ {
+  "doi": "https://doi.org/10.3390/vetsci12121168",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2025-12-09",
+  "cited_by_count": 1,
+  "id": "https://openalex.org/W4417159154"
+ },
+ {
+  "doi": "https://doi.org/10.1039/d3ra00707c",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2023-03-14",
+  "cited_by_count": 4,
+  "id": "https://openalex.org/W4327790766"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s41598-018-30680-7",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2018-09-14",
+  "cited_by_count": 3,
+  "id": "https://openalex.org/W2890182862"
+ },
+ {
+  "doi": "https://doi.org/10.1016/j.stemcr.2026.102823",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2026-02-26",
+  "cited_by_count": 0,
+  "id": "https://openalex.org/W7131648521"
+ },
+ {
+  "doi": "https://doi.org/10.1038/s41598-026-48094-1",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2026-04-16",
+  "cited_by_count": 0,
+  "id": "https://openalex.org/W7154571218"
+ },
+ {
+  "doi": "https://doi.org/10.1155/tbed/6648536",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2026-01-01",
+  "cited_by_count": 0,
+  "id": "https://openalex.org/W7156891490"
+ },
+ {
+  "doi": "https://doi.org/10.1016/j.isci.2026.118165",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2026-11-01",
+  "cited_by_count": 0,
+  "id": "https://openalex.org/W7160841446"
+ },
+ {
+  "doi": "https://doi.org/10.7717/peerj.21549",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2026-08-24",
+  "cited_by_count": 0,
+  "id": "https://openalex.org/W7204137537"
+ },
+ {
+  "doi": "https://doi.org/10.1096/fj.202602001rr",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2026-08-31",
+  "cited_by_count": 0,
+  "id": "https://openalex.org/W7204748179"
+ },
+ {
+  "doi": "https://doi.org/10.3390/vetsci13090881",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2026-08-28",
+  "cited_by_count": 0,
+  "id": "https://openalex.org/W7204897723"
+ },
+ {
+  "doi": "https://doi.org/10.3390/vetsci13101095",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2026-10-15",
+  "cited_by_count": 0,
+  "id": "https://openalex.org/W7221904998"
+ },
+ {
+  "doi": "https://doi.org/10.1016/j.psj.2026.107994",
+  "is_retracted": false,
+  "type": "article",
+  "publication_date": "2026-10-20",
+  "cited_by_count": 0,
+  "id": "https://openalex.org/W7222999261"
+ }
+]

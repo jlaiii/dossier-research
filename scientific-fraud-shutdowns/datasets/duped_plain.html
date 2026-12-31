@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light">
+<title>duped: plain version</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#fff;color:#151515;font:15px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+main{max-width:1500px;margin:0 auto;padding:20px 20px 240px}
+h1{font-size:22px;margin:0}
+a{color:#0b3fb3}
+header{display:flex;flex-wrap:wrap;gap:4px 16px;align-items:baseline;margin-bottom:14px}
+form{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:end;margin:0 0 12px}
+label{display:grid;gap:2px;font-size:13px}
+input,select,.btn{font:inherit;color:inherit;background:#fff;border:1px solid #6b6b6b;border-radius:3px;padding:6px 8px;min-height:36px}
+#q{width:min(330px,calc(100vw - 28px))}label.y input{width:84px}
+.btn{cursor:pointer;display:inline-block}.btn:hover{background:#f1f1f1}*{-webkit-user-select:text;user-select:text}
+:focus-visible{outline:3px solid #0b3fb3;outline-offset:1px}
+table{border-collapse:collapse;width:100%;font-size:15px;table-layout:fixed}
+col.y{width:64px}col.f{width:122px}col.l{width:27%}col.t{width:130px}col.r{width:132px}col.o{width:118px}
+th,td{text-align:left;vertical-align:top;padding:0 16px 0 0}
+thead th{position:sticky;top:0;background:#fff;box-shadow:inset 0 -2px #151515;z-index:1;font-size:13px;padding:8px 16px 8px 0}
+thead .btn{border:0;padding:0;min-height:0;font-weight:700;background:none;text-align:left}
+th[aria-sort=ascending] .btn::after{content:" ↑"}th[aria-sort=descending] .btn::after{content:" ↓"}
+tbody{border-bottom:1px solid #bdbdbd}
+tbody tr:first-child>td{padding-top:13px}tbody tr.z>td,tbody tr.k:first-child>td.p,tbody tr.g>td.p{padding-bottom:13px}tbody tr.g>td{padding-top:7px}
+td{overflow-wrap:break-word}td.n{font-variant-numeric:tabular-nums}
+td.p a{color:#0b3fb3;text-decoration:none}td.p a:hover{text-decoration:underline}td.l{font-weight:600}
+.s{font-size:13px;margin-top:2px}.tag{display:inline-block;font-size:13px;border:1px solid #151515;border-radius:3px;padding:0 6px;margin-top:5px}
+td.f{white-space:nowrap}td.l.u{font-weight:400}
+td.o .btn{font-size:13px;padding:3px 9px;min-height:30px}
+tbody.on{background:#f6f6f6}tr.d>td{padding:0 0 18px!important}
+.box{border:1px solid #6b6b6b;padding:14px;background:#fff}
+.pics{display:flex;flex-wrap:wrap;gap:14px;margin:0 0 14px}
+figure{margin:0;flex:1 1 260px;max-width:520px}figure img{display:block;max-width:100%;min-width:min(320px,100%);height:auto;border:1px solid #151515}figcaption{font-size:13px;padding-top:4px}
+dl{display:grid;grid-template-columns:max-content 1fr;gap:3px 16px;margin:0;font-size:14px}dt{font-weight:600}dd{margin:0;overflow-wrap:anywhere}
+.none{padding:30px 0}
+@media (max-width:760px){main{padding:14px 14px 240px}thead{display:none}table{display:block}tbody{display:grid;grid-template-columns:auto 1fr;gap:3px 12px;padding:15px 0}tr{display:contents}td{padding:0!important}td.y,td.t,td.r{display:none}td.p{grid-column:1/-1;margin-bottom:5px}tr.g td.p{margin-top:9px}td.o{grid-column:1/-1;order:8;margin-top:8px}tr.d>td{grid-column:1/-1;order:9;margin-top:8px}dl{grid-template-columns:1fr}dd{margin-bottom:5px}}
+@media (min-width:761px){.py{display:none}}
+@media print{form,header a{display:none}thead th{position:static}}
+</style></head><body><a href="https://rtrd.dev/cdn-cgi/content?id=Nx67Tf9a2OthaRROzFsPPWTeEdfU8iIWi6BBVewToUk-1798730059.8102236-1.2.1.1-at28ADoWOyV8ke5zvoiWDIUIFLZg2CyQUJIn6ReB8Jkj4X1DU7i3NvPt2_XTjrqB" aria-hidden="true" rel="nofollow noopener" style="display: none !important; visibility: hidden !important"></a><main>
+<header><h1>duped</h1><span id="n" aria-live="polite"></span><a href="./">see picture version</a></header>
+<form onsubmit="return false" role="search">
+<label>search<input id="q" type="search" autocomplete="off" spellcheck="false" placeholder="title, author, journal, DOI, PMCID, label"></label>
+<label>topic<select id="t"><option value="">all</option></select></label>
+<label>section<select id="s"></select></label>
+<label>found<select id="k"><option value="">all</option></select></label>
+<label>cross verified by<select id="x"><option value="">all</option></select></label>
+<label>sort<select id="o"><option value="y-">newest</option><option value="y+">oldest</option><option value="ti+">title</option><option value="j+">journal</option><option value="t+">topic</option><option value="r-">highest correlation</option><option value="r+">lowest correlation</option></select></label>
+<label class="y">from year<input id="y0" type="number" inputmode="numeric"></label>
+<label class="y">to year<input id="y1" type="number" inputmode="numeric"></label>
+<span class="btn" role="button" tabindex="0" id="csv">download CSV</span><span class="btn" role="button" tabindex="0" id="clr">clear</span>
+</form>
+<table><colgroup><col class="o"><col class="y"><col><col class="f"><col class="l"><col class="t"><col class="r"></colgroup><thead><tr><th scope="col"></th><th data-k="y" scope="col"><span class="btn" role="button" tabindex="0">year</span></th><th data-k="ti" scope="col"><span class="btn" role="button" tabindex="0">paper</span></th><th scope="col">same image in</th><th scope="col">labeled as</th><th data-k="t" scope="col"><span class="btn" role="button" tabindex="0">topic</span></th><th data-k="r" scope="col"><span class="btn" role="button" tabindex="0">correlation (r)</span></th></tr></thead></table>
+<p class="none" id="none" hidden>no findings match</p>
+</main>
+<script src="files/wall/plain.js?d79383"></script>
+<script>
+const $=i=>document.getElementById(i),esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const doi=d=>`<a href="https://doi.org/${esc(encodeURI(d))}">${esc(d)}</a>`,pmc=p=>`<a href="https://pmc.ncbi.nlm.nih.gov/articles/${esc(p)}/">${esc(p)}</a>`;
+const first=p=>{const a=(p.a||'').replace(/\.$/,'').split(', ');return a[0]?a[0]+(a.length>1?' et al.':''):''};
+R.forEach(r=>{r.y=Math.max(...r.p.map(p=>+p.y||0));r.ti=r.p[0].t.toLowerCase();r.j=r.p[0].j.toLowerCase();r.f=r.g.map(g=>g.f).join(' ');r.l=r.g.map(g=>g.l).join(' ').toLowerCase();r.h=[r.id,r.t,r.s,r.cross,r.l,...r.p.flatMap(p=>[p.id,p.d,p.m,p.t,p.j,p.a,p.y])].join(' ').toLowerCase()});
+R.forEach(r=>r.k=new Set(r.p.map(p=>p.id)).size>1?'across papers':'within papers');
+const count=k=>{const m={};R.forEach(r=>m[r[k]]=(m[r[k]]||0)+1);return Object.entries(m).sort((a,b)=>b[1]-a[1])};
+for(const [i,k] of [['s','s'],['t','t'],['k','k']])$(i).insertAdjacentHTML('beforeend',count(k).map(([v,n])=>`<option value="${esc(v)}">${esc(v)} (${n})</option>`).join(''));
+const XV=[['audit.science','audit.science'],['casey handmer','casey handmer'],['strange models','strange models']].map(([v,k])=>[v,R.filter(r=>r.cross.includes(k)).length]).filter(x=>x[1]).sort((a,b)=>b[1]-a[1]);$('x').insertAdjacentHTML('beforeend',XV.map(([v,n])=>`<option value="${v}">${v} (${n})</option>`).join(''));$('x').parentNode.hidden=!XV.length;
+$('s').insertAdjacentHTML('beforeend',`<option value="">all (${R.length})</option>`);$('s').value='dupes';
+let key='y',dir=-1,V=[],job=0;const T=document.querySelector('table');
+// one finding is one block. each line is one place the image appears: its figure, and what it's labeled as there
+const row=r=>{const G=r.p.flatMap(p=>r.g.filter(g=>g.p===p.id)),n=G.length,known=G.some(g=>g.l);let last;return `<tbody data-i="${r.i}">`+G.map((g,i)=>{const p=r.p.find(p=>p.id===g.p),k=G.filter(x=>x.p===g.p).length,head=last!==g.p;last=g.p;
+return `<tr class="k${i&&head?' g':''}${i===n-1?' z':''}">${i?'':`<td class="o" rowspan="${n}"><span class="btn" role="button" tabindex="0" aria-expanded="false" aria-label="show images, ${esc(r.id)}">show images</span></td>`}${head?`<td class="y n" rowspan="${k}">${esc(p.y)}</td><td class="p" rowspan="${k}"><a draggable="false" href="https://pmc.ncbi.nlm.nih.gov/articles/${esc(p.id)}/">${esc(p.t)}</a><div class="s">${[first(p),p.j].filter(Boolean).map(esc).join(', ')}<span class="py">, ${esc(p.y)}</span></div>${!i&&r.no?`<div class="tag">${r.no}</div>`:!i&&r.s==='warrants more eyes'?'<div class="tag">warrants more eyes</div>':''}</td>`:''}<td class="f">${esc(g.f)}</td><td class="l${known?'':' u'}">${known?esc(g.l):i?'':'not checked yet'}</td>${i?'':`<td class="t" rowspan="${n}">${esc(r.t)}</td><td class="r n" rowspan="${n}">${r.r==null?'':r.r.toFixed(3)}</td>`}</tr>`}).join('')+'</tbody>'};
+const show=()=>{const w=$('q').value.toLowerCase().replace(/https?:\/\/(dx\.)?doi\.org\//g,'').split(/\s+/).filter(Boolean),t=$('t').value,s=$('s').value,kk=$('k').value,xx=$('x').value,a=+$('y0').value||0,b=+$('y1').value||9999;
+V=R.filter(r=>(!t||r.t===t)&&(!s||r.s===s)&&(!kk||r.k===kk)&&(!xx||r.cross.includes(xx))&&r.p.some(p=>+p.y>=a&&+p.y<=b)&&w.every(x=>r.h.includes(x)));
+V.sort((x,z)=>{const p=x[key],q=z[key];return (p==null)-(q==null)||(typeof p==='number'?p-q:String(p).localeCompare(String(q),'en',{numeric:true}))*dir||x.ti.localeCompare(z.ti)||x.i-z.i});
+const all=s?R.filter(r=>r.s===s).length:R.length;$('n').textContent=V.length===all?`${all} dupes found`:`${V.length} of ${all} dupes found`;$('o').value=key+(dir>0?'+':'-');$('none').hidden=V.length>0;
+document.querySelectorAll('th[data-k]').forEach(h=>h.dataset.k===key?h.setAttribute('aria-sort',dir>0?'ascending':'descending'):h.removeAttribute('aria-sort'));
+const me=++job;T.querySelectorAll('tbody').forEach(e=>e.remove());T.insertAdjacentHTML('beforeend',V.slice(0,120).map(row).join(''));let i=120;const more=()=>{if(me!==job||i>=V.length)return;T.insertAdjacentHTML('beforeend',V.slice(i,i+=400).map(row).join(''));setTimeout(more)};setTimeout(more)};
+const facts=r=>{const o=[['finding',esc(r.id)],['section',esc(r.s)],...r.p.flatMap((p,i)=>[[r.p.length>1?`paper ${i+1}`:'paper',`${esc(p.a)}${p.a?' ':''}${esc(p.t)}. <i>${esc(p.j)}</i>. ${esc(p.y)}.${p.d?' doi: '+doi(p.d):''} ${pmc(p.id)}${p.m?` PMID: <a href="https://pubmed.ncbi.nlm.nih.gov/${esc(p.m)}/">${esc(p.m)}</a>`:''}`]]),['note by neon',[r.bl,r.nt].filter(Boolean).map(esc).join('<br><br>')],['correlation (r)',r.r!=null?r.r.toFixed(3):esc(r.rt)],['shown',esc(r.g.map(g=>`${g.f}: ${g.v||'as is'}`).join('; '))],['indexed',esc(r.ix)],['verified',esc(r.ve)],['pubpeer checked',esc(r.pp)],['cross verified',esc(r.cross)],['notice',r.no]];return o.filter(x=>x[1]).map(([k,v])=>`<dt>${k}</dt><dd>${v}</dd>`).join('')};
+T.addEventListener('click',e=>{const t=e.target.closest('tbody'),b=t&&e.target.closest('td.o .btn');if(!b)return;const r=R[t.dataset.i],on=t.classList.toggle('on');b.setAttribute('aria-expanded',on);b.textContent=on?'hide images':'show images';if(!on){t.querySelector('tr.d').remove();return}
+t.insertAdjacentHTML('beforeend',`<tr class="d"><td colspan="7"><div class="box"><div class="pics">${r.im.map(m=>`<figure><img src="${esc(m.u)}" alt="${esc(m.c)}"><figcaption>${esc(m.c)}</figcaption></figure>`).join('')}</div><dl>${facts(r)}</dl></div></td></tr>`)});
+T.addEventListener('error',e=>{const m=e.target;if(m.tagName!=='IMG')return;const n=+(m.dataset.r||0)+1;m.dataset.r=n;m.dataset.u=m.dataset.u||m.src;if(n<5)setTimeout(()=>m.src=m.dataset.u+(m.dataset.u.includes('?')?'&':'?')+'r='+n,600*n)},true);
+document.querySelectorAll('th .btn').forEach(b=>b.onclick=()=>{const k=b.parentNode.dataset.k;if(k===key)dir=-dir;else{key=k;dir=k==='y'||k==='r'?-1:1}show()});
+let wait;$('q').oninput=$('y0').oninput=$('y1').oninput=()=>{clearTimeout(wait);wait=setTimeout(show,120)};$('t').onchange=$('s').onchange=$('k').onchange=$('x').onchange=show;$('o').onchange=()=>{const v=$('o').value;key=v.slice(0,-1);dir=v.endsWith('+')?1:-1;show()};
+$('clr').onclick=()=>{for(const i of ['q','t','k','x','y0','y1'])$(i).value='';$('s').value='dupes';show()};
+$('csv').onclick=()=>{const m=Math.max(...R.map(r=>r.p.length)),n=Math.max(...R.map(r=>r.g.length)),H=['finding','section','topic'];for(let i=1;i<=m;i++)H.push(...['pmcid','doi','pmid','year','journal','title','authors'].map(x=>`paper${i}_${x}`));for(let i=1;i<=n;i++)H.push(`panel${i}_pmcid`,`panel${i}_figure`,`panel${i}_label`,`panel${i}_shown`);H.push('correlation_r','indexed','verified','pubpeer_checked','cross_verified','notice','notice_link');
+const c=v=>{v=String(v??'');if(/^[=+@-]/.test(v))v="'"+v;return /[",\n]/.test(v)?'"'+v.replace(/"/g,'""')+'"':v},strip=h=>{const d=document.createElement('div');d.innerHTML=h||'';return [d.textContent,d.querySelector('a')?.href||'']};
+const L=V.map(r=>{const o=[r.id,r.s,r.t];for(let i=0;i<m;i++){const p=r.p[i]||{};o.push(p.id,p.d,p.m,p.y,p.j,p.t,p.a)}for(let i=0;i<n;i++){const g=r.g[i]||{};o.push(g.p,g.f,g.l,g.f?g.v||'as is':'')}o.push(r.r??r.rt,r.ix,r.ve,r.pp,r.cross,...strip(r.no));return o.map(c).join(',')});
+const a=document.createElement('a');a.href=URL.createObjectURL(new Blob(['\ufeff'+[H.join(','),...L].join('\r\n')],{type:'text/csv'}));a.download='duped.csv';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),5000)};
+// dragging selects text and never clicks. links don't drag away
+let px=0,py=0;addEventListener('pointerdown',e=>{px=e.clientX;py=e.clientY},true);
+addEventListener('click',e=>{if(e.detail&&Math.hypot(e.clientX-px,e.clientY-py)>4&&String(getSelection())){e.preventDefault();e.stopPropagation()}},true);
+addEventListener('dragstart',e=>{if(e.target.closest?.('a')||e.target.parentElement?.closest('a'))e.preventDefault()});
+addEventListener('keydown',e=>{if((e.key==='Enter'||e.key===' ')&&e.target.classList.contains('btn')){e.preventDefault();e.target.click()}});
+show();
+</script><script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a72a3bb9cc6f6e88',t:'MTc5ODczMDA1OQ=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a72a3bb9cc6f6e88',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body></html>

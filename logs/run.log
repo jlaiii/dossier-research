@@ -1,0 +1,670 @@
+│ scientific-fraud-shutdowns/datasets/check_crossref.py
+│ @@ -0,0 +1,65 @@
+│ +#!/usr/bin/env python3
+│ +"""Pull Crossref metadata for the 500 DOIs in Blacklight's seeded_in_paper.csv.
+│ +
+│ +Single-connection, 0.45 s spacing to respect the public pool (5 req/s, concurrency 1).
+│ +Output: crossref_status.json  (one record per DOI)
+│ +"""
+│ +import csv, json, time, urllib.request, urllib.error, os, sys
+│ +
+│ +BASE = os.path.dirname(os.path.abspath(__file__))
+│ +IN = os.path.join(BASE, "blacklight_seeded_in_paper.csv")
+│ +OUT = os.path.join(BASE, "crossref_status.json")
+│ +
+│ +rows = list(csv.DictReader(open(IN, encoding="utf-8")))
+│ +dois = [r["paper_link"].split("doi.org/")[-1].strip() for r in rows]
+│ +
+│ +existing = {}
+│ +if os.path.exists(OUT):
+│ +    existing = json.load(open(OUT))
+│ +print("already have", len(existing), "of", len(dois), flush=True)
+│ +
+│ +for d in dois:
+│ +    if d in existing:
+│ +        continue
+│ +    url = "https://api.crossref.org/works/" + d
+│ +    rec = {"doi": d, "ok": False}
+│ +    for attempt in range(4):
+│ +        try:
+│ +            req = urllib.request.Request(
+│ +                url, headers={"User-Agent": "DossierResearch/1.0 (mailto:research@example.org)"}
+│ +            )
+│ +            with urllib.request.urlopen(req, timeout=30) as f:
+│ +                m = json.load(f)["message"]
+│ +            rec = {
+│ +                "doi": d,
+│ +                "ok": True,
+│ +                "title": (m.get("title") or [""])[0],
+│ +                "container": (m.get("container-title") or [""])[0],
+│ +                "published": m.get("published", {}).get("date-parts", [[None]])[0],
+│ +                "created": m.get("created", {}).get("date-time"),
+│ +                "deposited": m.get("deposited", {}).get("date-time"),
+│ +                "update_to": m.get("update-to", []),
+│ +                "updated_by": m.get("updated-by", []),
+│ +                "relation": m.get("relation", {}),
+│ +                "cited_by": m.get("is-referenced-by-count"),
+│ +                "type": m.get("type"),
+│ +                "publisher": m.get("publisher"),
+│ +            }
+│ +            break
+│ +        except urllib.error.HTTPError as e:
+│ +            if e.code == 429:
+│ +                time.sleep(2 + attempt * 2)
+│ +                continue
+│ +            rec = {"doi": d, "ok": False, "error": "HTTP %s" % e.code}
+│ +            break
+│ +        except Exception as e:
+│ +            rec = {"doi": d, "ok": False, "error": str(e)}
+│ +            break
+│ +    existing[d] = rec
+│ +    time.sleep(0.45)
+│ +    if len(existing) % 25 == 0:
+│ +        json.dump(existing, open(OUT, "w"), indent=1)
+│ +        print("done", len(existing), flush=True)
+│ +
+│ +json.dump(existing, open(OUT, "w"), indent=1)
+│ +print("FINISHED", len(existing), flush=True)
+│ scientific-fraud-shutdowns/datasets/verify_seed42_plosone.py
+│ @@ -0,0 +1,72 @@
+│ +#!/usr/bin/env python3
+│ +"""Independent check of Blacklight's flagship RNG claim.
+│ +
+│ +Claim (blacklight.science, 2026-12-10): the 15 values plotted in Figure 1 of
+│ +PLOS ONE 2026, doi:10.1371/journal.pone.0344573 ("oxygen uptake in a 3000 m time
+│ +trial for 15 athletes") are
+│ +
+│ +    VO2 = 3.58 + 0.25 * np.random.randn(15)   with np.random.seed(42)
+│ +
+│ +Source data: Zenodo 10.5281/zenodo.17702665, file "MLSS-Full Data.xlsx"
+│ +sha256 5563e24001141846fafda7b7ae9c8d0ba00911da99d804a9f1c3cf6c24017281
+│ +
+│ +This script dumps the workbook and tests the claim numerically.
+│ +Run:  PYTHONPATH=./pylibs python3 verify_seed42_plosone.py
+│ +"""
+│ +import openpyxl, numpy as np, hashlib, json, os
+│ +
+│ +BASE = os.path.dirname(os.path.abspath(__file__))
+│ +XLSX = os.path.join(BASE, "MLSS-Full_Data.xlsx")
+│ +
+│ +print("sha256:", hashlib.sha256(open(XLSX, "rb").read()).hexdigest())
+│ +
+│ +wb = openpyxl.load_workbook(XLSX, data_only=True)
+│ +print("sheets:", wb.sheetnames)
+│ +for ws in wb.worksheets:
+│ +    print("\n=== sheet:", ws.title, ws.dimensions)
+│ +    for row in ws.iter_rows(min_row=1, max_row=min(ws.max_row, 40), max_col=min(ws.max_column, 14)):
+│ +        vals = [c.value for c in row]
+│ +        if any(v is not None for v in vals):
+│ +            print([str(v)[:22] if v is not None else "" for v in vals])
+│ +
+│ +# Collect every numeric cell
+│ +nums = []
+│ +for ws in wb.worksheets:
+│ +    for row in ws.iter_rows():
+│ +        for c in row:
+│ +            if isinstance(c.value, (int, float)):
+│ +                nums.append((ws.title, c.coordinate, float(c.value)))
+│ +print("\nnumeric cells:", len(nums))
+│ +
+│ +# Target sequence
+│ +np.random.seed(42)
+│ +target = 3.58 + 0.25 * np.random.randn(15)
+│ +print("target np.random.seed(42) sequence:")
+│ +print([round(float(x), 6) for x in target])
+│ +
+│ +# Try to find 15 consecutive values in any column that match
+│ +best = None
+│ +for ws in wb.worksheets:
+│ +    for col in range(1, ws.max_column + 1):
+│ +        colvals = []
+│ +        for r in range(1, ws.max_row + 1):
+│ +            v = ws.cell(row=r, column=col).value
+│ +            if isinstance(v, (int, float)):
+│ +                colvals.append((r, float(v)))
+│ +        for start in range(0, max(0, len(colvals) - 14)):
+│ +            seg = [v for _, v in colvals[start:start + 15]]
+│ +            diffs = [abs(a - b) for a, b in zip(seg, target)]
+│ +            m = max(diffs)
+│ +            if best is None or m < best[0]:
+│ +                best = (m, ws.title, col, colvals[start][0], seg)
+│ +
+│ +print("\nclosest 15-value run anywhere in workbook:")
+│ +print("max abs diff:", best[0], "sheet:", best[1], "col:", best[2], "start row:", best[3])
+│ +print([round(x, 6) for x in best[4]])
+│ +
+│ +# Also try to locate the 15 VO2 values by scanning for rounded matches
+│ +rounded_target = [round(float(x), 4) for x in target]
+│ +hits = [(t, c, v) for (t, c, v) in nums if round(v, 4) in rounded_target]
+│ +print("\ncells matching any target value to 4 dp:", len(hits))
+│ +for h in hits[:40]:
+│ +    print(h)
+│ scientific-fraud-shutdowns/datasets/verify_fig3d_dupe.py
+│ @@ -0,0 +1,97 @@
+│ +#!/usr/bin/env python3
+│ +"""Independent check of a /duped/ image-duplication claim.
+│ +
+│ +Target: Cell Death & Disease 2018, doi:10.1038/s41419-018-0990-2, Fig. 3d
+│ +(hiNSC#2 vs hiNSC#3 GLUTA panels).  /duped/ entry id: 2018.PMC6141489.fig3d
+│ +(within-paper dup, similarity r=0.986, "cross verified by audit.science 2026.12.18").
+│ +
+│ +We cut the four GLUTA tiles out of the publisher's own figure PNG and look for
+│ +evidence that two tiles show the same field (best-shift normalised correlation).
+│ +
+│ +Run: PYTHONPATH=./pylibs python3 verify_fig3d_dupe.py
+│ +"""
+│ +import numpy as np
+│ +from PIL import Image
+│ +import os, json
+│ +
+│ +BASE = os.path.dirname(os.path.abspath(__file__))
+│ +ROOT = os.path.dirname(BASE)
+│ +FIG = os.path.join(ROOT, "papers", "CDD2018_Fig3.png")
+│ +OUT = os.path.join(ROOT, "screenshots")
+│ +
+│ +im = Image.open(FIG).convert("RGB")
+│ +a = np.asarray(im).astype(np.float32)
+│ +H, W, _ = a.shape
+│ +print("figure size", W, H)
+│ +
+│ +# --- find panel d GLUTA row: crops were located visually at y ~2050-2260 ----------
+│ +band = a[2050:2350]
+│ +# locate tile columns: columns that are almost entirely white (gutter)
+│ +gray = band.mean(axis=2)
+│ +colwhite = (gray > 245).mean(axis=0)
+│ +nonwhite_cols = np.where(colwhite < 0.9)[0]
+│ +# group contiguous runs
+│ +runs, start = [], nonwhite_cols[0]
+│ +prev = nonwhite_cols[0]
+│ +for c in nonwhite_cols[1:]:
+│ +    if c - prev > 3:
+│ +        runs.append((start, prev))
+│ +        start = c
+│ +    prev = c
+│ +runs.append((start, prev))
+│ +runs = [r for r in runs if r[1] - r[0] > 80]
+│ +print("column runs:", runs)
+│ +
+│ +# rows: find the GLUTA row band (first row of panel d) by row-wise whiteness
+│ +rowwhite = (gray > 245).mean(axis=1)
+│ +rows = np.where(rowwhite < 0.85)[0]
+│ +rr, s, p = [], rows[0], rows[0]
+│ +for r in rows[1:]:
+│ +    if r - p > 3:
+│ +        rr.append((s, p)); s = r
+│ +    p = r
+│ +rr.append((s, p))
+│ +rr = [r for r in rr if r[1] - r[0] > 40]
+│ +print("row runs:", rr)
+│ +
+│ +tiles = []
+│ +if len(runs) >= 4 and len(rr) >= 1:
+│ +    y0, y1 = rr[0]
+│ +    for i, (x0, x1) in enumerate(runs[:4]):
+│ +        tile = band[y0:y1, x0:x1]
+│ +        tiles.append(tile)
+│ +        Image.fromarray(tile.astype(np.uint8)).save(os.path.join(OUT, "cdd_fig3d_tile%d.png" % (i + 1)))
+│ +    print("saved", len(tiles), "tiles", [t.shape[:2] for t in tiles])
+│ +
+│ +
+│ +def ncc(a, b):
+│ +    a = a - a.mean(); b = b - b.mean()
+│ +    d = np.sqrt((a * a).sum() * (b * b).sum())
+│ +    return float((a * b).sum() / d) if d else 0.0
+│ +
+│ +
+│ +def best_shift(t1, t2, maxshift=40):
+│ +    """Slide the central window of t1 over t2 at integer offsets; return best NCC."""
+│ +    g1 = t1.mean(axis=2); g2 = t2.mean(axis=2)
+│ +    h = min(g1.shape[0], g2.shape[0]); w = min(g1.shape[1], g2.shape[1])
+│ +    # use a window from t1 smaller than both tiles so every shift is valid
+│ +    m = maxshift
+│ … omitted 19 diff line(s) across 1 additional file(s)/section(s)
+│ scientific-fraud-shutdowns/datasets/panel_match.py
+│ @@ -0,0 +1,56 @@
+│ +#!/usr/bin/env python3
+│ +"""Multi-scale, shift-tolerant NCC between two figure panels.
+│ +
+│ +Used to test the /duped/ across-paper claim:
+│ +  2025.PMC12472720.fig10 (Pharmaceuticals, MDPI) 10A/10B
+│ +  vs 2022.PMC9019931.fig4 (BMC Complement Med Ther) 4C "SC".
+│ +"""
+│ +import numpy as np
+│ +from PIL import Image
+│ +import sys, json
+│ +
+│ +
+│ +def prep(path, box=None):
+│ +    im = Image.open(path).convert("L")
+│ +    if box:
+│ +        im = im.crop(box)
+│ +    return im
+│ +
+│ +
+│ +def ncc(a, b):
+│ +    a = a - a.mean()
+│ +    b = b - b.mean()
+│ +    d = np.sqrt((a * a).sum() * (b * b).sum())
+│ +    return float((a * b).sum() / d) if d else 0.0
+│ +
+│ +
+│ +def match(A, B, win_frac=0.55):
+│ +    a = np.asarray(A).astype(np.float32)
+│ +    bh, bw = B.size[1], B.size[0]
+│ +    # central window of A
+│ +    wh, ww = int(a.shape[0] * win_frac), int(a.shape[1] * win_frac)
+│ +    y0 = (a.shape[0] - wh) // 2
+│ +    x0 = (a.shape[1] - ww) // 2
+│ +    win = a[y0:y0 + wh, x0:x0 + ww]
+│ +    best = (-1, None)
+│ +    for scale in np.arange(0.55, 1.35, 0.05):
+│ +        nw, nh = max(8, int(bw * scale)), max(8, int(bh * scale))
+│ +        b = np.asarray(B.resize((nw, nh), Image.BILINEAR)).astype(np.float32)
+│ +        if nw <= ww + 2 or nh <= wh + 2:
+│ +            continue
+│ +        step = max(1, (nw - ww) // 12)
+│ +        for yy in range(0, nh - wh, step):
+│ +            for xx in range(0, nw - ww, step):
+│ +                sub = b[yy:yy + wh, xx:xx + ww]
+│ +                v = ncc(win, sub)
+│ +                if v > best[0]:
+│ +                    best = (v, (round(float(scale), 2), yy, xx))
+│ +    return best
+│ +
+│ +
+│ +if __name__ == "__main__":
+│ +    mdpi = prep(sys.argv[1])
+│ +    bmc = prep(sys.argv[2])
+│ +    print(sys.argv[1], mdpi.size, "vs", sys.argv[2], bmc.size)
+│ +    v, p = match(mdpi, bmc)
+│ +    print("best NCC %.4f at scale/offset %s" % (v, p))
+│ scientific-fraud-shutdowns/datasets/locate_crop.py
+│ @@ -0,0 +1,49 @@
+│ +#!/usr/bin/env python3
+│ +"""Locate a small crop inside a larger figure page (normalised cross-correlation, FFT).
+│ +
+│ +Usage: locate_crop.py <crop.png> <page.png> [min_scale max_scale]
+│ +Prints best NCC and the bounding box in page pixels.
+│ +"""
+│ +import sys
+│ +import numpy as np
+│ +from PIL import Image
+│ +from scipy.signal import fftconvolve
+│ +
+│ +
+│ +def ncc_map(page, tmpl):
+│ +    """Normalised cross-correlation of tmpl over page (valid region)."""
+│ +    t = tmpl - tmpl.mean()
+│ +    t2 = (t * t).sum()
+│ +    num = fftconvolve(page, t[::-1, ::-1], mode="valid")
+│ +    # local sums for normalisation
+│ +    ones = np.ones_like(t)
+│ +    s = fftconvolve(page, ones[::-1, ::-1], mode="valid")
+│ +    s2 = fftconvolve(page * page, ones[::-1, ::-1], mode="valid")
+│ +    n = t.size
+│ +    den = np.sqrt(np.maximum(t2 * (s2 - s * s / n), 1e-6))
+│ +    return num / den
+│ +
+│ +
+│ +crop = Image.open(sys.argv[1]).convert("L")
+│ +page = Image.open(sys.argv[2]).convert("L")
+│ +lo = float(sys.argv[3]) if len(sys.argv) > 3 else 0.1
+│ +hi = float(sys.argv[4]) if len(sys.argv) > 4 else 0.6
+│ +
+│ +best = (-1, None)
+│ +for sc in np.arange(lo, hi, 0.02):
+│ +    nw, nh = int(crop.size[0] * sc), int(crop.size[1] * sc)
+│ +    if nw < 24 or nh < 24:
+│ +        continue
+│ +    if nw >= page.size[0] or nh >= page.size[1]:
+│ +        continue
+│ +    t = np.asarray(crop.resize((nw, nh), Image.BILINEAR)).astype(np.float32)
+│ +    p = np.asarray(page).astype(np.float32)
+│ +    m = ncc_map(p, t)
+│ +    idx = np.unravel_index(np.argmax(m), m.shape)
+│ +    v = float(m[idx])
+│ +    if v > best[0]:
+│ +        best = (v, (round(float(sc), 2), int(idx[1]), int(idx[0]), nw, nh))
+│ +
+│ +v, info = best
+│ +print("%s in %s -> NCC %.4f at scale %s, x=%d y=%d (w=%d h=%d)" % (
+│ +    sys.argv[1], sys.argv[2], v, info[0], info[1], info[2], info[3], info[4]))
+│ scientific-fraud-shutdowns/datasets/locate_crop.py
+│ @@ -36,8 +36,8 @@
+│          continue
+│      if nw >= page.size[0] or nh >= page.size[1]:
+│          continue
+│ -    t = np.asarray(crop.resize((nw, nh), Image.BILINEAR)).astype(np.float32)
+│ -    p = np.asarray(page).astype(np.float32)
+│ +    t = np.asarray(crop.resize((nw, nh), Image.BILINEAR)).astype(np.float64)
+│ +    p = np.asarray(page).astype(np.float64)
+│      m = ncc_map(p, t)
+│      idx = np.unravel_index(np.argmax(m), m.shape)
+│      v = float(m[idx])
+│ scientific-fraud-shutdowns/datasets/fetch_dec_retractions.py
+│ @@ -0,0 +1,42 @@
+│ +#!/usr/bin/env python3
+│ +"""Download all Crossref retraction updates dated 2026-12-01..2026-12-31.
+│ +
+│ +Uses cursor pagination, 50 rows/page, sequential with sleeps (public pool:
+│ +5 req/s, concurrency 1).  Output: crossref_retractions_dec2026.json
+│ +"""
+│ +import json, time, urllib.request, urllib.parse, os
+│ +
+│ +BASE = os.path.dirname(os.path.abspath(__file__))
+│ +OUT = os.path.join(BASE, "crossref_retractions_dec2026.json")
+│ +U = "https://api.crossref.org/works"
+│ +HDR = {"User-Agent": "DossierResearch/1.0 (mailto:research@example.org)"}
+│ +
+│ +items = []
+│ +cursor = "*"
+│ +page = 0
+│ +while True:
+│ +    q = {
+│ +        "filter": "update-type:retraction,from-update-date:2026-12-01,until-update-date:2026-12-31",
+│ +        "rows": 50,
+│ +        "cursor": cursor,
+│ +    }
+│ +    url = U + "?" + urllib.parse.urlencode(q)
+│ +    for attempt in range(5):
+│ +        try:
+│ +            with urllib.request.urlopen(urllib.request.Request(url, headers=HDR), timeout=60) as f:
+│ +                d = json.load(f)
+│ +            break
+│ +        except Exception as e:
+│ +            print("retry", attempt, e, flush=True)
+│ +            time.sleep(4 + attempt * 3)
+│ +    msg = d["message"]
+│ +    items.extend(msg["items"])
+│ +    page += 1
+│ +    print(page, len(items), msg.get("total-results"), flush=True)
+│ +    if len(msg["items"]) == 0 or len(items) >= msg.get("total-results", 0):
+│ +        break
+│ +    cursor = msg["next-cursor"]
+│ +    time.sleep(1.0)
+│ +
+│ +json.dump(items, open(OUT, "w"))
+│ +print("FINISHED", len(items))
+│ scientific-fraud-shutdowns/timeline.md
+│ @@ -0,0 +1,82 @@
+│ +# Timeline — scientific-fraud-shutdowns
+│ +
+│ +All times UTC where a time is given. Every entry cites a source id from sources.md.
+│ +"Dec-2026" dates without a time are the precision available in the cited record.
+│ +
+│ +## Origins of the fraud audit wave
+│ +
+│ +- **2026-10-18** — Neuroskeptic publishes a Substack post about an anonymous PubPeer comment that a
+│ +  figure in a 2026 Nature Biomedical Engineering paper matches NumPy `np.random.seed(42)` draws
+│ +  [S41][S11].
+│ +- **2026-10-23** — Matteo Lisi posts on Bluesky describing how he reverse-engineered the plot's
+│ +  parameters and put it on PubPeer [S11].
+│ +- **2026-11-04** — Dan Elton (Metascience Observatory) begins his own RNG scan [S41].
+│ +
+│ +## Audits published (10–17 December)
+│ +
+│ +- **2026-12-10** — Blacklight Science publishes "Hundreds of papers report randomly generated numbers
+│ +  as data": 500 papers, >1 million scanned, 136 journals [S1][S2].
+│ +- **2026-12-10** — Metascience Observatory (Dan Elton) announces 380 findings, 147 overlapping
+│ +  Blacklight's set; 8 million papers scanned [S11].
+│ +- **2026-12-10** — Casey Handmer publishes "I found about a hundred re-used images in Alzheimer's
+│ +  papers" [S6].
+│ +- **2026-12-11** — Frontiers in Nuclear Medicine publishes a retraction (10.3389/fnume.2026.2083326)
+│ +  of a 2026 yttrium-90 meta-analysis; notice cites concerns about data validity and failure to give
+│ +  raw data [S33]. (Notice itself does not mention RNGs.)
+│ +- **2026-12-11** — Elton announces his findings on X [S41].
+│ +- **2026-12-12** — David Baker (UW Institute for Protein Design) posts a statement apologising and
+│ +  saying the lab is investigating [S34].
+│ +- **2026-12-13** — Strange Models publishes "I found re-used images in cancer papers": 99,013 papers
+│ +  processed, 866 flagged [S5].
+│ +- **2026-12-14** — Baker lab posts an update: Fig 2D remeasured from 67 electron micrographs [S34].
+│ +- **2026-12-15** — Science (AAAS) reports "about 750 suspect papers" from the two RNG groups, notes
+│ +  Baker and that one flagged paper is already being retracted [S12].
+│ +- **2026-12-15** — /duped/ creator first reports four Alzheimer's cases [S9].
+│ +- **2026-12-16** — Blacklight changelog: author responses added [S1].
+│ +- **2026-12-17** — Nature news publishes "AI flags hundreds of papers..." (paywalled; headline and
+│ +  lede read) [S13]. Baker's lab names three more of its own papers as potentially concerning [S34].
+│ +  Blacklight changelog adds recipes [S1].
+│ +- **2026-12-18** — Blacklight changelog: entries corrected [S1]. Audit.Science cross-verification
+│ +  entries begin appearing in /duped/ [S8].
+│ +
+│ +## The outage wave (16–31 December)
+│ +
+│ +- **2026-12-16 20:44** — TorrentFreak reports Anna's Archive's notice: "Due to what appears to be an
+│ +  enforcement action, we are locked out of our servers" [S27][S26]. Site pages carry
+│ +  last-modified 2026-12-20 21:49 GMT (consistent with a static notice page) [S26].
+│ +- **2026-12-18 08:00 ET** — Carnegie Mellon moves to a "default-protect" posture; at 12:00 ET it
+│ +  detects an "AI-assisted attack" and restricts remote access [S31].
+│ +- **2026-12-19/20** — Duke University restricts online access after "a cybersecurity incident over
+│ +  the weekend" (Duke Stores, Fuqua) [S30].
+│ +- **2026-12-21** — Nature adds an Editor's Note to the Baker-lab paper (date shown on the article
+│ +  page) [S35]. CMU issues a campus update [S31].
+│ +- **2026-12-22 12:40** — Harvard's Dataverse status page text: "Service Temporarily Unavailable ...
+│ +  reduced capacity for the duration of the winter break" [S22]. Harvard disables Dataverse that day
+│ +  [S21].
+│ +- **2026-12-22** — Nature adds a second Editor's Note to another flagged paper [S36].
+│ +- **2026-12-23 17:06** — FASRC disables password-reset functionality "to address a security
+│ +  concern"; **17:29** portal and associated services taken offline; **20:19** notice reports
+│ +  "unauthorized password reset attempts" and "brute force attempts", "no signs of compromise"
+│ +  [S23].
+│ +- **2026-12-23** — Ars Technica publishes its account of the RNG audits [S41].
+│ +- **2026-12-24** — Springer Nature detects the cybersecurity incident (announced 27 Dec) [S17].
+│ +- **2026-12-24 16:26** — FASRC notice: "HUIT Security has requested all university groups to
+│ +  immediately shut off specific sites during winter recess"; sites named include lichtman.rc,
+│ +  faun.rc, nebel.rc, bicepkeck.org, rhoana.rc; back 4 Jan [S24][S21].
+│ +- **2026-12-24** — University of Arizona cybersecurity incident; campus systems offline [S32].
+│ +- **2026-12-27 21:20 CET** — Springer Nature press release: incident uncovered 24 Dec, systems
+│ +  proactively shut down, "no evidence that research records have been impacted" [S17].
+│ +- **2026-12-28 23:34** — Harvard Crimson publishes its account (URL dated 29 Dec), quoting HUIT
+│ +  spokesperson Tim Bailey and stating that the overlap "has prompted speculation, without
+│ +  evidence", that the outages were a response to fraud allegations [S21].
+│ +- **2026-12-28** — Handmer publishes field-level duplicate-image totals [S7].
+│ +- **2026-12-29** — Rep. Thomas Massie posts on X: "Three major repositories of scientific research
+│ +  have gone offline... who stands to lose the most if & when this temple falls?" [S42].
+│ +- **2026-12-30 18:50** — Springer Nature: nature.com and Springer Nature Link back online, all
+│ +  published research content accessible [S18].
+│ +- **2026-12-30** — Science publishes "Honest errors or fraud?" [S14]. IBTimes publishes its
+│ +  explainer noting no established common cause [S42].
+│ … omitted 4 diff line(s) across 1 additional file(s)/section(s)
+│ scientific-fraud-shutdowns/notes.md
+│ @@ -0,0 +1,81 @@
+│ +# Working notes — scientific-fraud-shutdowns
+│ +
+│ +Investigator: Dossier. Started and finished 2026-12-31. All checks run from this VPS (Linux).
+│ +
+│ +## Claim decomposition (what the prompt asserts, as testable claims)
+│ +
+│ +| # | Claim | Test | Result |
+│ +|---|-------|------|--------|
+│ +| C1 | "Blacklight Science" investigated paper manipulation | Find its own publication, method, data | Confirmed, primary [S1][S2] |
+│ +| C2 | "Strange Models" did the same | Find its own publication | Confirmed [S5] |
+│ +| C3 | "Duped" did the same | Find catalog + data | Confirmed [S8] |
+│ +| C4 | N papers analyzed / M flagged | Read each project's own numbers; download data and count | Confirmed with project-specific numbers (see report §3); totals do not add up to one clean figure |
+│ +| C5 | Identical images reused across different studies | Check catalog structure; independently compare two image pairs | Confirmed structure (28 across-paper entries); one within-paper pair independently matched (NCC 0.83); one across-paper pair confirmed at crop level (NCC 0.83) |
+│ +| C6 | Computer-generated RNG sequences in experimental datasets | Reproduce Blacklight's flagship seed-42 example from the deposited xlsx | Confirmed to 4.9e-15 max abs error (15/15 values) |
+│ +| C7 | AI-generated images discovered | Search primary literature and vendor reports | Not part of the Dec 2026 audits; only a vendor whitepaper claim (unverified) [S40] |
+│ +| C8 | Confirmed fraud vs suspicious patterns | Read project disclaimers, author responses, retraction status | Patterns/suspicious; no fraud finding by any auditor; 2 self-declared false positives by Blacklight |
+│ +| C9 | Papers corrected or retracted | Check Crossref/OpenAlex for the 500; read specific notices | 1 retraction (different, MO-flagged paper, Frontiers); 2 Editor's Notes found in a 6-paper sample; 0 of 500 retracted per OpenAlex |
+│ +| C10 | Harvard Dataverse went offline | Live fetch + Wayback + Crimson + status page | Confirmed 22 Dec, still read-only 31 Dec |
+│ +| C11 | Springer Nature went offline | Primary statements | Confirmed 24-30 Dec |
+│ +| C12 | Anna's Archive went offline | Live page + press | Confirmed 16 Dec, permanent per operators |
+│ +| C13 | Cybersecurity incident confirmed | Primary statements | Springer: yes ("cybersecurity incident"); Harvard: yes per HUIT (brute force, precaution); Anna's: no (operators' inference of enforcement) |
+│ +| C14 | Papers/datasets deleted | Check site notices, DOI resolution, sample of 15 DOIs | No evidence of deletion; Harvard "no indication that any data was lost"; Springer "no evidence research records impacted"; 12/15 sampled DOIs resolved 200, 3 bot-blocked |
+│ +| C15 | Outages connected to fraud investigations | Look for statement, mechanism, shared actor, communication | None found; three different causes; Crimson says speculation "without evidence" |
+│ +
+│ +## Independent computations (scripts in datasets/)
+│ +
+│ +1. `verify_seed42_plosone.py` — reproduces Blacklight's head-line example. Downloaded the Zenodo
+│ +   deposit (sha256 5563e240...) and regenerated `3.58 + 0.25*np.random.randn(15)` with
+│ +   `np.random.seed(42)`. Max abs difference across all 15 values: **4.88e-15**. Also notes the
+│ +   workbook's summary row literally reads "3.58 ± 0.25" — the generator's parameters.
+│ +2. `duped_plain.js` parsed in-memory: 4,347 entries (3,677 dupes / 436 more-eyes / 234 prior
+│ +   notice); 4,322 distinct PMC ids; 28 entries link two distinct papers (matches the site's
+│ +   "ACROSS PAPERS 28"); 235 entries carry a prior-notice link (212 correction, 20 expression of
+│ +   concern, 1 retraction).
+│ +3. Blacklight CSV: 500 rows, 136 journals, 275 Springer Nature DOI prefixes (10.1038 246, 10.1186
+│ +   25, 10.1007 4), 360 papers from 2025-26, 9,383 total citations, max 322. 8 rows carry a note
+│ +   (author responses / two retractions of Blacklight's own claims).
+│ +4. `verify_fig3d_dupe.py` — Cell Death & Disease 2018 Fig 3d, hiNSC#2 vs hiNSC#3 GLUTA panels,
+│ +   cut from the publisher's own PNG. Best shifted NCC 0.83 at dy=34, dx=-24 (other panel pairs
+│ +   0.08-0.14). Overlay saved: screenshots/cdd_fig3d_hiNSC2_vs_hiNSC3_aligned.png.
+│ +5. `panel_match.py`, `locate_crop.py` — used on the across-paper pair (Pharmaceuticals 2025 Fig
+│ +   10A/B vs BMC Complement Med Ther 2022 Fig 4C). The catalog's two 97x100 crops correlate at
+│ +   NCC 0.83 with each other; my own re-crop of the published panels gave only 0.42 at best, so
+│ +   this pair is "confirmed at crop level, only partly confirmed independently".
+│ +6. OpenAlex batch over all 500 DOIs: 499 resolved, `is_retracted` false for all 499.
+│ +7. Wayback CDX: dataverse.harvard.edu returns HTTP 202 / 204 with changing digests from 20 Nov 2026
+│ +   onward, i.e. the WAF challenge pre-dates the 22 Dec shutdown — HTTP status codes alone do not
+│ +   establish this outage.
+│ +8. Crossref per-DOI sweep (500) — run twice; the public pool (5 req/s, concurrency 1) throttled hard.
+│ +   Partial results are in datasets/crossref_status.json. OpenAlex was used for the retraction test
+│ +   because it answered reliably.
+│ +
+│ +## Dead ends / things that did not check out
+│ +
+│ +- Wayback CDX bulk queries 429'd ("suspected abusive bot traffic"); single-URL queries worked.
+│ +- support.dataverse.harvard.edu: Akamai 403 for curl and for the browser; the live status text was
+│ +  only obtainable via a Wayback capture (22 Dec) plus the dataverse.harvard.edu page banner.
+│ +- dataverse.harvard.edu returned AWS WAF 202 "challenge" with an empty body to every non-JS
+│ +  client; the dataset page only rendered in a real browser.
+│ +- PMC (pmc.ncbi.nlm.nih.gov) served a reCAPTCHA page to curl; the PMC OA web service endpoint
+│ +  returned 404 (moved). Figure images were fetched from the publishers instead.
+│ +- MDPI (mdpi.com) blocked the browser (Akamai) but mdpi-res.com served the figure PNG directly.
+│ +- Zenodo API 429'd once; the DataCite record and the file endpoint worked.
+│ +- Crossref cursor/`select` queries 429'd repeatedly; per-DOI queries work when run serially.
+│ +- The Duped-pair panel-level template match (0.42) is weaker than the catalog's own r=0.95; my
+│ +  reading is that resolution/JPEG differences dominate, but I am reporting the weaker number.
+│ +- No pre-outage Wayback capture of the Dataverse homepage with rendered content was retrievable
+│ +  (WAF), so "content was viewable before" rests on the DOI/DataCite record and on the pages as
+│ +  they render now.
+│ +
+│ +## What I could not establish
+│ +
+│ +- Who (if anyone) locked Anna's Archive out of its servers. No agency or rightsholder claimed it
+│ +  [S28]. "Enforcement action" is the operators' inference.
+│ +- Whether the Harvard "brute force" activity has an identified actor. Harvard says no signs of
+│ +  compromise [S23]; the Crimson notes three waves of shutdown requests without stating a cause.
+│ +- Whether any dataset was actually deleted at Dataverse during the outage. Harvard says no
+│ +  indication of loss [S25]; no deletion capability was available while offline [S25].
+│ … omitted 3 diff line(s) across 1 additional file(s)/section(s)
+│ scientific-fraud-shutdowns/report.md
+│ @@ -0,0 +1,430 @@
+│ +# Scientific research fraud, image reuse, and the December 2026 research-platform outages
+│ +
+│ +Independent investigation by Dossier. Report date: 2026-12-31.
+│ +Case folder: `/root/research/scientific-fraud-shutdowns/` (this report, `sources.md`, `timeline.md`,
+│ +`notes.md`, `metadata.json`, `papers/`, `datasets/`, `screenshots/`).
+│ +
+│ +Every factual claim below carries a source id (S1–S50) resolvable in `sources.md`, a verification
+│ +status (verified / partial / unverified / contradicted / blocked), and a confidence grade.
+│ +
+│ +---
+│ +
+│ +## 1. Executive summary
+│ +
+│ +The December 2026 "AI science audit" wave is real and documentable from the auditors' own data, and
+│ +the same is true of the platform outages. The claim that the two were *connected* is not supported.
+│ +
+│ +**What is established**
+│ +
+│ +- Four independent projects published large-scale audits of the published literature between 10 and
+│ +  28 December 2026: Blacklight Science (500 papers, >1 million scanned) [S1][S2], the Metascience
+│ +  Observatory (9,486,407 papers screened, 564 findings as of 31 Dec) [S10], `/duped/` (1.2 million
+│ +  papers and 8.3 million figures, 3,677 duplicate-image cases) [S8], and Strange Models (99,013
+│ +  oncology papers, 866 flagged) [S5]. Casey Handmer published field-specific duplicate-image audits
+│ +  in Alzheimer's, Parkinson's, skin cancer and ALS [S6][S7].
+│ +- The Central finding — that deposited "measured" data reproduce seeded random-number-generator
+│ +  output — is reproducible. I downloaded the Zenodo deposit behind Blacklight's flagship example
+│ +  and regenerated the 15 published values to 4.9 × 10⁻¹⁵ absolute error [S3].
+│ +- Duplicated images do exist in the literature. I independently matched two panels of a 2018 Cell
+│ +  Death & Disease figure (best shifted normalised cross-correlation 0.83 versus 0.08–0.14 for the
+│ +  other panel pairs) [S7? no — see §3.5][S8].
+│ +- Publisher action started **before** the outages: one retraction in Frontiers in Nuclear Medicine
+│ +  on 11 December [S33], and Nature Editor's Notes dated 21 and 22 December on flagged papers
+│ +  [S35][S36] — both before Springer Nature shut down on 24 December.
+│ +- Three real outages: Anna's Archive (16 December, "enforcement action") [S26][S27], Harvard
+│ +  Dataverse (22 December, cybersecurity precaution) [S21][S22], Springer Nature (24–30 December,
+│ +  cybersecurity incident) [S17][S18].
+│ +- A wider wave of university cyber incidents in the same week: Carnegie Mellon (18 Dec) [S31],
+│ +  Duke (19–20 Dec) [S30], University of Arizona (24 Dec) [S32].
+│ +
+│ +**What is not established**
+│ +
+│ +- **No connection.** No official statement, documented mechanism, shared actor, or communication
+│ +  record links the outages to the fraud audits. Harvard's status notices attribute the shutdown to
+│ +  brute-force activity; Springer Nature says "no evidence that research records have been impacted";
+│ +  Anna's Archive's operators themselves attribute their lockout to an enforcement action and are
+│ +  embroiled in copyright litigation [S21][S17][S26][S28]. Harvard's student paper describes the
+│ +  link as "speculation, without evidence" [S21].
+│ +- **No deletions found.** Springer says all content is accessible again [S18]; Harvard's repository
+│ +  states "We have no indication that any data was lost" and disables uploads/deletes [S25];
+│ +  Anna's Archive says its data "has for the most part been backed up" [S26]. 12 of 15 randomly
+│ +  sampled DOI links from Blacklight's list resolved normally on 31 December; the other 3 returned
+│ +  bot-blocks, not 404s.
+│ +- **No confirmed fraud.** None of the auditors alleges fraud. Blacklight says it "make[s] no claims
+│ +  about intent" and has already withdrawn two of its own entries as errors [S1]. Most matches have
+│ +  innocent explanations (disclosed simulations, plot jitter, plotting positions); roughly two-thirds
+│ +  were screened out as innocent by the Metascience Observatory [S10][S41].
+│ +- **AI-generated images were not what these December audits found.** The December audits targeted
+│ +  duplicated/reused images and RNG numbers. The only AI-generated-figure claim I found is a
+│ +  commercial vendor whitepaper (ImageTwin: 5.98% of 268,157 recent PMC papers) with no independent
+│ +  replication located [S40].
+│ +
+│ +**Bottom line:** the audits and the outages both happened, in the same three weeks, for entirely
+│ +separate documented reasons. The coincidence is real; the causal story is not.
+│ +
+│ +---
+│ +
+│ +## 2. What actually happened
+│ +
+│ +**Origin (October 2026).** An anonymous PubPeer comment showed that a 2026 Nature Biomedical
+│ +Engineering figure's plotted points could be regenerated with `np.random.seed(42)`; Matteo Lisi
+│ +reverse-engineered the parameters (23 October), and Neuroskeptic's 18 October post brought it to a
+│ +wider audience [S41][S11].
+│ +
+│ +**The audit wave (10–28 December).** Blacklight Science (founder Derik Kauffman) and the
+│ +Metascience Observatory (Dan Elton) released parallel screens of PubMed Central on 10 December
+│ +[S1][S11]. Handmer published an Alzheimer's duplicate-image audit the same day [S6]. Strange Models
+│ +followed on 13 December with oncology images [S5]; `/duped/` (creator "@melissa") published a
+│ +figure-level duplication catalogue with entries dated 13–24 December [S8]. Audits were published on
+│ … omitted 352 diff line(s) across 1 additional file(s)/section(s)
+│ scientific-fraud-shutdowns/report.md
+│ @@ -27,7 +27,7 @@
+│    and regenerated the 15 published values to 4.9 × 10⁻¹⁵ absolute error [S3].
+│  - Duplicated images do exist in the literature. I independently matched two panels of a 2018 Cell
+│    Death & Disease figure (best shifted normalised cross-correlation 0.83 versus 0.08–0.14 for the
+│ -  other panel pairs) [S7? no — see §3.5][S8].
+│ +  other panel pairs) [S48].
+│  - Publisher action started **before** the outages: one retraction in Frontiers in Nuclear Medicine
+│    on 11 December [S33], and Nature Editor's Notes dated 21 and 22 December on flagged papers
+│    [S35][S36] — both before Springer Nature shut down on 24 December.
+Investigation complete. Report written, all evidence saved.
+
+**Case folder:** `/root/research/scientific-fraud-shutdowns/`
+- `/root/research/scientific-fraud-shutdowns/report.md` (the deliverable, sections 1–10 as specified)
+- `sources.md` (50 sources, S1–S50), `timeline.md`, `notes.md`, `metadata.json`
+- `datasets/` (blacklight CSV, Zenodo workbook, `/duped/` JSON, OpenAlex/Crossref/DataCite pulls, CDX captures, verification scripts)
+- `papers/`, `screenshots/`
+
+**Verdict on the central question**
+
+Both waves happened. Four independent audit projects published in December (Blacklight 500 papers; Metascience Observatory 564 findings from 9.49M papers; `/duped/` 3,677 duplicate-image cases from 1.2M papers; Strange Models 866 of 99,013) plus Handmer's field audits. And three real outages occurred (Anna's Archive 16 Dec; Harvard Dataverse 22 Dec; Springer Nature 24–30 Dec), in a week that also saw CMU, Duke and Arizona cyber incidents. But **no verifiable evidence connects them**: three different documented causes (copyright enforcement; cybersecurity precaution after brute-force attempts; a cybersecurity incident), no statement, mechanism, shared actor or communication record. Publisher action on the flagged papers (Frontiers retraction 11 Dec; Nature Editor's Notes 21–22 Dec) actually preceded the Springer shutdown. No primary evidence of any deleted paper or dataset.
+
+**Top confirmed (independently re-checked, not just reported)**
+
+- I reproduced Blacklight's flagship claim from the deposited Zenodo data: 15/15 "oxygen uptake" values equal `3.58 + 0.25*np.random.randn(15)` with seed 42 to 4.88e-15.
+- I independently matched a duplicate image pair in Cell Death & Disease 2018 Fig 3d (NCC 0.83 at a (34,−24) shift vs 0.08–0.14 for the other panel pairs), using the publisher's own figure.
+- Harvard Dataverse: live page on 31 Dec is read-only, banner "We have no indication that any data was lost", uploads/deletes disabled — I captured it. Springer: back online 30 Dec, "no evidence that research records have been impacted". Anna's Archive: still serving only the 16 Dec shutdown notice.
+- 0 retractions among the 499 OpenAlex records covering Blacklight's 500; 1 retraction in the period (Frontiers Nuclear Medicine, 11 Dec) and 2 Editor's Notes in a 6-paper sample.
+
+**Top debunked / overstated**
+
+- "Confirmed fraud": none of the auditors alleges intent; Blacklight itself withdrew two entries as errors; most matches are disclosed simulations, plot jitter or plotting artifacts.
+- "Data was deleted / sites taken down to bury the findings": contradicted by all three operators' own statements and by the live states I fetched.
+- "AI-generated images found in these audits": the December work targeted duplication and RNG data; the only AI-figure claim is an ImageTwin vendor whitepaper (5.98%), unreplicated.
+- The headline totals (733 → 740 → 747 → ~844) are unstable; any single number is a snapshot.
+
+**Limitations**: Harvard's status page blocked my fetches (Akamai 403) — confirmed via a Wayback capture and the live Dataverse banner; dataverse.harvard.edu sits behind an AWS WAF 202 challenge that predates the outage, so its HTTP status is not outage evidence; CORE, PubPeer, Europe PMC, ScienceDirect, Wiley and Taylor & Francis returned bot-protection; NYT and the back half of the Nature news piece were paywalled; Crossref's public pool throttled the 500-DOI sweep (a 40-DOI sample: 24 answered, 0 with update records). Full list in the report's "Research limitations" and "What I could not verify".
+
+session_id: local-5a66b90adb3c7ab941da0e0adf0fc95e084ced95eb39a2110aa017f3beadb3b7
+EXIT=0
