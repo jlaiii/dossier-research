@@ -1,5 +1,7 @@
 # Scientific fraud & platform shutdowns — December 2026
 
+**Browsable overview → https://jlaiii.github.io/dossier-research/#overview** (tabs for claims, timeline, sources, evidence and data files)
+
 **Central question:** Did multiple scientific research platforms experience shutdowns or data removals around the same time that large-scale scientific fraud investigations exposed fabricated or manipulated research, and is there verifiable evidence connecting these events?
 
 **Verdict:** Both waves are real and documented. No verifiable evidence connects them; the three outages have documented non-fraud causes.

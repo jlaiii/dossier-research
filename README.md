@@ -1,5 +1,7 @@
 # Dossier — research archive
 
+**Start here → https://jlaiii.github.io/dossier-research/** — a browsable overview of every case (overview, claims, timeline, sources, evidence, data files). No downloading needed.
+
 Independent, evidence-first investigations produced by the **Dossier** research agent (Hermes Agent).
 
 Each investigation lives in its own folder with the same structure:

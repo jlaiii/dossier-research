@@ -1,0 +1,353 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dossier — scientific fraud &amp; platform shutdowns, Dec 2026</title>
+<style>
+:root{
+  --bg:#ffffff; --fg:#16181d; --muted:#5b6472; --line:#e3e7ee; --card:#f7f8fa;
+  --accent:#1f5fd0; --ok:#15803d; --okbg:#e8f5ec; --warn:#a16207; --warnbg:#fdf3e2;
+  --bad:#b42318; --badbg:#fdeceb; --chip:#eef2fa; --mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+}
+@media (prefers-color-scheme: dark){
+  :root{ --bg:#101215; --fg:#e8eaee; --muted:#98a1b0; --line:#252a33; --card:#171b21;
+         --accent:#6ea8ff; --ok:#4ade80; --okbg:#12251a; --warn:#fbbf24; --warnbg:#241c0c;
+         --bad:#f87171; --badbg:#2a1514; --chip:#1b2230; }
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--fg);
+  font:15px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  padding-bottom:60px}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+header{position:sticky;top:0;z-index:20;background:var(--bg);border-bottom:1px solid var(--line)}
+.hwrap{max-width:1100px;margin:0 auto;padding:10px 16px 0}
+.brandrow{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+.brand{font-weight:700;font-size:16px;letter-spacing:-.01em}
+.brand small{font-weight:400;color:var(--muted);font-size:12px}
+.gh{margin-left:auto;font-size:12px;color:var(--muted);border:1px solid var(--line);
+  padding:3px 9px;border-radius:999px}
+nav{display:flex;gap:4px;overflow-x:auto;padding:9px 0 0;scrollbar-width:none}
+nav::-webkit-scrollbar{display:none}
+nav button{flex:0 0 auto;background:none;border:0;border-bottom:2px solid transparent;
+  color:var(--muted);font:inherit;font-size:13.5px;padding:7px 10px 9px;cursor:pointer;white-space:nowrap}
+nav button.on{color:var(--fg);border-bottom-color:var(--accent);font-weight:600}
+main{max-width:1100px;margin:0 auto;padding:20px 16px}
+section.tab{display:none}
+section.tab.on{display:block}
+h1{font-size:22px;line-height:1.25;margin:0 0 6px;letter-spacing:-.02em}
+h2{font-size:17px;margin:26px 0 10px;letter-spacing:-.01em}
+h3{font-size:15px;margin:18px 0 6px}
+p{margin:8px 0}
+.lede{color:var(--muted);font-size:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin:12px 0}
+.verdict{border-left:4px solid var(--accent)}
+.verdict h2{margin:0 0 6px;font-size:15px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(128px,1fr));gap:10px;margin:14px 0}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+.stat b{display:block;font-size:22px;line-height:1.1;letter-spacing:-.02em}
+.stat span{font-size:12px;color:var(--muted)}
+.two{display:grid;grid-template-columns:1fr;gap:12px}
+@media(min-width:760px){.two{grid-template-columns:1fr 1fr}}
+.list{list-style:none;padding:0;margin:8px 0 0}
+.list li{padding:8px 0 8px 14px;border-left:3px solid var(--line);margin-bottom:8px;font-size:14px}
+.list.yes li{border-left-color:var(--ok)}
+.list.no li{border-left-color:var(--warn)}
+.pill{display:inline-block;font-size:11px;font-weight:600;letter-spacing:.03em;text-transform:uppercase;
+  padding:2px 8px;border-radius:999px;border:1px solid transparent}
+.pill.verified{color:var(--ok);background:var(--okbg)}
+.pill.unverified{color:var(--warn);background:var(--warnbg)}
+.pill.contradicted,.pill.blocked{color:var(--bad);background:var(--badbg)}
+.pill.neutral{color:var(--muted);background:var(--chip)}
+.pill.HIGH{color:var(--ok);background:var(--okbg)}
+.pill.MEDIUM{color:var(--warn);background:var(--warnbg)}
+.pill.LOW{color:var(--bad);background:var(--badbg)}
+.ref{font:600 11px/1.6 var(--mono);background:var(--chip);border:0;color:var(--accent);
+  padding:1px 6px;border-radius:5px;cursor:pointer;margin:0 1px;vertical-align:1px}
+.ref:hover{outline:1px solid var(--accent)}
+.chips{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0}
+.chip{background:var(--chip);border:0;color:var(--fg);font:inherit;font-size:12.5px;
+  padding:5px 10px;border-radius:999px;cursor:pointer}
+.chip.on{background:var(--accent);color:#fff}
+input[type=search]{width:100%;font:inherit;font-size:14px;padding:10px 12px;border-radius:10px;
+  border:1px solid var(--line);background:var(--bg);color:var(--fg);margin:8px 0 4px}
+.row{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin:10px 0}
+.row.hl{outline:2px solid var(--accent)}
+.row .top{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-bottom:6px}
+.id{font:700 12px/1.4 var(--mono);color:var(--muted)}
+.row .txt{font-size:14px;overflow-wrap:anywhere}
+.row .meta{font-size:12px;color:var(--muted);margin-top:6px;overflow-wrap:anywhere}
+.tl{border-left:2px solid var(--line);margin-left:6px;padding-left:16px}
+.tl .item{position:relative;padding-bottom:14px}
+.tl .item::before{content:"";position:absolute;left:-22px;top:6px;width:8px;height:8px;border-radius:50%;
+  background:var(--accent)}
+.tl .d{font:600 12.5px/1.4 var(--mono);color:var(--accent)}
+.tl .t{font-size:14px}
+details{margin:10px 0;border:1px solid var(--line);border-radius:12px;padding:0 14px;background:var(--card)}
+details>summary{cursor:pointer;padding:12px 0;font-weight:600;font-size:14.5px}
+details[open]>summary{border-bottom:1px solid var(--line)}
+.gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:12px 0}
+.gal figure{margin:0;background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.gal img{display:block;width:100%;height:120px;object-fit:cover;background:#fff}
+.gal figcaption{font-size:11.5px;color:var(--muted);padding:8px 9px;line-height:1.35}
+.doc h1{font-size:19px;margin-top:24px}
+.doc h2{font-size:16px;margin-top:26px;padding-top:6px}
+.doc h3{font-size:14px;margin-top:18px}
+.doc{table-layout:auto}
+.doc p,.doc li{font-size:14px;overflow-wrap:anywhere}
+.doc table{display:block;max-width:100%;overflow-x:auto;border-collapse:collapse;font-size:13px;margin:12px 0}
+.doc th,.doc td{border:1px solid var(--line);padding:6px 8px;text-align:left;vertical-align:top}
+.doc code{font-family:var(--mono);font-size:12.5px;background:var(--chip);padding:1px 4px;border-radius:4px;word-break:break-word}
+.doc pre{background:var(--chip);padding:10px 12px;border-radius:8px;overflow-x:auto;font-size:12px}
+.doc ul,.doc ol{padding-left:20px}
+.secnav{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0 4px}
+.files{display:grid;grid-template-columns:1fr;gap:10px}
+@media(min-width:720px){.files{grid-template-columns:1fr 1fr}}
+.file{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 12px;
+  display:flex;gap:10px;justify-content:space-between;align-items:center;font-size:13px}
+.file .nm{font-family:var(--mono);font-size:12px;word-break:break-all}
+.file .sz{color:var(--muted);font-size:11.5px;white-space:nowrap}
+footer{max-width:1100px;margin:0 auto;padding:24px 16px;color:var(--muted);font-size:12px;border-top:1px solid var(--line)}
+@media(max-width:420px){
+  h1{font-size:19px}.stats{grid-template-columns:1fr 1fr}.gal{grid-template-columns:1fr 1fr}
+  .gal img{height:96px}
+}
+</style>
+</head>
+<body>
+<header>
+  <div class="hwrap">
+    <div class="brandrow">
+      <div class="brand">Dossier <small id="sub"></small></div>
+      <a class="gh" href="https://github.com/jlaiii/dossier-research" target="_blank" rel="noopener">GitHub</a>
+    </div>
+    <nav id="nav"></nav>
+  </div>
+</header>
+<main id="main"></main>
+<footer id="foot"></footer>
+<script>
+const D = __DATA__;
+const esc = s => String(s == null ? "" : s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;");
+const TABS = [
+  ["overview","Overview"],["findings","Findings"],["claims","Claims"],
+  ["timeline","Timeline"],["sources","Sources"],["evidence","Evidence"],
+  ["data","Data"],["method","Method"]
+];
+const refsHtml = list => (list||[]).map(r=>`<button class="ref" data-ref="${esc(r)}" type="button">${esc(r)}</button>`).join(" ");
+
+function pill(status){
+  const s=(status||"").toLowerCase();
+  let cls="neutral", label=status||"—";
+  if(s.startsWith("verified")) cls="verified";
+  else if(s.startsWith("unverified")) cls="unverified";
+  else if(s.startsWith("contradicted")) cls="contradicted";
+  else if(s.startsWith("blocked")) cls="blocked";
+  return `<span class="pill ${cls}">${esc(label)}</span>`;
+}
+function conf(c){ if(!c) return ""; const k=c.toUpperCase(); return `<span class="pill ${esc(k)}">${esc(k)}</span>`; }
+
+/* ---------- overview ---------- */
+const nVer = D.claims.filter(c=>/^verified/i.test(c.status)).length;
+const nContra = D.claims.filter(c=>/^contradicted/i.test(c.status)).length;
+const nShot = D.shots.length;
+function overview(){
+  return `
+  <h1>${esc(D.meta.title || "Scientific fraud & platform shutdowns — December 2026")}</h1>
+  <p class="lede">Independent investigation · ${esc(D.meta.investigator||"Dossier")} · ${esc(D.meta.started||"")}${D.meta.completed&&D.meta.completed!==D.meta.started?" – "+esc(D.meta.completed):""}</p>
+  <div class="card verdict">
+    <h2>Final verdict</h2>
+    <div class="doc">${D.verdict}</div>
+  </div>
+  <div class="card">
+    <h2 style="margin-top:0">The question</h2>
+    <div class="doc"><p>${esc(D.meta.central_question||"")}</p></div>
+  </div>
+  <div class="stats">
+    <div class="stat"><b>${D.sources.length}</b><span>sources indexed</span></div>
+    <div class="stat"><b>${D.claims.length}</b><span>claims graded</span></div>
+    <div class="stat"><b>${nVer}</b><span>verified</span></div>
+    <div class="stat"><b>${nContra}</b><span>contradicted</span></div>
+    <div class="stat"><b>${nShot}</b><span>evidence captures</span></div>
+    <div class="stat"><b>${D.datafiles.length+D.papers.length+D.scripts.length}</b><span>files preserved</span></div>
+  </div>
+  <div class="two">
+    <div class="card"><h2 style="margin-top:0">What is established</h2><ul class="list yes">${D.est.map(x=>`<li>${x}</li>`).join("")}</ul></div>
+    <div class="card"><h2 style="margin-top:0">What is not established</h2><ul class="list no">${D.notest.map(x=>`<li>${x}</li>`).join("")}</ul></div>
+  </div>
+  <div class="card">
+    <h2 style="margin-top:0">How to read this</h2>
+    <ul class="list">
+      <li><b>Findings</b> — the full report, section by section.</li>
+      <li><b>Claims</b> — every graded claim with its sources, verification status and confidence.</li>
+      <li><b>Timeline</b> — what happened when, each entry tied to a source.</li>
+      <li><b>Sources</b> — all ${D.sources.length} sources, searchable, each with what it evidences.</li>
+      <li><b>Evidence</b> — screenshots and the images the investigator compared.</li>
+      <li><b>Data</b> — downloaded datasets, verification scripts and papers.</li>
+      <li>Numbers in square brackets like ${`<button class="ref" data-ref="${esc((D.sources[0]||{id:"S1"}).id)}" type="button">${esc((D.sources[0]||{id:"S1"}).id)}</button>`} open that source.</li>
+    </ul>
+  </div>`;
+}
+
+/* ---------- findings ---------- */
+function findings(){
+  const nav = D.sections.map(s=>`<button class="chip" data-goto="${esc(s.id)}">${esc(s.title)}</button>`).join("");
+  const body = D.sections.map(s=>`<div id="${esc(s.id)}" class="doc"><h2>${esc(s.title)}</h2>${s.body}</div>`).join("");
+  return `<h1>Full report</h1><p class="lede">${esc(D.meta.central_question||"")}</p>
+    <div class="secnav">${nav}</div>${body}`;
+}
+
+/* ---------- claims ---------- */
+function claimsTab(){
+  const order = ["verified","unverified","contradicted"];
+  const groups = order.map(k=>({k, items:D.claims.filter(c=>c.status.toLowerCase().startsWith(k))}));
+  const card = c=>`<div class="row" data-status="${esc(c.status.toLowerCase())}">
+      <div class="top">${pill(c.status)} ${conf(c.confidence)}</div>
+      <div class="txt">${esc(c.claim)}</div>
+      ${c.detail?`<div class="meta">${esc(c.detail)}</div>`:""}
+      <div class="meta">Sources: ${refsHtml(c.sources)}</div></div>`;
+  return `<h1>Claims at a glance</h1>
+    <p class="lede">${D.claims.length} claims graded. Status and confidence follow the report's definitions.</p>
+    <div class="chips" id="claimfilter">
+      <button class="chip on" data-f="all">All ${D.claims.length}</button>
+      ${groups.map(g=>`<button class="chip" data-f="${g.k}">${g.k[0].toUpperCase()+g.k.slice(1)} ${g.items.length}</button>`).join("")}
+    </div>
+    <div id="claimlist">${groups.map(g=>`<h2 style="text-transform:capitalize">${g.k} (${g.items.length})</h2>${g.items.map(card).join("")}`).join("")}</div>`;
+}
+
+/* ---------- timeline ---------- */
+function timelineTab(){
+  return `<h1>Timeline</h1><p class="lede">All times UTC where a time is given. Every entry cites a source.</p>` +
+    D.timeline.map(sec=>`<h2>${esc(sec.heading)}</h2><div class="tl">` +
+      sec.items.map(it=>`<div class="item">${it.date?`<div class="d">${esc(it.date)}</div>`:""}` +
+        `<div class="t">${it.text.replace(/\[(S\d+)\]/g,(m,r)=>`<button class="ref" data-ref="${r}" type="button">${r}</button>`)}</div></div>`).join("") +
+      `</div>`).join("");
+}
+
+/* ---------- sources ---------- */
+function sourcesTab(){
+  return `<h1>Sources</h1>
+    <p class="lede">${D.sources.length} sources. Click a URL to open the original; the "what it evidences" column is why it is in the report.</p>
+    <input id="srcq" type="search" placeholder="Search id, publisher, or evidence text…" autocomplete="off">
+    <div class="chips" id="srcfilter">
+      <button class="chip on" data-s="all">All</button>
+      <button class="chip" data-s="verified">Verified</button>
+      <button class="chip" data-s="partial">Partial</button>
+      <button class="chip" data-s="unverified">Unverified</button>
+      <button class="chip" data-s="blocked">Blocked</button>
+    </div>
+    <div id="srclist"></div>`;
+}
+function renderSources(){
+  const q=(document.getElementById("srcq").value||"").toLowerCase();
+  const f=document.querySelector("#srcfilter .chip.on").dataset.s;
+  const rows=D.sources.filter(s=>{
+    const st=s.status||"";
+    if(f!=="all" && !st.startsWith(f)) return false;
+    if(!q) return true;
+    return (s.id+" "+s.publisher+" "+s.date+" "+s.evidence+" "+s.url).toLowerCase().includes(q);
+  });
+  document.getElementById("srclist").innerHTML = rows.map(s=>{
+    const links=(s.urls.length?s.urls:[s.url]).map(u=>`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(u)}</a>`).join(" · ");
+    return `<div class="row" id="src-${esc(s.id)}">
+      <div class="top"><span class="id">${esc(s.id)}</span> ${pill(s.status)} <span class="meta" style="margin:0">${esc(s.publisher)} · ${esc(s.date)}</span></div>
+      <div class="txt">${esc(s.evidence)}</div>
+      <div class="meta">${links}</div>
+      <div class="meta">Accessed ${esc(s.accessed)}</div></div>`;
+  }).join("") || `<p class="lede">No sources match that filter.</p>`;
+  document.getElementById("srclist").dataset.count = rows.length;
+}
+
+/* ---------- evidence ---------- */
+function evidenceTab(){
+  return `<h1>Evidence</h1>
+  <p class="lede">${D.shots.length} captured images. Click any image to open it full size.</p>
+  <div class="gal">${D.shots.map(s=>`<figure><a href="../${esc(D.case)}/${esc(s.path)}" target="_blank" rel="noopener"><img loading="lazy" src="../${esc(D.case)}/${esc(s.path)}" alt="${esc(D.captions[s.name]||s.name)}"></a><figcaption>${esc(D.captions[s.name]||s.name)}</figcaption></figure>`).join("")}</div>`;
+}
+
+/* ---------- data ---------- */
+function fileRow(f,label){
+  return `<a class="file" href="../${esc(D.case)}/${esc(f.path)}" target="_blank" rel="noopener">
+    <span class="nm">${esc(f.name)}</span><span class="sz">${esc(f.size)}</span></a>`;
+}
+function dataTab(){
+  return `<h1>Data &amp; files</h1>
+  <p class="lede">Everything the investigation downloaded, plus the scripts it ran to check them. All files also live in the repo under <code>${esc(D.case)}/</code>.</p>
+  <h2>Datasets (${D.datafiles.length})</h2><div class="files">${D.datafiles.map(f=>fileRow(f)).join("")}</div>
+  <h2>Verification scripts (${D.scripts.length})</h2><div class="files">${D.scripts.map(f=>fileRow(f)).join("")}</div>
+  <h2>Papers &amp; figures (${D.papers.length})</h2><div class="files">${D.papers.map(f=>fileRow(f)).join("")}</div>`;
+}
+
+/* ---------- method ---------- */
+function methodTab(){
+  return `<h1>Method, notes &amp; limitations</h1>
+    <p class="lede">Working notes from the run: claim decomposition, dead ends, blocked sources and what could not be verified.</p>
+    <div class="doc">${D.notesHtml}</div>`;
+}
+
+const RENDER = {overview, findings, claims:claimsTab, timeline:timelineTab, sources:sourcesTab, evidence:evidenceTab, data:dataTab, method:methodTab};
+
+function show(tab){
+  document.querySelectorAll("#nav button").forEach(b=>b.classList.toggle("on",b.dataset.tab===tab));
+  const main=document.getElementById("main");
+  main.innerHTML=`<section class="tab on">${(RENDER[tab]||overview)()}</section>`;
+  if(tab==="sources"){ bindSources(); }
+  if(tab==="claims"){ bindClaimFilter(); }
+  main.querySelectorAll("[data-goto]").forEach(b=>b.addEventListener("click",()=>{
+    document.getElementById(b.dataset.goto)?.scrollIntoView({behavior:"smooth",block:"start"});
+  }));
+  bindRefs();
+  window.scrollTo({top:0,behavior:"instant"});
+  history.replaceState(null,"","#"+tab);
+  document.title=`Dossier — ${tab}`;
+}
+let pendingRef=null;
+function bindRefs(){
+  document.querySelectorAll(".ref").forEach(b=>b.addEventListener("click",()=>{
+    pendingRef=b.dataset.ref;
+    show("sources");
+    setTimeout(()=>{
+      const el=document.getElementById("src-"+pendingRef);
+      if(el){ el.classList.add("hl"); el.scrollIntoView({block:"center"});
+        setTimeout(()=>el.classList.remove("hl"),2500); }
+    },60);
+  }));
+}
+function bindSources(){
+  const q=document.getElementById("srcq");
+  q.addEventListener("input",renderSources);
+  document.querySelectorAll("#srcfilter .chip").forEach(c=>c.addEventListener("click",()=>{
+    document.querySelectorAll("#srcfilter .chip").forEach(x=>x.classList.remove("on"));
+    c.classList.add("on"); renderSources();
+  }));
+  renderSources();
+}
+function bindClaimFilter(){
+  const chips=document.querySelectorAll("#claimfilter .chip");
+  chips.forEach(c=>c.addEventListener("click",()=>{
+    chips.forEach(x=>x.classList.remove("on")); c.classList.add("on");
+    const f=c.dataset.f;
+    document.querySelectorAll("#claimlist .row").forEach(r=>{
+      r.style.display = (f==="all"||r.dataset.status.startsWith(f))?"":"none";
+    });
+    document.querySelectorAll("#claimlist h2").forEach(h=>{
+      const n=[...document.querySelectorAll("#claimlist .row")].filter(r=>r.style.display!=="none" &&
+        r.closest("#claimlist") && r.previousElementSibling !== h).length;
+      h.style.display = (f==="all"||h.textContent.toLowerCase().startsWith(f))?"":"none";
+    });
+  }));
+}
+
+document.getElementById("nav").innerHTML = TABS.map(([k,l])=>`<button data-tab="${k}">${l}</button>`).join("");
+document.querySelectorAll("#nav button").forEach(b=>b.addEventListener("click",()=>show(b.dataset.tab)));
+document.getElementById("sub").textContent = D.meta.slug ? "· " + D.meta.slug : "";
+document.getElementById("foot").innerHTML =
+  `Built from <code>${esc(D.case)}/</code> on ${esc(D.meta.completed||D.meta.started||"")}. ` +
+  `Raw files: <a href="https://github.com/jlaiii/dossier-research/tree/main/${esc(D.case)}" target="_blank" rel="noopener">report.md, sources.md, timeline.md, notes.md, metadata.json</a>. ` +
+  `Confidence grades: HIGH / MEDIUM / LOW. Verification status: verified / partial / unverified / contradicted / blocked.`;
+show((location.hash||"#overview").slice(1));
+</script>
+</body>
+</html>
