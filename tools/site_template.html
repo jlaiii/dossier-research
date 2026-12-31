@@ -264,12 +264,12 @@ function renderSources(){
 function evidenceTab(){
   return `<h1>Evidence</h1>
   <p class="lede">${D.shots.length} captured images. Click any image to open it full size.</p>
-  <div class="gal">${D.shots.map(s=>`<figure><a href="../${esc(D.case)}/${esc(s.path)}" target="_blank" rel="noopener"><img loading="lazy" src="../${esc(D.case)}/${esc(s.path)}" alt="${esc(D.captions[s.name]||s.name)}"></a><figcaption>${esc(D.captions[s.name]||s.name)}</figcaption></figure>`).join("")}</div>`;
+  <div class="gal">${D.shots.map(s=>`<figure><a href="${esc(D.case)}/${esc(s.path)}" target="_blank" rel="noopener"><img loading="lazy" src="${esc(D.case)}/${esc(s.path)}" alt="${esc(D.captions[s.name]||s.name)}"></a><figcaption>${esc(D.captions[s.name]||s.name)}</figcaption></figure>`).join("")}</div>`;
 }
 
 /* ---------- data ---------- */
 function fileRow(f,label){
-  return `<a class="file" href="../${esc(D.case)}/${esc(f.path)}" target="_blank" rel="noopener">
+  return `<a class="file" href="${esc(D.case)}/${esc(f.path)}" target="_blank" rel="noopener">
     <span class="nm">${esc(f.name)}</span><span class="sz">${esc(f.size)}</span></a>`;
 }
 function dataTab(){

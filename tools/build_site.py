@@ -11,7 +11,7 @@ import markdown
 CASE = sys.argv[1] if len(sys.argv) > 1 else "scientific-fraud-shutdowns"
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CDIR = os.path.join(ROOT, CASE)
-DOCS = os.path.join(ROOT, "docs")
+DOCS = ROOT  # site root = repo root (GitHub Pages serves "/" -> index.html)
 os.makedirs(DOCS, exist_ok=True)
 
 def rd(name):
@@ -165,6 +165,6 @@ DATA = {
 TEMPLATE = open(os.path.join(ROOT, "tools", "site_template.html"), encoding="utf-8").read()
 out = TEMPLATE.replace("__DATA__", json.dumps(DATA).replace("</", "<\\/"))
 open(os.path.join(DOCS, "index.html"), "w", encoding="utf-8").write(out)
-open(os.path.join(DOCS, ".nojekyll"), "w").write("")
+open(os.path.join(ROOT, ".nojekyll"), "w").write("")
 print(f"built {os.path.join(DOCS,'index.html')} — {len(out)} bytes, {len(src_rows)} sources, "
       f"{len(claims)} claims, {len(sections)} report sections, {len(shots)} screenshots")
